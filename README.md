@@ -4,7 +4,9 @@ Can a medium learn how to represent, predict and transform its own experience th
 
 **Start here** · [Research vision](VISION.md) · [60 archived studies](HISTORY.md) · [Results and caveats](EVIDENCE.md) · [Next experiments](ROADMAP.md) · [Working together](AGENTS.md)
 
-## Current result · E297–300
+**Recent work.** E301 to E325 look at a medium that is active on its own. They are summarised in [EVIDENCE.md](EVIDENCE.md), and the latest proposals are at the top of [ROADMAP.md](ROADMAP.md). None has been independently reviewed.
+
+## Archived baseline · E297–300
 
 In twelve twisted fields, continuous local learning reduced average error on the travelling wave after a gain disturbance from 80.04% to 69.45%. A fresh pulse on the adapted fields scored 37.28% versus 45.70% on frozen fields. Both errors remain substantial. Clearing both wave states left the wave silent even with a surviving memory trace.
 

@@ -1,8 +1,29 @@
+# Roadmap after E325
+
+**Where things stand.** The four steps below this section have had a first answer, each in a small model.
+
+| Step | Answer so far | Still open |
+|---|---|---|
+| E321, a fault in itself | A narrow and a wide field separate self from world, with no rule for blame | No benefit to the sheet's own predictions. Shared faults stay invisible |
+| E322, lessons as relations | The medium finds which way of telling a lesson carries | The ways of telling are supplied, and it is outside the sheet |
+| E323, learning how to learn | Later problems are learned faster with no answer kept | The path rule is supplied |
+| E324 and E325, joining the halves | A lesson in short links survives on the sheet's own waves, if these stay in proportion to contact | Waves are idealised, and nothing here acts or chooses |
+
+**Proposals, in the order I would take them.** For the owner to weigh before anything is built.
+
+1. **Repeat the test that failed.** In E317, living with A did not help C, because A's lesson was gone by then. Run the same life (A, a conflicting B, then C, then A again) with the lesson in the links. This decides whether the last five studies fixed the problem or only moved to easier ones. If C is still not faster than without A, that should be said plainly.
+2. **Let the sheet form its own relations.** E322 supplied four ways of telling. Offer only "compare these two", and see whether repeats, reversals or doublings come to be used because they predict well.
+3. **Real waves.** Replace the idealised waves of E324 with the excitable sheet of E301 to E320, and ask whether its own firing keeps walls and joins as well.
+4. **Let limited room return.** Links were free here. If each place can hold only so much link strength, does a sheet keep the lessons that cover the most?
+5. **An independent review** of E301–325. It is overdue, and everything above builds on those studies.
+
+---
+
 # Roadmap after the conversation on depth
 
 **Direction from the owner.** The medium should learn about its own way of learning. Lessons should be part of it. Slow patterns may hold what is deep, and the deepest may escape its notice because they do the observing. Lessons may pass between parts as mathematical relationships, which could also allow catches across domains. See ideas 7 to 10 in VISION.md.
 
-1. **E321, can a medium find a fault in itself?** [Plan](experiments/321-blind-spot/README.md), waiting for the owner. Parts with their own clocks, a hidden drift, and a control where the world is what changed.
+1. **E321, can a medium find a fault in itself?** [Plan](experiments/321-blind-spot/README.md), done. Parts with their own clocks, a hidden drift, and a control where the world is what changed.
 2. **E322, lessons as relations across domains.** Learn a relation in one domain, such as rhythm, and meet it in another, such as loudness or movement across the sheet. Compare with a new domain that has a different relation, and with a matched learner that has no such history. Count false connections as well as true ones. Begin with a few supplied comparisons (same, reverse, twice, back to the start), then remove them and ask whether the medium forms its own.
 3. **E323, learning how to learn.** A long run of small problems with different answers. Is the tenth learned faster than the first? Let how fast a place learns follow whether its last corrections kept the same direction or kept reversing. Compare with the best fixed speed, in steady and in changeable worlds.
 4. **Join the two halves of the project.** In E265–300 a lesson changes how a place passes signals on, and the medium cannot stir by itself. From E301 it is active alone and keeps general lessons in a table.
