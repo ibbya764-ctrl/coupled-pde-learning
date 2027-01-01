@@ -4,7 +4,7 @@ import numpy as np,pandas as pd
 from multiprocessing import Pool
 import world
 from medium import Sheet
-from dream import *
+from dream_old import *
 S={'sheet':dict(shift=.1,floor=1e-3),'quick .05 .06':dict(arm='quick',born=.05,shift=.06,pull=True)}
 T=16
 def piece(d,i,j):return {k:v[i:j] for k,v in d.items()}
