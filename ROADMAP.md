@@ -1,4 +1,33 @@
-# Roadmap after E300
+# Roadmap after E306
+
+E301–306 departed from the sketch kept below. See [alone](experiments/301-alone/README.md), [practice](experiments/305-practice/README.md) and [serving](experiments/306-serve/README.md). A wider research design was then used to revise the plan. This is what it changed.
+
+## What the recent studies do and do not cover
+
+| Idea | Now in the sheet | Still missing |
+|---|---|---|
+| Separate histories | Experience in the links, an open expectation with its cause, a memory of failure | A memory of how the medium's own preparing helped or cost it |
+| Prediction acts on the medium | Learned activity physically runs ahead of the touch | Evidence that preparing improves anything beyond being early, and its energy cost |
+| Retention while changing | An abandoned branch goes quiet and is partly kept | A new task that needs the old method |
+| Memory over many durations | Failure memory with no clock | Old and recent failures count alike. Test a fading bank only if that causes errors |
+| Choosing a question | Failure memory marks where expectations break | Using that map to choose where to look |
+| Geometric abstraction | Nothing. Every memory belongs to fixed sites | Separating what changes from where it happened |
+
+## Next, in order
+
+1. **E307, does preparing serve?** From a copied state, switch off only the medium's own run-ahead and give both copies the same future. Compare recovery time, missed or late touches and activity spent. Then swap only the failure memories of two media with identical experience. Willingness to prepare should follow the swapped memory. If a plain running error does as well, keep that.
+2. **E308, the same pattern elsewhere.** Practise a journey, then meet the same shape moved or turned, an unrelated shape of equal length, and the same shape with no prior practice. The present sheet should show no advantage, and recording that gives a baseline. Then let activity carry its recent change of direction and let links learn in that space as well as in place. This supplies a shared rule across sites, so label it and compare with a directly shared table.
+3. **E309, A, B, C, then A.** C needs A's turns in unfamiliar places. Fixed storage, matched learners without A, and the cost of returning.
+4. **E310, curiosity without static.** Offer a learnable region, a mastered one and pure noise. Let the change in local failure choose the next place to look. Compare with random choice, most recent error and largest error. Largest error should be trapped by noise.
+5. **E311, order of two changes.** Cue two changes in sequence with the input removed and score unseen ordered pairs. This starts the route to mathematical imagination and depends on E308 succeeding.
+
+**Differences from the research design.** It lists five histories. We keep three until a held-out test needs another. It puts replay and preparation before transfer, and so do we, but a transfer failure is recorded early because it decides whether this sheet can ever reach abstraction. Patience with failure, which seemed wise, was worse than gradual release in E306.
+
+**For every addition**, name the job it does for the medium, and say what removing it would take.
+
+---
+
+# Earlier roadmap, after E300
 
 These are proposed experiments. Record changes before looking at held-out outcomes.
 
