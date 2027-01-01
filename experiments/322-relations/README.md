@@ -30,3 +30,27 @@ Worlds differ in what their domains share: values, steps, proportions, rule, mix
 6. In `bent`, where no way of telling is exactly true, earned still beats scratch.
 
 One held-out run, no changes to relations.py or run.py.
+
+## Results, seeds 2801–2832
+
+`python run.py results.csv 2801 2832 3` took 53 s. Full tables in summary.txt. Forecast error on first meeting a new domain, lower is better:
+
+| Domains share | On its own | Values | Steps | Proportions | Rule | **Earned** | Told |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| values | 0.98 | 0.36 | 0.53 | 0.63 | 0.99 | **0.34** | 0.31 |
+| steps | 1.02 | 0.89 | 0.62 | 0.70 | 1.00 | **0.61** | 0.58 |
+| proportions | 1.24 | 1.21 | 0.89 | 0.79 | 1.19 | **0.77** | 0.74 |
+| rule | 1.21 | 1.23 | 1.12 | 0.93 | 0.77 | **0.80** | 0.76 |
+| a new respect each time | 1.18 | 1.07 | 0.85 | 0.81 | 0.80 | **0.76** | 0.71 |
+| nothing | 0.94 | 1.15 | 1.03 | 1.03 | 0.97 | **1.00** | – |
+| bent | 0.97 | 1.00 | 0.68 | 0.78 | 0.97 | **0.69** | – |
+
+1. **A relation carries a lesson where the literal one cannot.** With only a rule in common, literal lessons were no better than having none. Lessons told as a rule removed about a third of the error, though no two sequences were alike.
+2. **No single way of telling is right.** Each fixed one was at least 0.33 worse than told in some world. Earned was never more than 0.05 worse. It found out in what respect its world repeats itself.
+3. **More abstract is not better.** Where domains share actual values, telling only the rule gave up everything that was known. The best lesson was the most literal one that still held.
+4. **False connections have a price.** Where nothing was shared, earned did worse than learning alone by 0.05 [0.04, 0.07]. Trying every way of telling with no memory of which had served cost 0.15.
+5. **An approximate likeness still helps.** In bent, no way of telling was exactly true, and earned still beat learning alone by 0.28 [0.25, 0.32].
+
+Predictions 1 to 4 and 6 held. Prediction 5 held only in part. Earned beat `all` clearly in the worlds of values, rule, nothing and bent, and not in steps, proportions or mixed. Most of the gain comes from letting old lessons compete. The memory of which way served mostly prevents false connections.
+
+**Limits.** The four ways of telling are still mine, and so is the competition. The medium chose among them and did not invent one. Domains are bare sequences with a size and a starting level, so calling them rhythm or loudness is only an illustration. Nothing here runs in the sheet yet. Not independently reviewed.
