@@ -6,13 +6,14 @@ The central question is how much structure can arise from a small set of local l
 
 Simple local laws produce very different things depending on how matter is arranged and what flows through it. The working bet is that the interesting capacities live in a loop. Experience shapes the medium, the medium's own activity reshapes it again, and it meets the world differently next time. This is a bet, and a small simulation may never show it.
 
-Five ideas guide the next experiments. Each is a hypothesis.
+Six ideas guide the next experiments. Each is a hypothesis.
 
 1. **A system becomes what it practises.** What repeats should sink in, and a one-off event should leave a shallower mark. Structure should outlast the activity that made it. Practice includes the system's own replay as well as outside experience.
 2. **Habit needs a release.** Persistence lets learning build on itself. The same persistence can entrench something obsolete. Resistance to change is a cost to keep low, not a goal. A habit that serves should be kept and refined. One that stops serving should loosen, without being erased. Serving means it prepares the medium for what actually arrives, compared with not preparing.
 3. **Surprise shows where understanding ends.** A failed expectation marks a place, a context and a direction in which the system is wrong. That should guide where it looks and practises next, as well as how much it changes. Pure noise is always surprising and teaches nothing. Surprise that shrinks with practice marks something learnable. Surprise that never shrinks should lose its pull.
 4. **The same pattern should be recognised in unfamiliar clothing.** A method learned in one place should shorten learning in another that shares its structure and not its appearance. Memories tied to fixed sites cannot do this, so what changes must become separable from where it happened.
 5. **Recall must earn its place.** Replay counts as useful when it improves a later prediction or reduces relearning.
+6. **Limits give things worth.** With endless room and time nothing has to matter. With limited room, holding one habit means not holding another. With limited time, attending here means missing something elsewhere. The medium should come to register that cost itself. Scarcity may also favour connections, since one pattern that covers several situations takes less room than several memories.
 
 **Test that joins them.** Learn A, then a conflicting B, then a new C that needs A's method with unfamiliar inputs, then return to A. Measure what was kept, how quickly B was learned, whether C was faster than for a matched learner without A, and the cost of returning. Begin with two separate histories, what happened and where expectation failed, and add another only when it improves held-out results.
 

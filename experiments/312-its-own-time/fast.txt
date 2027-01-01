@@ -1,0 +1,20 @@
+
+ROOM free
+moment        12   24   36    48   72  whole life
+arm                                              
+plain        0.5  1.0  1.0  0.67  1.0        0.83
+clock        0.5  1.0  1.0  1.00  1.0        0.90
+always x1.5  0.5  1.0  1.0  0.99  1.0        0.90
+always x2    0.5  1.0  1.0  1.00  1.0        0.90
+clock minus always x1.5: 0.003 [0.    0.008] above 0 in 2 of 16
+clock minus always x2: -0.000 [-0.001  0.   ] above 0 in 0 of 16
+
+ROOM limited
+moment        12    24    36    48    72  whole life
+arm                                                 
+plain        0.5  0.72  0.72  0.53  0.67        0.63
+clock        0.5  0.77  0.88  0.60  0.73        0.70
+always x1.5  0.5  0.79  0.86  0.30  0.58        0.61
+always x2    0.5  0.61  0.65  0.50  0.65        0.58
+clock minus always x1.5: 0.091 [0.061 0.119] above 0 in 14 of 16
+clock minus always x2: 0.116 [0.078 0.155] above 0 in 15 of 16

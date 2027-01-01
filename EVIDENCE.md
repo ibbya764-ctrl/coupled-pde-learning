@@ -15,5 +15,11 @@ These are selected historical results. The protocols differ in grid, task, clock
 | [E289–292](experiments/289-pulse/) | Corrected wave transport recovered about 95% of the reversing component. | Correction and clock were designed. A narrow launch was timing-sensitive. |
 | [E293–296](experiments/293-regulation/) | Echo feedback improved long-horizon returns with stabilisation. | Feedback alone admitted growing modes. A fixed-operator bound cannot guarantee online stability. |
 | [E297–300](experiments/297-online/) | Ongoing activity can maintain some performance while transmitting. | A slow update persisted after reset. No wave restarted. |
+| [E301–304](experiments/301-alone/) | An excitable sheet replayed a lived journey in order, 22.7 of 24 steps against 4.1 without experience. | Jitter and stored energy drive it, so this is not exact rest. Forgetting speeds were an artefact of learning from jitter. |
+| [E305](experiments/305-practice/) | Living alone strengthened a faint habit, 5.4 to 14.3 of 24 steps. | Media with no experience also grew habits. |
+| [E306](experiments/306-serve/) | Releasing failed expectations removed about 8 false ones per pass and kept part of the old route. | Touch signal, timers and release rule were supplied. Without release, the old route returned sooner. |
+| [E312](experiments/312-its-own-time/) | Weighing what a moment is worth raised understanding from 0.50 to 0.63 when room was limited, and made no lasting difference when room was free. | The weighing is a supplied rule outside the sheet. |
+
+None of E301–312 has been independently reviewed.
 
 For E297–300 the raw [circuits](experiments/297-online/returns.csv), [new probes](experiments/297-online/fresh.csv), [reset controls](experiments/297-online/diversity.csv) and [paired comparisons](experiments/297-online/comparisons.txt) are included. Relative error of 100% is the error of a zero prediction. The paired seed is the unit of replication.
