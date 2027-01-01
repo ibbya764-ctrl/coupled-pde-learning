@@ -1,3 +1,17 @@
+# Roadmap after E320
+
+**Where things stand.** Each part of the loop now works alone, and they cooperate in one life. The joining test does not pass. A lesson from A exists soon after A, and is gone by the time C needs it (E317). New experience wears it away (E319), and sending dreams back to old things cost more than it saved (E320).
+
+**What this suggests.** A lesson was treated here as one more memory competing for room. Perhaps it has to become part of how the medium learns, so that new experience passes through it and keeps it in use. These are proposals to weigh, in the order I would take them.
+
+1. **Lessons that shape learning.** Let a pattern that has worked in several places change how quickly new places are learned, instead of only predicting in them. Everything new would then exercise it. Compare with a medium whose general learning rate is simply higher.
+2. **Price room as well as time.** Learned hope (E315) counts what a moment could bring and ignores what it will push out. Charge each new thing for the room it takes from what is already understood. The limited-room result says this is where the gain should be.
+3. **Worlds where connections are needed.** Place memory wins while journeys return to exactly the same sites and a few meetings suffice. Offer a world that rarely repeats a place. If patterns still do not pay there, the idea is wrong.
+4. **Order of two changes** (from the earlier E311). Waits until a lesson survives long enough to be combined with another.
+5. **An independent review** of E301–320, before building further on them.
+
+---
+
 # Roadmap after E313
 
 **New centre, from the owner.** The medium has limited room and limited time, and should register that time spent here could have gone elsewhere. What it gives its time to gains room, and what has room shapes what it notices next.
