@@ -1,3 +1,18 @@
+# Roadmap after E326
+
+**The central test has now failed twice, and the second failure says more.** Proposal 1 of the section below was carried out. A's method does travel to new places when it lives in how links form. A conflicting B blends it away. If copies are kept, the sheet is slow to find the right one: handed its own stored copy, it regains most of what is missing.
+
+**Proposals, in the order I would take them.** For the owner to weigh before anything is built.
+
+1. **Learn when, as well as how.** Store a lesson with many faint signs of its circumstances, and learn which signs foretell that it will help. A lesson called back wrongly is a surprise about the sheet's own memory, and should weaken the sign that called it. Score by how many problems recall takes, against learning afresh.
+2. **Go and look.** A sheet that may choose where to touch could test which old method applies with one or two well-placed touches. This would join memory to the earlier work on choosing (E312 to E315), and is a use of limited time. Compare with random touches.
+3. **Keep apart what conflicts.** B blended with A because both wrote to the same law. Let a strong mismatch open a separate place to write from the first moment, and join the two later if they prove alike. My attempts to notice the mismatch were too slow, so this needs 1 or 2 first.
+4. **An independent review** of E301–326.
+
+Proposals 2 to 4 of the section below also stay open.
+
+---
+
 # Roadmap after E325
 
 **Where things stand.** The four steps below this section have had a first answer, each in a small model.

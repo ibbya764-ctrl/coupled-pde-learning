@@ -42,3 +42,32 @@ Lives are A B C A, O B C A, and A A C A, which has no conflict.
 6. Within season 1, law beats links by more than 0.06.
 
 One held-out run, no changes to method.py or run.py.
+
+## Results, seeds 3201–3232
+
+`python run.py results.csv 3201 3232` took 91 s (stored compressed, `python report.py results.csv.gz`). Full tables in summary.txt. All six predictions held.
+
+Gain from having met A, over the first ten problems of C (errors run from about 0.7 to 0.8 here):
+
+| | After A, then the conflict B | After A, with no conflict | The second, beyond what links gain |
+|---|---:|---:|---:|
+| links | 0.007 [0.005, 0.009] | 0.027 | – |
+| law | **0.001 [-0.000, 0.002]** | 0.050 | **0.023 [0.018, 0.028]** |
+| recent | -0.001 [-0.001, 0.000] | 0.043 | 0.016 |
+| laws | 0.001 [-0.000, 0.002] | 0.046 | 0.019 |
+| album | 0.006 [0.003, 0.009] | 0.046 | 0.018 |
+| recalled | 0.008 [0.005, 0.011] | 0.054 | 0.026 |
+| kept_A (cheat) | **0.029 [0.025, 0.034]** | 0.041 | 0.014 |
+
+1. **The test fails again.** After a conflicting B, no sheet that had to manage by itself used A to learn C in any way worth the name. album and recalled gained 0.006 and 0.008, which is no more than links gained (0.007). Links gain because traces of A are left in them.
+2. **A method can now travel to new places.** This is what changed since E317. With no conflict in between, the law learned from A helped with layouts in places A never had, by 0.023 more than links did. A law also beat plain links by 0.108 within the first season.
+3. **Conflict destroys it by blending.** A sheet that went through A and then B ends with a law that is the average of two opposite methods. That is no better for C than never having met A.
+4. **Keeping the lesson is not the hard part. Finding it is.** A check made after the held-out run handed the sheet its own stored copy from season 1 whenever A's style was met. That brought back 0.022 [0.015, 0.028] of the 0.031 missing, in sixteen worlds. The other 0.009 is the copy being poorer than the full law. Left to find the copy for themselves, by how well it predicts or by how things look, the sheets needed about as many problems as it takes to learn the method afresh.
+
+**What I would not conclude.** That a resemblance cue cannot work. Mine was two numbers, and one simple kind of recall was tried. Nor that E317 failed for this same reason. It was another world, and there the lesson was found to fade (E319).
+
+**Checks.** `robust.py`, run afterwards, varied the number of touches, how strong the styles are, how many layouts a season holds and how often copies are made. In every case kept_A gained more than recalled, and law gained 0.008 or less. A rerun of two worlds from committed code matched exactly.
+
+**Limits.** The law's form, which neighbouring links it may look at, and the two styles are supplied. Gains are small in absolute size, and the world was chosen so that the method matters. Nothing here acts or chooses. Not independently reviewed.
+
+**What this points to.** A lesson needs a handle as well as a place to live. The sheet should learn which signs announce that an old method applies. That means learning *when* alongside *how*, and treating a wrong recall as a surprise about its own memory.
