@@ -2,7 +2,7 @@
 
 **Branches, stacked in this order, all draft.** claude/e301-inner-life, e305-practice, e306-serve, e308-elsewhere (pilot only), e312-its-own-time, e313-own-choice, e314-connections, e315-seasons, e316-language, e317-whole, e319-fading (with the E318 pilot), e320-revisit (pilot, and these records).
 
-**Direction agreed with the owner.** Limited room and the medium's own time, in the sense of opportunity cost, and recognising the same pattern elsewhere. See the top of ROADMAP.md.
+**Direction agreed with the owner.** Lessons that are part of the medium, learning how it learns, depth as slowness, and lessons passed as relations (ideas 7 to 10 in VISION.md). Before that, limited room and the medium's own time, in the sense of opportunity cost, and recognising the same pattern elsewhere. See the top of ROADMAP.md.
 
 **Last completed study.** E319. Run `python lost.py results.csv 2601 2632` then `python report.py results.csv` in experiments/319-fading. From E314 on the medium is compiled and needs numba.
 
@@ -10,7 +10,7 @@
 
 **Open objections.** The joining test fails: A does not help C over its season (E317). A simpler medium with place memory only does better when a few meetings are enough to learn. Learning rules, patterns, message passing and early waves are all supplied. Nobody has independently checked E301–320.
 
-**Next concrete test.** First proposal in ROADMAP.md, lessons that shape how new things are learned. Held-out seeds used: 1501–1524, 1701–1716, 1801–1816, 2001–2024, 2101–2124, 2201–2232, 2301–2324, 2401–2424, 2501–2524, 2601–2632. Calibration seeds: 1601–1612.
+**Next concrete test.** E321, planned in experiments/321-blind-spot and waiting for the owner to read it. Nothing has been run. Branch claude/e321-blind-spot. Held-out seeds used: 1501–1524, 1701–1716, 1801–1816, 2001–2024, 2101–2124, 2201–2232, 2301–2324, 2401–2424, 2501–2524, 2601–2632. Calibration seeds: 1601–1612.
 
 ---
 
