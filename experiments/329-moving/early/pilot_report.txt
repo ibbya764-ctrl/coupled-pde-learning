@@ -1,0 +1,218 @@
+
+===== 16 of 256 places touched each moment, 8 worlds =====
+
+Error (1 is knowing nothing) by moments since the switch
+
+usual
+          1 to 4  5 to 8  9 to 15  16 to 30  31 to 45
+told       0.522   0.530    0.518     0.528     0.524
+sheet      0.605   0.571    0.551     0.561     0.559
+quick      0.637   0.615    0.594     0.599     0.595
+shuffled   0.644   0.649    0.606     0.575     0.558
+reset      0.636   0.618    0.582     0.557     0.545
+whole      0.606   0.574    0.554     0.564     0.562
+
+three
+          1 to 4  5 to 8  9 to 15  16 to 30  31 to 45
+told       0.525   0.527    0.523     0.530     0.527
+sheet      0.671   0.607    0.561     0.564     0.567
+quick      0.695   0.630    0.584     0.593     0.597
+shuffled   0.734   0.702    0.614     0.570     0.565
+reset      0.717   0.646    0.584     0.558     0.553
+whole      0.673   0.610    0.564     0.567     0.569
+
+back
+          1 to 4  5 to 8  9 to 15  16 to 30  31 to 45
+told       0.530   0.528    0.526     0.517     0.527
+sheet      0.718   0.649    0.582     0.553     0.554
+quick      0.711   0.635    0.597     0.585     0.590
+shuffled   0.749   0.731    0.669     0.587     0.562
+reset      0.652   0.613    0.574     0.539     0.541
+whole      0.721   0.656    0.586     0.555     0.558
+
+fast
+          1 to 4  5 to 8  9 to 15  16 to 30  31 to 45
+told       0.529   0.530    0.526     0.529     0.526
+sheet      0.732   0.633    0.582     0.561     0.560
+quick      0.754   0.685    0.627     0.593     0.593
+shuffled   0.792   0.763    0.706     0.620     0.565
+reset      0.752   0.682    0.624     0.566     0.547
+whole      0.733   0.635    0.583     0.564     0.561
+
+new
+          1 to 4  5 to 8  9 to 15  16 to 30  31 to 45
+told       0.527   0.526    0.521     0.525     0.531
+sheet      0.669   0.676    0.615     0.576     0.561
+quick      0.658   0.624    0.591     0.597     0.597
+shuffled   0.675   0.682    0.626     0.581     0.561
+reset      0.630   0.614    0.560     0.550     0.544
+whole      0.672   0.682    0.620     0.579     0.564
+
+Paired by world, moments 5 to 15, mean [95% interval]
+
+1. Share of the distance from no past (quick) to being told that is closed
+   sheet     usual  54% [51, 58] | three  29% [18, 41] | back   5% [-12, 27] | fast  39% [36, 44] | new -43% [-69, -16]
+   shuffled  usual -25% [-57, -4] | three -60% [-90, -31] | back -96% [-126, -65] | fast -65% [-80, -50] | new -54% [-87, -18]
+   reset     usual   8% [-6, 22] | three  -8% [-24, 7] | back  26% [0, 47] | fast   2% [-8, 12] | new  30% [14, 41]
+   whole     usual  51% [47, 55] | three  26% [13, 38] | back  -2% [-20, 21] | fast  38% [34, 43] | new -49% [-79, -20]
+
+told minus sheet
+   usual   -0.036 [-0.041, -0.031] above 0 in 0 of 8
+   three   -0.054 [-0.062, -0.044] above 0 in 0 of 8
+   back    -0.080 [-0.104, -0.055] above 0 in 0 of 8
+   fast    -0.073 [-0.082, -0.065] above 0 in 0 of 8
+   new     -0.114 [-0.131, -0.097] above 0 in 0 of 8
+
+quick minus sheet
+   usual    0.043 [0.036, 0.050] above 0 in 8 of 8
+   three    0.022 [0.013, 0.032] above 0 in 8 of 8
+   back     0.004 [-0.011, 0.020] above 0 in 4 of 8
+   fast     0.047 [0.041, 0.054] above 0 in 8 of 8
+   new     -0.034 [-0.052, -0.014] above 0 in 1 of 8
+
+shuffled minus sheet
+   usual    0.063 [0.046, 0.088] above 0 in 8 of 8
+   three    0.068 [0.047, 0.087] above 0 in 8 of 8
+   back     0.085 [0.062, 0.109] above 0 in 8 of 8
+   fast     0.126 [0.102, 0.153] above 0 in 8 of 8
+   new      0.009 [-0.009, 0.026] above 0 in 5 of 8
+
+reset minus sheet
+   usual    0.037 [0.025, 0.050] above 0 in 8 of 8
+   three    0.028 [0.020, 0.037] above 0 in 8 of 8
+   back    -0.018 [-0.049, 0.013] above 0 in 3 of 8
+   fast     0.045 [0.036, 0.053] above 0 in 8 of 8
+   new     -0.058 [-0.078, -0.037] above 0 in 0 of 8
+
+whole minus sheet
+   usual    0.002 [0.001, 0.004] above 0 in 7 of 8
+   three    0.003 [0.000, 0.005] above 0 in 6 of 8
+   back     0.005 [0.003, 0.008] above 0 in 7 of 8
+   fast     0.002 [-0.001, 0.004] above 0 in 6 of 8
+   new      0.005 [0.002, 0.008] above 0 in 7 of 8
+
+2. With age: a new stretch early in life (stretches 2 to 16) minus late (32 to 45), moments 5 to 15
+   told       0.014 [0.003, 0.026] above 0 in 6 of 8
+   sheet      0.024 [0.008, 0.040] above 0 in 6 of 8
+   quick      0.010 [-0.004, 0.025] above 0 in 6 of 8
+   shuffled   0.007 [-0.024, 0.036] above 0 in 5 of 8
+   reset      0.015 [0.002, 0.027] above 0 in 6 of 8
+   whole      0.024 [0.007, 0.040] above 0 in 6 of 8
+
+3. When the new kind is there to stay: sheet minus quick, by moments since the switch
+   1 to 4     0.012 [0.000, 0.022] above 0 in 7 of 8
+   5 to 8     0.052 [0.030, 0.070] above 0 in 7 of 8
+   9 to 15    0.024 [0.004, 0.042] above 0 in 6 of 8
+   16 to 30  -0.021 [-0.027, -0.015] above 0 in 0 of 8
+   31 to 45  -0.035 [-0.040, -0.031] above 0 in 0 of 8
+
+loudest place in any test {'quick': 4.2, 'reset': 4.35, 'sheet': 4.21, 'shuffled': 4.43, 'told': nan, 'whole': 4.24}
+
+===== 8 of 256 places touched each moment, 8 worlds =====
+
+Error (1 is knowing nothing) by moments since the switch
+
+usual
+          1 to 4  5 to 8  9 to 15  16 to 30  31 to 45
+told       0.626   0.613    0.612     0.618     0.618
+sheet      0.761   0.725    0.679     0.674     0.663
+quick      0.785   0.758    0.716     0.716     0.706
+shuffled   0.799   0.791    0.738     0.702     0.677
+reset      0.799   0.795    0.738     0.676     0.650
+whole      0.758   0.731    0.683     0.675     0.668
+
+three
+          1 to 4  5 to 8  9 to 15  16 to 30  31 to 45
+told       0.626   0.616    0.606     0.620     0.616
+sheet      0.778   0.735    0.700     0.683     0.674
+quick      0.805   0.778    0.735     0.715     0.712
+shuffled   0.824   0.818    0.771     0.721     0.684
+reset      0.841   0.821    0.780     0.709     0.665
+whole      0.777   0.729    0.697     0.685     0.677
+
+back
+          1 to 4  5 to 8  9 to 15  16 to 30  31 to 45
+told       0.626   0.612    0.618     0.614     0.620
+sheet      0.898   0.846    0.785     0.702     0.674
+quick      0.888   0.830    0.780     0.722     0.707
+shuffled   0.922   0.891    0.834     0.759     0.707
+reset      0.774   0.770    0.734     0.670     0.647
+whole      0.889   0.848    0.787     0.701     0.677
+
+fast
+          1 to 4  5 to 8  9 to 15  16 to 30  31 to 45
+told       0.627   0.627    0.630     0.617     0.614
+sheet      0.852   0.831    0.767     0.695     0.684
+quick      0.863   0.846    0.822     0.755     0.735
+shuffled   0.885   0.885    0.861     0.783     0.717
+reset      0.883   0.875    0.854     0.762     0.695
+whole      0.855   0.837    0.771     0.699     0.689
+
+new
+          1 to 4  5 to 8  9 to 15  16 to 30  31 to 45
+told       0.625   0.627    0.615     0.604     0.603
+sheet      0.819   0.821    0.782     0.719     0.681
+quick      0.814   0.788    0.752     0.709     0.712
+shuffled   0.825   0.829    0.796     0.723     0.691
+reset      0.768   0.794    0.752     0.673     0.647
+whole      0.814   0.827    0.787     0.724     0.685
+
+Paired by world, moments 5 to 15, mean [95% interval]
+
+1. Share of the distance from no past (quick) to being told that is closed
+   sheet     usual  30% [19, 37] | three  27% [21, 33] | back  -5% [-13, 1] | fast  20% [14, 25] | new -21% [-34, -9]
+   shuffled  usual -22% [-30, -12] | three -27% [-42, -12] | back -31% [-39, -24] | fast -19% [-26, -12] | new -29% [-49, -9]
+   reset     usual -23% [-53, -4] | three -31% [-57, -15] | back  28% [-1, 49] | fast -15% [-31, -2] | new  -2% [-19, 12]
+   whole     usual  26% [14, 34] | three  30% [22, 37] | back  -6% [-15, -1] | fast  18% [11, 23] | new -25% [-36, -13]
+
+told minus sheet
+   usual   -0.083 [-0.090, -0.077] above 0 in 0 of 8
+   three   -0.103 [-0.119, -0.084] above 0 in 0 of 8
+   back    -0.191 [-0.238, -0.149] above 0 in 0 of 8
+   fast    -0.162 [-0.189, -0.138] above 0 in 0 of 8
+   new     -0.177 [-0.203, -0.151] above 0 in 0 of 8
+
+quick minus sheet
+   usual    0.035 [0.020, 0.047] above 0 in 7 of 8
+   three    0.038 [0.029, 0.048] above 0 in 8 of 8
+   back    -0.009 [-0.021, 0.002] above 0 in 3 of 8
+   fast     0.040 [0.026, 0.053] above 0 in 8 of 8
+   new     -0.031 [-0.051, -0.012] above 0 in 1 of 8
+
+shuffled minus sheet
+   usual    0.061 [0.046, 0.075] above 0 in 8 of 8
+   three    0.076 [0.051, 0.100] above 0 in 8 of 8
+   back     0.048 [0.029, 0.068] above 0 in 8 of 8
+   fast     0.079 [0.052, 0.104] above 0 in 8 of 8
+   new      0.012 [-0.009, 0.038] above 0 in 4 of 8
+
+reset minus sheet
+   usual    0.062 [0.046, 0.080] above 0 in 8 of 8
+   three    0.082 [0.062, 0.109] above 0 in 8 of 8
+   back    -0.060 [-0.121, -0.001] above 0 in 2 of 8
+   fast     0.071 [0.045, 0.098] above 0 in 8 of 8
+   new     -0.029 [-0.056, 0.005] above 0 in 1 of 8
+
+whole minus sheet
+   usual    0.005 [0.002, 0.006] above 0 in 7 of 8
+   three   -0.004 [-0.008, -0.000] above 0 in 3 of 8
+   back     0.002 [-0.002, 0.007] above 0 in 6 of 8
+   fast     0.005 [-0.000, 0.010] above 0 in 6 of 8
+   new      0.005 [0.001, 0.010] above 0 in 5 of 8
+
+2. With age: a new stretch early in life (stretches 2 to 16) minus late (32 to 45), moments 5 to 15
+   told      -0.005 [-0.015, 0.005] above 0 in 2 of 8
+   sheet      0.012 [-0.003, 0.028] above 0 in 6 of 8
+   quick      0.001 [-0.018, 0.019] above 0 in 5 of 8
+   shuffled  -0.013 [-0.039, 0.012] above 0 in 3 of 8
+   reset      0.010 [-0.011, 0.029] above 0 in 5 of 8
+   whole      0.010 [-0.006, 0.026] above 0 in 6 of 8
+
+3. When the new kind is there to stay: sheet minus quick, by moments since the switch
+   1 to 4     0.005 [-0.016, 0.027] above 0 in 4 of 8
+   5 to 8     0.033 [0.012, 0.056] above 0 in 7 of 8
+   9 to 15    0.030 [0.010, 0.050] above 0 in 6 of 8
+   16 to 30   0.010 [-0.007, 0.031] above 0 in 5 of 8
+   31 to 45  -0.032 [-0.043, -0.019] above 0 in 0 of 8
+
+loudest place in any test {'quick': 3.9, 'reset': 3.82, 'sheet': 3.94, 'shuffled': 3.99, 'told': nan, 'whole': 3.95}
