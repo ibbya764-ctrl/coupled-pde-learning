@@ -1,0 +1,102 @@
+LEARNING. Error on a new problem after 32 touches on 256 places. About 1 = knows nothing
+
+walls
+stage          1   2-5  6-10  11-20  21-40  41-60
+arm                                              
+alone       0.91  0.93  0.97   0.90   0.93   0.92
+even        0.74  0.74  0.77   0.72   0.75   0.74
+unsigned    0.91  0.83  0.75   0.63   0.57   0.51
+links       0.91  0.84  0.77   0.66   0.60   0.55
+rearranged  0.91  0.88  0.85   0.77   0.78   0.77
+anywhere    0.91  0.84  0.76   0.60   0.52   0.47
+told        0.40  0.38  0.41   0.40   0.40   0.40
+
+flipped
+stage          1   2-5  6-10  11-20  21-40  41-60
+arm                                              
+alone       0.90  0.91  0.95   0.94   0.92   0.91
+even        0.93  0.94  0.99   0.97   0.95   0.95
+unsigned    0.90  0.87  0.87   0.82   0.77   0.76
+links       0.90  0.82  0.77   0.68   0.59   0.54
+rearranged  0.90  0.92  0.98   0.96   0.94   0.94
+anywhere    0.90  0.84  0.76   0.62   0.52   0.47
+told        0.38  0.40  0.39   0.40   0.40   0.39
+
+QUIET SEASON. Same score after so many quiet steps, by how many problems the lesson came from
+
+error
+lesson       60                      20                      8                   
+steps       0     50    200   600   0     50    200   600   0     50    200   600
+kind                                                                             
+kept       0.54  0.54  0.54  0.54  0.65  0.65  0.65  0.65  0.74  0.74  0.74  0.74
+none       0.54  0.72  0.91  0.94  0.65  0.76  0.91  0.94  0.74  0.81  0.92  0.94
+still      0.54  0.94  0.95  0.95  0.65  0.95  0.95  0.95  0.74  0.95  0.95  0.95
+stir       0.54  0.71  0.75  0.78  0.65  0.72  0.76  0.79  0.74  0.76  0.79  0.82
+waves      0.54  0.61  0.65  0.71  0.65  0.63  0.66  0.71  0.74  0.91  0.91  0.92
+waves_own  0.54  0.59  0.59  0.59  0.65  0.60  0.60  0.60  0.74  0.68  0.68  0.67
+by_itself  0.54  0.56  0.56  0.56  0.65  0.60  0.61  0.61  0.74  0.73  0.73  0.73
+louder     0.54  0.59  0.59  0.59  0.65  0.61  0.61  0.61  0.74  0.65  0.65  0.65
+
+share of true links lost
+lesson      60                     20                      8                   
+steps      0     50    200  600   0     50    200   600   0     50    200   600
+kind                                                                           
+kept       0.0  0.00  0.00  0.0  0.02  0.02  0.02  0.02  0.65  0.65  0.65  0.65
+none       0.0  0.90  1.00  1.0  0.02  0.99  1.00  1.00  0.65  1.00  1.00  1.00
+still      0.0  1.00  1.00  1.0  0.02  1.00  1.00  1.00  0.65  1.00  1.00  1.00
+stir       0.0  0.02  0.07  0.1  0.02  0.04  0.08  0.11  0.65  0.11  0.12  0.15
+waves      0.0  0.00  0.00  0.0  0.02  0.05  0.05  0.05  0.65  0.83  0.81  0.78
+waves_own  0.0  0.00  0.00  0.0  0.02  0.01  0.01  0.01  0.65  0.07  0.07  0.07
+by_itself  0.0  0.10  0.10  0.1  0.02  0.21  0.21  0.21  0.65  0.44  0.44  0.44
+louder     0.0  0.00  0.00  0.0  0.02  0.01  0.01  0.01  0.65  0.13  0.12  0.12
+
+share of walls breached
+lesson       60                      20                      8                   
+steps       0     50    200   600   0     50    200   600   0     50    200   600
+kind                                                                             
+kept       0.04  0.04  0.04  0.04  0.03  0.03  0.03  0.03  0.01  0.01  0.01  0.01
+none       0.04  0.00  0.00  0.00  0.03  0.00  0.00  0.00  0.01  0.00  0.00  0.00
+still      0.04  0.00  0.00  0.00  0.03  0.00  0.00  0.00  0.01  0.00  0.00  0.00
+stir       0.04  0.67  0.92  0.94  0.03  0.71  0.92  0.94  0.01  0.75  0.92  0.94
+waves      0.04  0.14  0.32  0.75  0.03  0.10  0.23  0.59  0.01  0.02  0.05  0.12
+waves_own  0.04  0.01  0.02  0.02  0.03  0.04  0.05  0.05  0.01  0.28  0.29  0.29
+by_itself  0.04  0.00  0.00  0.00  0.03  0.00  0.00  0.00  0.01  0.01  0.01  0.01
+louder     0.04  0.01  0.01  0.01  0.03  0.07  0.07  0.07  0.01  0.23  0.24  0.23
+
+Paired by world, mean [95% interval]
+problems 41-60, walls: alone minus links                  0.374 [0.362, 0.387] above 0 in 24 of 24
+problems 41-60, walls: even minus links                   0.189 [0.181, 0.198] above 0 in 24 of 24
+problems 41-60, walls: unsigned minus links              -0.037 [-0.040, -0.035] above 0 in 0 of 24
+problems 41-60, walls: rearranged minus links             0.215 [0.205, 0.225] above 0 in 24 of 24
+problems 41-60, walls: anywhere minus links              -0.076 [-0.082, -0.069] above 0 in 0 of 24
+problems 41-60, walls: told minus links                  -0.153 [-0.159, -0.147] above 0 in 0 of 24
+problems 41-60, flipped: alone minus links                0.367 [0.356, 0.380] above 0 in 24 of 24
+problems 41-60, flipped: even minus links                 0.402 [0.390, 0.416] above 0 in 24 of 24
+problems 41-60, flipped: unsigned minus links             0.213 [0.205, 0.220] above 0 in 24 of 24
+problems 41-60, flipped: rearranged minus links           0.393 [0.381, 0.406] above 0 in 24 of 24
+problems 41-60, flipped: anywhere minus links            -0.078 [-0.086, -0.070] above 0 in 0 of 24
+problems 41-60, flipped: told minus links                -0.151 [-0.160, -0.142] above 0 in 0 of 24
+lesson 60, 200 quiet steps: none minus waves_own          0.314 [0.296, 0.332] above 0 in 24 of 24
+lesson 60, 200 quiet steps: stir minus waves_own          0.157 [0.145, 0.168] above 0 in 24 of 24
+lesson 60, 200 quiet steps: waves minus waves_own         0.052 [0.040, 0.065] above 0 in 24 of 24
+lesson 60, 200 quiet steps: by_itself minus waves_own    -0.037 [-0.042, -0.031] above 0 in 1 of 24
+lesson 60, 200 quiet steps: louder minus waves_own       -0.005 [-0.010, 0.000] above 0 in 10 of 24
+lesson 60, 50 steps: before quiet minus after, waves_own -0.048 [-0.053, -0.043] above 0 in 0 of 24
+lesson 60, 200 steps: before quiet minus after, waves_own -0.050 [-0.055, -0.044] above 0 in 0 of 24
+lesson 60, 600 steps: before quiet minus after, waves_own -0.047 [-0.053, -0.042] above 0 in 0 of 24
+lesson 20, 200 quiet steps: none minus waves_own          0.312 [0.294, 0.330] above 0 in 24 of 24
+lesson 20, 200 quiet steps: stir minus waves_own          0.156 [0.146, 0.166] above 0 in 24 of 24
+lesson 20, 200 quiet steps: waves minus waves_own         0.055 [0.048, 0.065] above 0 in 24 of 24
+lesson 20, 200 quiet steps: by_itself minus waves_own     0.003 [-0.005, 0.011] above 0 in 15 of 24
+lesson 20, 200 quiet steps: louder minus waves_own        0.008 [0.002, 0.014] above 0 in 18 of 24
+lesson 20, 50 steps: before quiet minus after, waves_own  0.044 [0.038, 0.050] above 0 in 24 of 24
+lesson 20, 200 steps: before quiet minus after, waves_own  0.043 [0.037, 0.049] above 0 in 24 of 24
+lesson 20, 600 steps: before quiet minus after, waves_own  0.046 [0.040, 0.052] above 0 in 24 of 24
+lesson 8, 200 quiet steps: none minus waves_own           0.247 [0.230, 0.264] above 0 in 24 of 24
+lesson 8, 200 quiet steps: stir minus waves_own           0.111 [0.100, 0.123] above 0 in 24 of 24
+lesson 8, 200 quiet steps: waves minus waves_own          0.237 [0.220, 0.256] above 0 in 24 of 24
+lesson 8, 200 quiet steps: by_itself minus waves_own      0.055 [0.046, 0.064] above 0 in 24 of 24
+lesson 8, 200 quiet steps: louder minus waves_own        -0.023 [-0.031, -0.015] above 0 in 4 of 24
+lesson 8, 50 steps: before quiet minus after, waves_own   0.060 [0.051, 0.070] above 0 in 24 of 24
+lesson 8, 200 steps: before quiet minus after, waves_own  0.061 [0.053, 0.070] above 0 in 24 of 24
+lesson 8, 600 steps: before quiet minus after, waves_own  0.063 [0.054, 0.072] above 0 in 24 of 24
