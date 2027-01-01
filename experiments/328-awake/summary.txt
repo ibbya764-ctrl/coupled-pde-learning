@@ -1,0 +1,106 @@
+Season 3. Error after 32 touches
+stage               1    2-5   6-10  11-20  21-40
+arm    history                                   
+law    ABC      0.766  0.780  0.762  0.725  0.734
+       OBC      0.763  0.780  0.764  0.726  0.733
+       ABX      0.816  0.785  0.766  0.765  0.774
+told   ABC      0.715  0.742  0.723  0.703  0.720
+       OBC      0.763  0.756  0.728  0.706  0.719
+       ABX      0.788  0.768  0.750  0.749  0.758
+store  ABC      0.768  0.749  0.724  0.705  0.718
+       OBC      0.765  0.767  0.738  0.710  0.721
+       ABX      0.817  0.784  0.763  0.764  0.774
+whole  ABC      0.765  0.771  0.750  0.719  0.731
+       OBC      0.763  0.780  0.763  0.725  0.733
+       ABX      0.815  0.783  0.765  0.765  0.774
+alone  ABC      0.759  0.751  0.732  0.708  0.722
+       OBC      0.766  0.777  0.747  0.713  0.722
+       ABX      0.811  0.775  0.755  0.756  0.764
+medium ABC      0.759  0.751  0.732  0.708  0.723
+       OBC      0.765  0.779  0.749  0.715  0.722
+       ABX      0.811  0.776  0.758  0.759  0.767
+
+Whole seasons
+season              1      2      3
+arm    history                     
+law    ABC      0.718  0.730  0.741
+       OBC      0.728  0.722  0.740
+       ABX      0.718  0.730  0.773
+told   ABC      0.718  0.719  0.718
+       OBC      0.728  0.717  0.722
+       ABX      0.718  0.719  0.756
+store  ABC      0.719  0.721  0.720
+       OBC      0.731  0.720  0.726
+       ABX      0.719  0.721  0.772
+whole  ABC      0.718  0.727  0.735
+       OBC      0.728  0.722  0.740
+       ABX      0.718  0.727  0.773
+alone  ABC      0.718  0.721  0.724
+       OBC      0.731  0.721  0.729
+       ABX      0.718  0.721  0.763
+medium ABC      0.717  0.721  0.724
+       OBC      0.729  0.721  0.730
+       ABX      0.717  0.721  0.766
+
+Paired by world, mean [95% interval]
+
+1. Half and half (A, B, X), all 40 problems: one law minus each
+   told      0.017 [0.015, 0.018] above 0 in 32 of 32
+   store     0.001 [-0.000, 0.002] above 0 in 20 of 32
+   whole     0.000 [-0.000, 0.001] above 0 in 22 of 32
+   alone     0.010 [0.008, 0.012] above 0 in 31 of 32
+   medium    0.007 [0.006, 0.009] above 0 in 32 of 32
+
+2. Half and half: each minus medium
+   law       0.007 [0.006, 0.009] above 0 in 32 of 32
+   told     -0.009 [-0.010, -0.008] above 0 in 0 of 32
+   store     0.006 [0.005, 0.008] above 0 in 30 of 32
+   whole     0.007 [0.006, 0.008] above 0 in 31 of 32
+   alone    -0.003 [-0.003, -0.002] above 0 in 2 of 32
+
+3. C after A, B, first ten problems: one law minus each
+   told      0.040 [0.035, 0.045] above 0 in 32 of 32
+   store     0.031 [0.026, 0.036] above 0 in 32 of 32
+   whole     0.010 [0.004, 0.015] above 0 in 29 of 32
+   alone     0.027 [0.022, 0.032] above 0 in 30 of 32
+   medium    0.027 [0.022, 0.032] above 0 in 31 of 32
+
+4. C after A, B, first ten: each minus medium
+   law       0.027 [0.022, 0.032] above 0 in 31 of 32
+   told     -0.013 [-0.016, -0.010] above 0 in 2 of 32
+   store    -0.004 [-0.008, -0.000] above 0 in 10 of 32
+   whole     0.017 [0.012, 0.023] above 0 in 25 of 32
+   alone     0.000 [-0.000, 0.001] above 0 in 15 of 32
+
+5. Gain from having met A, first ten problems of C: O, B, C minus A, B, C
+   law       0.001 [-0.000, 0.002] above 0 in 18 of 32
+   told      0.013 [0.010, 0.016] above 0 in 32 of 32
+   store     0.014 [0.008, 0.020] above 0 in 25 of 32
+   whole     0.010 [0.005, 0.016] above 0 in 23 of 32
+   alone     0.018 [0.013, 0.024] above 0 in 28 of 32
+   medium    0.020 [0.015, 0.025] above 0 in 30 of 32
+
+6. Share of places whose waking lesson had learned mostly from their own kind (A or B)
+   whole    half and half, far from the border  0.500 [0.500, 0.500] above 0 in 32 of 32 
+            half and half, within two of it     0.500 [0.500, 0.500] above 0 in 32 of 32 
+            C                                   0.991 [0.985, 0.995] above 0 in 32 of 32
+   alone    half and half, far from the border  0.823 [0.795, 0.845] above 0 in 32 of 32 
+            half and half, within two of it     0.645 [0.631, 0.657] above 0 in 32 of 32 
+            C                                   0.948 [0.934, 0.960] above 0 in 32 of 32
+   medium   half and half, far from the border  0.800 [0.784, 0.814] above 0 in 32 of 32 
+            half and half, within two of it     0.636 [0.627, 0.644] above 0 in 32 of 32 
+            C                                   0.958 [0.947, 0.967] above 0 in 32 of 32
+
+7. Half and half: does waking get better or worse with time? Share right, problems 21-40 minus 1-20
+   alone     0.019 [-0.002, 0.038] above 0 in 19 of 32
+   medium    0.015 [-0.004, 0.033] above 0 in 20 of 32
+
+slots used by the end of life
+history  ABC  OBC  ABX
+arm                   
+law        0    0    0
+told       2    3    2
+store      8    8    8
+whole      2    2    2
+alone      4    4    3
+medium     3    4    3
