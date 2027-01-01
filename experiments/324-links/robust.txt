@@ -1,0 +1,13 @@
+kind              kept  none  stir  waves_own
+setting                                      
+as run            0.64  0.91  0.75       0.59
+fade 1%           0.64  0.83  0.73       0.54
+fade 4%           0.64  0.93  0.82       0.64
+own level 0.7     0.64  0.91  0.75       0.61
+own level 0.9     0.64  0.91  0.75       0.68
+twice the jitter  0.64  0.91  0.75       0.61
+4 regions         0.60  0.90  0.71       0.55
+16 regions        0.72  0.94  0.83       0.68
+steps 500 largest difference from the solved state 1.9e-02
+steps 2000 largest difference from the solved state 7.1e-06
+steps 20000 largest difference from the solved state 8.8e-15

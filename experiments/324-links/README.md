@@ -49,3 +49,39 @@ The quiet season follows lessons of 60, 20 or 8 problems.
 7. Travelling matters for young lessons only. by_itself is worse than waves_own by more than 0.03 at 8 problems, and no worse at 60.
 
 One held-out run, no changes to links.py or run.py.
+
+## Results, seeds 3001–3024
+
+`python run.py results 3001 3024` took 95 s. Full tables in summary.txt. All seven predictions held.
+
+**Short links can hold a way of learning.** Error on a new problem after 32 touches, problems 41–60:
+
+| | Alone | Equal links | Learned links without signs | **Learned links** | Same links, wrong places | Paths between any two places | Told |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Walls only | 0.92 | 0.74 | 0.51 | **0.55** | 0.77 | 0.47 | 0.40 |
+| Half the places upside down | 0.91 | 0.95 | 0.76 | **0.54** | 0.94 | 0.47 | 0.39 |
+
+**Its own activity can keep the lesson, and the kind of activity decides.** After 200 quiet steps with fading links:
+
+| Activity | Error after a lesson of 60 | After 20 | After 8 | True links lost (60) | Walls breached (60) |
+|---|---:|---:|---:|---:|---:|
+| The lesson as it was | 0.54 | 0.65 | 0.74 | 0% | 4% |
+| None | 0.91 | 0.91 | 0.92 | 100% | 0% |
+| Each place stirs separately | 0.95 | 0.95 | 0.95 | 100% | 0% |
+| Graded stirring | 0.75 | 0.76 | 0.79 | 7% | 92% |
+| All or nothing, fixed level | 0.65 | 0.66 | 0.91 | 0% | 32% |
+| **All or nothing, own level** | **0.59** | **0.60** | **0.68** | 0% | 2% |
+| Control: links judge themselves | 0.56 | 0.61 | 0.73 | 10% | 0% |
+| Control: the lesson turned up | 0.59 | 0.61 | 0.65 | 0% | 1% |
+
+1. **Silence forgets everything. Graded stirring forgets the differences.** It kept what belongs together and slowly joined what does not, until the sheet had nearly one region. A little leaks through each wall, the two sides then move together a little, and that is taken as evidence that they belong together.
+2. **Firing that is all or nothing keeps both.** A front crosses a link or it does not, so small leaks are not rewarded. The lesson was as good after 600 steps as after 50. This is why an excitable sheet, the kind used since E301, may matter: graded spreading and firing fronts have different memories.
+3. **The level has to be the sheet's own.** One fixed level for everyone slowly let walls fall and wiped out young lessons. Comparing each link with the strongest one nearby needs no fixed level.
+4. **A young lesson got better in the quiet. It did not learn anything new.** Error fell from 0.74 to 0.68 after eight problems, and from 0.65 to 0.60 after twenty. Turning up the lesson as it was did as well. The sheet stopped holding back.
+5. **It also became sure of things that are not so.** After only eight problems, 29% of walls were breached and stayed that way.
+
+**What did not come out.** For a mature lesson, quiet cost a little (0.05), because the lesson became too strong. There the simpler rule, with nothing travelling, did better (0.56). Travelling activity helped clearly only for the youngest lessons, where it recovered true links that a link judging itself lost (7% lost against 44%). Short links were worse than paths between any two places by 0.08.
+
+**Checks.** Stepping the local equation in small steps reaches the solved state used in the code, with a difference below 0.00001. `robust.py` varied fading, the level, jitter and the number of regions on eight held-out worlds. waves_own beat graded stirring and silence in every setting. With a level of 0.9 it did slightly worse than the lesson it started from (0.68 against 0.64).
+
+**Limits.** The learning rule, the two kinds of activity and the four fifths are supplied. Waves are idealised: each place fires once per step and passes the signal on perfectly. The world has clean walls that never move. Whether a sheet that maintains itself can still take in a changed world is not tested here. Not independently reviewed.
