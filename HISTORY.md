@@ -83,3 +83,4 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [324-links](experiments/324-links/README.md) | E324 – A lesson in the links, kept by the sheet's own stirring |
 | [325-openness](experiments/325-openness/README.md) | E325 – How much inner life can a learner afford? |
 | [326-method](experiments/326-method/README.md) | E326 – The A, B, C, A test again |
+| [327-propagation](experiments/327-propagation/README.md) | E327 – The way an experience spreads says which lesson to use |

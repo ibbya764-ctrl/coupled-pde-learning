@@ -1,3 +1,16 @@
+# Roadmap after E327
+
+**The central test has passed once, by a small margin, in a small world.** Proposals 1 to 3 of the section below were tried together, guided by the owner's idea that the way an experience spreads through the medium can tell it what it is experiencing. Lessons that conflict are now kept apart, and called back by how touches spread. Lasting trust in the last lesson hides the gain on the first problem.
+
+**Proposals, in the order I would take them.** For the owner to weigh.
+
+1. **Put the lessons themselves into the medium.** The store of lessons and the choice among them are still arithmetic over the whole sheet. Let each place hold its lessons, and let neighbours settle by themselves which one is awake, as regions of a pattern do. Then ask whether two halves of a sheet can use different lessons at once.
+2. **Learn how long to trust a habit.** Carrying trust over steadies recall and slows it. The sheet could set this from how often its first impressions proved right. This is learning about its own learning.
+3. **A harder world.** More styles, some that share parts, and differences that are not a matter of direction. Spreading may lose its lead there, or show it more clearly.
+4. **An independent review** of E301–327.
+
+---
+
 # Roadmap after E326
 
 **The central test has now failed twice, and the second failure says more.** Proposal 1 of the section below was carried out. A's method does travel to new places when it lives in how links form. A conflicting B blends it away. If copies are kept, the sheet is slow to find the right one: handed its own stored copy, it regains most of what is missing.
