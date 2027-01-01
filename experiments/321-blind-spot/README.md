@@ -1,6 +1,6 @@
 # E321 | Can a medium find a fault in itself?
 
-**Status: a plan for the owner to read. Nothing has been built or run.** Numbers and predictions will be fixed after a pilot and committed before any held-out seed is opened.
+The plan below was read and approved by the owner before anything was built. The protocol and predictions that follow it were committed before seeds 2701–2724.
 
 ## The question
 
@@ -70,3 +70,35 @@ The second and last rows matter most. To a single part, a slowed world and its o
 2. **In the sheet.** The clock becomes how quickly a place recovers after firing, which is part of the medium. Only if stage 1 supports expectations 1 and 3.
 
 Pilot seeds 1601–1612. Held-out 2701–2724, opened once. At most three pilot designs, all kept. If the third shows nothing, it is written up as a failure.
+
+## Protocol for stage 1, after the pilot
+
+`clocks.py`, 16 parts on a 4 x 4 torus, 9 things with 3 beats each, 800 events before the change and 2400 after. An event reaches one part and its four neighbours. Everything is in log time, where "twice as long" is a difference. Changes are a factor of 1.5 either way. The world's pace also wanders by 15% throughout. Times are noisy by 4%.
+
+**How blame is assigned (`compare`).** A part holds itself at fault only as far as two witnesses agree: its own past (everything familiar now seems off by the same amount) and its neighbours (they read the same event differently from before). Off from my past but in step with my neighbours means the world changed. Out of step with a neighbour while nothing seems off to me means the neighbour changed. This rule is supplied.
+
+| Arm | What it does |
+|---|---|
+| separate, separate_fast | Relearns each thing on its own, at two speeds |
+| no_deep | Adds the middle layer and never touches its clock |
+| persist | Passes whatever lasts in the middle layer to the clock, asking nobody |
+| average | Moves its clock towards its neighbours |
+| compare | As above |
+| ..._earned | Nudges, waits for six events, keeps the nudge only if it did what was predicted, and learns from it how its clock responds |
+| told | Knows the answer |
+| compare (relations), (silent) | Neighbours say only how beats compare with one another, or nothing |
+| compare_used_to_it, compare_bends | Gets used to neighbours faster. Familiar expectations bend faster |
+
+Two additions to the plan. In `relay` every part drifts once, a quarter at a time and each quarter its own way. In the `unknown` half, parts do not know how their clock responds to adjustment, and for some it responds backwards.
+
+**How this design came about.** Three pilot designs on seeds 1601–1608, the limit set above. All are in `early/`, where 2b is design 2 with a longer life and the relay. In the first, parts got used to their neighbours' drift before they could act on it. In the second, familiar expectations bent to fit the fault and hid it. This is the third.
+
+**Predictions.**
+1. With a middle layer, unmet things are largely right already. Relearning separately leaves an error about five times as large at either speed. A lesson not met since before the change also stays valid.
+2. Moving the clock does **not** improve a part's own predictions. no_deep predicts as well as compare. Correct blame matters only between parts: after the relay, lessons passed in translated raw times are worse under no_deep.
+3. Persist blames itself for a slower world. Compare and average do not.
+4. Compare spoils healthy parts less than average does, at every share up to 75%, and corrects drifted parts better at 50 and 75%. This replaces the plan's guess that a majority would lead it the wrong way.
+5. When every part drifts together, nobody corrects anything except persist, which cannot tell that case from a slower world.
+6. In relay, compare keeps most parts near their original clocks, though every one of them has failed.
+7. Relations pass lessons with no translation as well as translated raw times do or better, and a medium that hears only relations corrects nothing.
+8. When a part does not know how its clock responds, changing freely runs away. Earning change stays stable and corrects part of the fault. When it does know, earning is slower than changing freely.
