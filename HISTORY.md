@@ -85,3 +85,4 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [326-method](experiments/326-method/README.md) | E326 – The A, B, C, A test again |
 | [327-propagation](experiments/327-propagation/README.md) | E327 – The way an experience spreads says which lesson to use |
 | [328-awake](experiments/328-awake/README.md) | E328 – Lessons held by the medium, and different lessons awake in different places |
+| [329-moving](experiments/329-moving/README.md) | E329 – A world that moves |

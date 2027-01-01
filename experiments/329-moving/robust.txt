@@ -1,0 +1,24 @@
+
+three, moments 5 to 15: quick minus sheet | share of the distance from quick to told that is closed
+   as run                                0.029 [0.022, 0.034] | 31%
+   slower shift (.05)                    0.009 [-0.004, 0.021] | 10%
+   faster shift (.2)                     0.030 [0.026, 0.034] | 32%
+   no trace                              0.013 [0.001, 0.024] | 9%
+   half the life                         0.022 [0.018, 0.026] | 26%
+   twice the life                        0.031 [0.027, 0.036] | 35%
+   4 touches                             0.025 [0.012, 0.036] | 12%
+   32 touches                            0.023 [0.020, 0.026] | 41%
+   two or three kinds at once in life    0.029 [0.026, 0.033] | 38%
+   only one kind at a time in life      -0.019 [-0.027, -0.012] | -23%
+
+new, moments 5 to 15: quick minus sheet | share of the distance from quick to told that is closed
+   as run                               -0.051 [-0.066, -0.035] | -57%
+   slower shift (.05)                   -0.078 [-0.095, -0.059] | -87%
+   faster shift (.2)                    -0.028 [-0.039, -0.015] | -31%
+   no trace                             -0.025 [-0.040, -0.013] | -18%
+   half the life                        -0.040 [-0.052, -0.029] | -44%
+   twice the life                       -0.046 [-0.058, -0.035] | -52%
+   4 touches                             0.000 [-0.014, 0.015] | 0%
+   32 touches                           -0.017 [-0.026, -0.007] | -33%
+   two or three kinds at once in life   -0.051 [-0.066, -0.036] | -52%
+   only one kind at a time in life      -0.042 [-0.056, -0.028] | -51%

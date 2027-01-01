@@ -1,0 +1,448 @@
+===== 01_halves.py
+16 touches of 256. Error on the first problem of a layout never seen (1 = knowing nothing)
+world                right way  A way  B way  blend of A and B | pieces: along from one, across from the other | layout told
+long,short (A)          0.856    0.856    0.970    0.885          |    0.856                                | 0.648  best strengths (6.4, 0.2) pieces (6.4, 0.2)
+short,long (B)          0.835    0.927    0.835    0.878          |    0.835                                | 0.66  best strengths (0.2, 6.4) pieces (0.2, 6.4)
+long,long (new)         0.744    0.777    0.786    0.753          |    0.762                                | 0.394  best strengths (3.2, 1.6) pieces (6.4, 6.4)
+short,short (new)       0.942    0.978    0.974    0.948          |    0.942                                | 0.882  best strengths (0.4, 0.4) pieces (0.2, 0.2)
+
+32 touches of 256. Error on the first problem of a layout never seen (1 = knowing nothing)
+world                right way  A way  B way  blend of A and B | pieces: along from one, across from the other | layout told
+long,short (A)          0.779    0.779    0.917    0.837          |    0.779                                | 0.519  best strengths (6.4, 0.2) pieces (6.4, 0.2)
+short,long (B)          0.753    0.906    0.753    0.804          |    0.753                                | 0.53  best strengths (0.2, 3.2) pieces (0.2, 3.2)
+long,long (new)         0.640    0.691    0.683    0.651          |    0.663                                | 0.343  best strengths (1.6, 1.6) pieces (6.4, 3.2)
+short,short (new)       0.912    0.963    0.946    0.916          |    0.912                                | 0.792  best strengths (0.4, 0.4) pieces (0.2, 0.2)
+2 s
+
+===== 02_rules.py
+8 touches of 256 each moment. Error on what every place will feel next (1 = knowing nothing). Rows: how the world moves. Columns: what the sheet believes
+                               stays             along            across      stays, flips      along, flips  along and across  half along, half  only this moment
+stays                          0.556             1.077             1.061             1.313             1.311             1.142             1.058             0.930
+along                          1.012             0.572             1.093             1.244             1.240             0.987             1.001             0.886
+across                         0.991             1.097             0.560             1.237             1.242             0.986             0.997             0.863
+stays, flips                   1.302             1.310             1.300             0.547             1.032             1.303             1.049             0.922
+along, flips                   1.308             1.317             1.310             1.034             0.560             1.312             1.059             0.922
+along and across               1.105             0.991             0.992             1.270             1.273             0.550             1.010             0.878
+
+16 touches of 256 each moment. Error on what every place will feel next (1 = knowing nothing). Rows: how the world moves. Columns: what the sheet believes
+                               stays             along            across      stays, flips      along, flips  along and across  half along, half  only this moment
+stays                          0.460             0.948             0.942             1.289             1.292             0.999             1.028             0.788
+along                          0.900             0.470             0.962             1.220             1.223             0.900             0.962             0.767
+across                         0.984             1.049             0.484             1.384             1.379             0.972             1.100             0.828
+stays, flips                   1.234             1.241             1.235             0.493             0.917             1.236             0.976             0.778
+along, flips                   1.317             1.310             1.315             0.977             0.483             1.313             1.052             0.810
+along and across               1.017             0.966             0.929             1.327             1.324             0.478             1.047             0.814
+6 s
+
+===== 03_learn.py
+8 touches of 256 a moment. Error on the next moment, by how long it has lived with the rule         moments [(0, 5), (5, 10), (10, 20), (20, 40), (40, 80), (80, 160), (160, 240)]
+   told      0    stays               0.91   0.72   0.66   0.63   0.62   0.61   0.62
+   told      0    along               0.92   0.73   0.65   0.62   0.63   0.61   0.61
+   told      0    across              0.90   0.70   0.64   0.62   0.63   0.60   0.60
+   told      0    stays, flips        0.89   0.70   0.63   0.61   0.64   0.61   0.61
+   told      0    along, flips        0.91   0.73   0.62   0.63   0.63   0.61   0.60
+   told      0    along and across    0.91   0.69   0.63   0.61   0.64   0.62   0.61
+   delta     0.1  along               1.08   1.01   0.94   0.82   0.80   0.76   0.74
+   delta     0.1  along, flips        1.05   1.01   0.95   0.90   0.78   0.75   0.70
+   delta     0.4  along               1.08   1.65   0.95   0.82   0.86   0.79   0.75
+   delta     0.4  along, flips        1.05   1.40   1.01   0.93   0.89   0.83   0.78
+   delta     1.0  along               1.22   1.33   1.02   1.01   1.02   0.99   1.01
+   delta     1.0  along, flips        1.13   1.24   1.21   1.12   0.99   1.00   0.99
+   evidence  0    stays               1.03   0.89   0.84   0.77   0.67   0.63   0.63
+   evidence  0    along               1.06   1.01   0.83   0.76   0.71   0.66   0.64
+   evidence  0    across              1.04   0.95   0.84   0.73   0.69   0.65   0.63
+   evidence  0    stays, flips        0.99   0.86   0.82   0.75   0.70   0.65   0.63
+   evidence  0    along, flips        1.03   0.94   0.82   0.77   0.68   0.66   0.62
+   evidence  0    along and across    1.06   1.03   0.90   0.82   0.73   0.67   0.64
+
+16 touches of 256 a moment. Error on the next moment, by how long it has lived with the rule        moments [(0, 5), (5, 10), (10, 20), (20, 40), (40, 80), (80, 160), (160, 240)]
+   told      0    stays               0.86   0.60   0.57   0.52   0.51   0.52   0.53
+   told      0    along               0.86   0.57   0.53   0.53   0.53   0.52   0.53
+   told      0    across              0.83   0.59   0.54   0.55   0.52   0.53   0.54
+   told      0    stays, flips        0.84   0.59   0.55   0.55   0.53   0.53   0.52
+   told      0    along, flips        0.84   0.60   0.56   0.54   0.52   0.52   0.52
+   told      0    along and across    0.82   0.55   0.54   0.54   0.52   0.52   0.53
+   delta     0.1  along               1.07   0.89   0.80   0.76   0.68   0.62   0.61
+   delta     0.1  along, flips        1.03   0.89   0.82   0.79   0.67   0.64   0.61
+   delta     0.4  along               0.99   0.82   0.76   0.67   0.65   0.61   0.60
+   delta     0.4  along, flips        0.97   0.83   0.74   0.66   0.65   0.62   0.59
+   delta     1.0  along               1.02   0.77   0.78   0.70   0.69   0.64   0.65
+   delta     1.0  along, flips        1.02   0.85   0.77   0.70   0.67   0.64   0.64
+   evidence  0    stays               0.98   0.73   0.65   0.57   0.52   0.52   0.53
+   evidence  0    along               0.98   0.71   0.63   0.59   0.56   0.54   0.54
+   evidence  0    across              0.99   0.72   0.68   0.60   0.55   0.54   0.55
+   evidence  0    stays, flips        0.96   0.70   0.62   0.59   0.55   0.53   0.51
+   evidence  0    along, flips        0.97   0.76   0.65   0.59   0.54   0.53   0.52
+   evidence  0    along and across    0.97   0.84   0.67   0.64   0.55   0.54   0.54
+
+what it came to believe after 240 moments, along+flips, 16 touches (stays, along, back, across, ...)
+[-0.14 -0.82  0.04  0.04  0.08 -0.06 -0.02 -0.09 -0.  ]
+3 s
+
+===== 04_both.py
+8 touches a moment. Error on the next moment in the NEW world, which is both at once. Moments [(0, 3), (3, 6), (6, 12), (12, 25), (25, 50), (50, 80)]
+   along + flips    afresh           0.91   0.90   0.88   0.82   0.76   0.68  
+   along + flips    one law          0.73   1.00   0.96   0.91   0.89   0.78  
+   along + flips    one at a time    0.72   0.95   0.88   0.82   0.77   0.69  
+   along + flips    together         0.68   0.73   0.72   0.68   0.70   0.65   both awake 84%
+   along + flips    told             0.69   0.67   0.65   0.61   0.62   0.60  
+   along + across   afresh           0.92   0.86   0.85   0.81   0.79   0.72  
+   along + across   one law          0.73   0.96   0.94   0.90   0.88   0.81  
+   along + across   one at a time    0.76   0.89   0.88   0.85   0.81   0.75  
+   along + across   together         0.70   0.72   0.70   0.69   0.69   0.67   both awake 83%
+   along + across   told             0.67   0.64   0.64   0.62   0.62   0.61  
+   flips + across   afresh           0.99   0.97   0.93   0.88   0.78   0.72  
+   flips + across   one law          1.02   1.22   1.11   1.14   1.13   1.11  
+   flips + across   one at a time    0.91   0.96   0.89   0.87   0.82   0.73  
+   flips + across   together         0.87   0.85   0.77   0.70   0.69   0.67   both awake 82%
+   flips + across   told             1.42   1.06   0.83   0.67   0.63   0.61  
+
+16 touches a moment. Error on the next moment in the NEW world, which is both at once. Moments [(0, 3), (3, 6), (6, 12), (12, 25), (25, 50), (50, 80)]
+   along + flips    afresh           0.89   0.81   0.73   0.62   0.57   0.54  
+   along + flips    one law          0.66   0.99   0.92   0.83   0.82   0.73  
+   along + flips    one at a time    0.65   0.84   0.73   0.62   0.57   0.55  
+   along + flips    together         0.57   0.60   0.57   0.55   0.54   0.53   both awake 86%
+   along + flips    told             0.62   0.58   0.54   0.52   0.52   0.52  
+   along + across   afresh           0.86   0.79   0.73   0.67   0.61   0.56  
+   along + across   one law          0.66   0.96   0.89   0.86   0.80   0.74  
+   along + across   one at a time    0.66   0.84   0.76   0.68   0.61   0.57  
+   along + across   together         0.58   0.56   0.53   0.55   0.53   0.54   both awake 89%
+   along + across   told             0.60   0.55   0.52   0.53   0.52   0.53  
+   flips + across   afresh           0.98   0.95   0.83   0.68   0.59   0.57  
+   flips + across   one law          0.98   1.21   1.14   1.12   1.13   1.17  
+   flips + across   one at a time    0.80   0.88   0.80   0.69   0.60   0.57  
+   flips + across   together         0.65   0.64   0.58   0.54   0.54   0.55   both awake 90%
+   flips + across   told             1.37   0.91   0.64   0.54   0.52   0.53  
+7 s
+
+===== 05_order.py
+8 touches a moment. Error on the next moment in the NEW world (first rule, then second, every moment). Moments [(0, 3), (3, 6), (6, 12), (12, 25), (25, 50), (50, 100)]
+   along then across  afresh                    0.95   0.90   0.89   0.85   0.82   0.76 
+   along then across  one at a time             0.78   0.95   0.91   0.85   0.84   0.78 
+   along then across  second then first only    0.72   0.71   0.70   0.69   0.70   0.68 
+   along then across  together                  0.72   0.71   0.70   0.69   0.70   0.68   right order awake 36%
+   along then across  told                      0.71   0.66   0.63   0.61   0.62   0.61 
+   along then turn    afresh                    1.01   0.98   0.91   0.84   0.73   0.67 
+   along then turn    one at a time             0.80   1.01   0.93   0.85   0.75   0.67 
+   along then turn    second then first only    0.72   0.76   0.71   0.69   0.67   0.64 
+   along then turn    together                  0.72   0.76   0.71   0.69   0.67   0.64   right order awake 50%
+   along then turn    told                      0.76   0.73   0.67   0.63   0.62   0.60 
+   turn then mirror   afresh                    0.99   0.92   0.87   0.81   0.75   0.67 
+   turn then mirror   one at a time             0.89   0.89   0.83   0.79   0.75   0.67 
+   turn then mirror   second then first only    0.89   0.89   0.83   0.79   0.75   0.67 
+   turn then mirror   together                  0.73   0.78   0.77   0.74   0.71   0.66   right order awake 63%
+   turn then mirror   told                      1.14   0.88   0.74   0.64   0.62   0.61 
+   mirror then turn   afresh                    1.04   0.98   0.90   0.84   0.75   0.69 
+   mirror then turn   one at a time             1.03   1.00   0.89   0.83   0.76   0.70 
+   mirror then turn   second then first only    1.03   1.00   0.89   0.83   0.76   0.70 
+   mirror then turn   together                  0.85   0.83   0.80   0.74   0.71   0.68   right order awake 68%
+   mirror then turn   told                      1.16   0.92   0.76   0.66   0.63   0.62 
+
+16 touches a moment. Error on the next moment in the NEW world (first rule, then second, every moment). Moments [(0, 3), (3, 6), (6, 12), (12, 25), (25, 50), (50, 100)]
+   along then across  afresh                    0.90   0.82   0.80   0.71   0.65   0.60 
+   along then across  one at a time             0.69   0.90   0.80   0.73   0.65   0.60 
+   along then across  second then first only    0.59   0.57   0.57   0.56   0.56   0.55 
+   along then across  together                  0.59   0.57   0.57   0.56   0.56   0.55   right order awake 45%
+   along then across  told                      0.65   0.58   0.56   0.54   0.53   0.53 
+   along then turn    afresh                    0.91   0.80   0.73   0.64   0.60   0.55 
+   along then turn    one at a time             0.69   0.88   0.73   0.64   0.60   0.55 
+   along then turn    second then first only    0.53   0.54   0.55   0.55   0.55   0.54 
+   along then turn    together                  0.53   0.54   0.55   0.55   0.55   0.54   right order awake 41%
+   along then turn    told                      0.63   0.57   0.54   0.53   0.53   0.52 
+   turn then mirror   afresh                    0.98   0.84   0.76   0.65   0.58   0.55 
+   turn then mirror   one at a time             0.85   0.82   0.75   0.66   0.58   0.55 
+   turn then mirror   second then first only    0.85   0.82   0.75   0.66   0.58   0.55 
+   turn then mirror   together                  0.62   0.60   0.58   0.59   0.57   0.55   right order awake 76%
+   turn then mirror   told                      1.08   0.73   0.61   0.54   0.53   0.53 
+   mirror then turn   afresh                    1.01   0.94   0.79   0.65   0.59   0.54 
+   mirror then turn   one at a time             0.97   0.90   0.78   0.66   0.59   0.54 
+   mirror then turn   second then first only    0.97   0.90   0.78   0.66   0.59   0.54 
+   mirror then turn   together                  0.62   0.64   0.62   0.59   0.57   0.54   right order awake 77%
+   mirror then turn   told                      1.05   0.75   0.61   0.54   0.54   0.53 
+15 s
+
+===== 06_flows.py
+8 touches a moment. Error on the next moment. Moments [(0, 3), (3, 6), (6, 12), (12, 25), (25, 50), (50, 80)]
+   both at once               afresh           1.00   0.97   0.87   0.75   0.67   0.67 
+   both at once               one at a time    0.98   0.82   0.84   0.86   0.86   0.88 
+   both at once               in any amount    1.00   0.85   0.76   0.67   0.65   0.67   how strongly each came to run [0.94 0.99]
+   both at once               told             0.97   0.77   0.66   0.61   0.60   0.62 
+   along, faster              afresh           0.93   0.87   0.87   0.78   0.71   0.69 
+   along, faster              one at a time    0.92   0.78   0.75   0.78   0.78   0.79 
+   along, faster              in any amount    0.93   0.85   0.81   0.70   0.67   0.67   how strongly each came to run [1.58 0.02]
+   along, faster              told             0.92   0.75   0.66   0.61   0.60   0.62 
+   along, backwards           afresh           0.90   0.81   0.85   0.75   0.70   0.66 
+   along, backwards           one at a time    0.91   0.84   0.86   0.90   0.89   0.89 
+   along, backwards           in any amount    0.90   0.81   0.91   1.05   0.97   0.98   how strongly each came to run [0.02 0.09]
+   along, backwards           told             0.90   0.76   0.67   0.62   0.61   0.60 
+   both, one backwards        afresh           0.95   0.96   0.91   0.78   0.69   0.66 
+   both, one backwards        one at a time    0.95   0.97   1.05   1.07   1.06   1.06 
+   both, one backwards        in any amount    0.94   0.89   0.98   1.17   1.17   1.15   how strongly each came to run [ 1.13 -0.48]
+   both, one backwards        told             0.92   0.77   0.67   0.62   0.60   0.60 
+   turn, slower, and along    afresh           0.91   0.86   0.86   0.73   0.68   0.67 
+   turn, slower, and along    one at a time    0.91   0.80   0.78   0.78   0.77   0.82 
+   turn, slower, and along    in any amount    0.91   0.83   0.77   0.69   0.65   0.66   how strongly each came to run [1.   0.49]
+   turn, slower, and along    told             0.90   0.76   0.67   0.62   0.61   0.62 
+   across (never met)         afresh           0.90   0.83   0.88   0.76   0.69   0.69 
+   across (never met)         one at a time    0.91   0.84   0.88   0.90   0.88   0.89 
+   across (never met)         in any amount    0.90   0.83   0.91   0.94   0.90   0.91   how strongly each came to run [0.34 0.06]
+   across (never met)         told             0.90   0.74   0.67   0.62   0.60   0.61 
+
+16 touches a moment. Error on the next moment. Moments [(0, 3), (3, 6), (6, 12), (12, 25), (25, 50), (50, 80)]
+   both at once               afresh           0.93   0.85   0.72   0.61   0.58   0.55 
+   both at once               one at a time    0.90   0.75   0.81   0.84   0.85   0.83 
+   both at once               in any amount    0.93   0.75   0.63   0.57   0.56   0.56   how strongly each came to run [0.96 0.99]
+   both at once               told             0.88   0.65   0.58   0.54   0.53   0.52 
+   along, faster              afresh           0.87   0.79   0.70   0.62   0.60   0.56 
+   along, faster              one at a time    0.85   0.66   0.65   0.71   0.73   0.71 
+   along, faster              in any amount    0.87   0.72   0.60   0.58   0.58   0.56   how strongly each came to run [ 1.57 -0.  ]
+   along, faster              told             0.84   0.62   0.54   0.53   0.53   0.52 
+   along, backwards           afresh           0.87   0.77   0.68   0.61   0.57   0.55 
+   along, backwards           one at a time    0.87   0.78   0.80   0.84   0.85   0.85 
+   along, backwards           in any amount    0.87   0.76   0.89   1.05   0.95   1.01   how strongly each came to run [-0.05  0.14]
+   along, backwards           told             0.86   0.67   0.58   0.53   0.53   0.52 
+   both, one backwards        afresh           0.94   0.87   0.74   0.60   0.56   0.56 
+   both, one backwards        one at a time    0.93   0.95   1.06   1.04   1.03   1.06 
+   both, one backwards        in any amount    0.93   0.79   0.77   0.91   1.06   1.07   how strongly each came to run [ 0.87 -0.65]
+   both, one backwards        told             0.89   0.65   0.57   0.53   0.52   0.53 
+   turn, slower, and along    afresh           0.91   0.82   0.70   0.59   0.58   0.56 
+   turn, slower, and along    one at a time    0.89   0.72   0.68   0.70   0.72   0.73 
+   turn, slower, and along    in any amount    0.91   0.73   0.60   0.55   0.56   0.55   how strongly each came to run [0.98 0.49]
+   turn, slower, and along    told             0.88   0.65   0.56   0.52   0.54   0.53 
+   across (never met)         afresh           0.86   0.75   0.66   0.59   0.56   0.55 
+   across (never met)         one at a time    0.86   0.76   0.81   0.84   0.82   0.84 
+   across (never met)         in any amount    0.86   0.76   0.83   0.86   0.84   0.86   how strongly each came to run [0.26 0.06]
+   across (never met)         told             0.85   0.65   0.55   0.54   0.52   0.52 
+7 s
+
+===== 07_kinds.py
+8 touches a moment. Error on the next moment in a new world. Moments [(0, 3), (3, 6), (6, 12), (12, 25), (25, 50)]
+   two together                    fresh              1.03   1.01   0.93   0.78   0.71
+   two together                    after 5 worlds     1.02   0.93   0.86   0.81   0.77
+   two together                    after 20 worlds    1.03   0.94   0.84   0.72   0.67
+   two together                    after 40 worlds    1.03   0.94   0.84   0.72   0.67
+   two together                    told               0.91   0.74   0.65   0.64   0.62
+   all three together (never met)  fresh              1.03   1.02   1.00   0.84   0.72
+   all three together (never met)  after 5 worlds     1.02   0.94   0.91   0.82   0.86
+   all three together (never met)  after 20 worlds    1.03   0.95   0.88   0.75   0.70
+   all three together (never met)  after 40 worlds    1.03   0.95   0.87   0.73   0.68
+   all three together (never met)  told               0.91   0.74   0.65   0.65   0.63
+   one, backwards                  fresh              1.00   0.85   0.87   0.77   0.70
+   one, backwards                  after 5 worlds     1.00   0.85   0.82   0.82   0.81
+   one, backwards                  after 20 worlds    1.00   0.83   0.75   0.69   0.67
+   one, backwards                  after 40 worlds    1.00   0.84   0.76   0.69   0.67
+   one, backwards                  told               0.92   0.75   0.66   0.63   0.61
+   faster than ever met            fresh              1.02   0.98   0.96   0.85   0.75
+   faster than ever met            after 5 worlds     1.02   0.96   0.90   0.87   0.88
+   faster than ever met            after 20 worlds    1.02   0.94   0.87   0.77   0.70
+   faster than ever met            after 40 worlds    1.02   0.94   0.87   0.77   0.70
+   faster than ever met            told               0.91   0.73   0.64   0.62   0.62
+   nothing changes                 fresh              1.00   0.80   0.80   0.73   0.69
+   nothing changes                 after 5 worlds     1.00   0.82   0.78   0.75   0.71
+   nothing changes                 after 20 worlds    1.00   0.80   0.74   0.68   0.66
+   nothing changes                 after 40 worlds    1.00   0.81   0.73   0.68   0.66
+   nothing changes                 told               0.91   0.75   0.67   0.65   0.61
+
+16 touches a moment. Error on the next moment in a new world. Moments [(0, 3), (3, 6), (6, 12), (12, 25), (25, 50)]
+   two together                    fresh              0.91   0.86   0.73   0.62   0.58
+   two together                    after 5 worlds     0.91   0.79   0.75   0.75   0.70
+   two together                    after 20 worlds    0.90   0.76   0.68   0.58   0.57
+   two together                    after 40 worlds    0.90   0.75   0.66   0.57   0.56
+   two together                    told               0.86   0.65   0.56   0.54   0.52
+   all three together (never met)  fresh              0.91   0.87   0.74   0.61   0.57
+   all three together (never met)  after 5 worlds     0.91   0.82   0.81   0.80   0.77
+   all three together (never met)  after 20 worlds    0.91   0.78   0.72   0.63   0.58
+   all three together (never met)  after 40 worlds    0.91   0.77   0.69   0.61   0.57
+   all three together (never met)  told               0.86   0.67   0.57   0.52   0.52
+   one, backwards                  fresh              0.85   0.74   0.70   0.61   0.58
+   one, backwards                  after 5 worlds     0.86   0.70   0.69   0.65   0.64
+   one, backwards                  after 20 worlds    0.85   0.68   0.62   0.56   0.55
+   one, backwards                  after 40 worlds    0.85   0.67   0.61   0.56   0.55
+   one, backwards                  told               0.86   0.65   0.58   0.54   0.52
+   faster than ever met            fresh              0.88   0.83   0.72   0.63   0.58
+   faster than ever met            after 5 worlds     0.88   0.82   0.76   0.79   0.76
+   faster than ever met            after 20 worlds    0.88   0.79   0.68   0.62   0.58
+   faster than ever met            after 40 worlds    0.88   0.77   0.67   0.60   0.57
+   faster than ever met            told               0.86   0.64   0.56   0.54   0.51
+   nothing changes                 fresh              0.84   0.66   0.63   0.59   0.58
+   nothing changes                 after 5 worlds     0.85   0.64   0.61   0.60   0.59
+   nothing changes                 after 20 worlds    0.84   0.63   0.57   0.56   0.55
+   nothing changes                 after 40 worlds    0.84   0.63   0.57   0.56   0.55
+   nothing changes                 told               0.86   0.66   0.57   0.54   0.52
+
+Do the lines along which its laws have differed match the hidden kinds (along, across, turning)? spread along its first six lines, then best match of its own three parts to each kind
+   8 [2.54 2.02 1.85 0.78 0.72 0.64] parts x kinds [[0.76, 0.15, 0.5], [0.55, 0.7, 0.59], [0.3, 0.68, 0.63]]
+   8 [3.01 2.14 1.82 0.78 0.69 0.65] parts x kinds [[0.54, 0.68, 0.31], [0.53, 0.65, 0.68], [0.63, 0.31, 0.65]]
+   8 [3.06 1.9  1.7  0.78 0.7  0.61] parts x kinds [[0.3, 0.87, 0.04], [0.69, 0.08, 0.74], [0.63, 0.46, 0.67]]
+   8 [2.68 2.14 1.9  0.85 0.71 0.71] parts x kinds [[0.68, 0.08, 0.67], [0.07, 0.99, 0.33], [0.72, 0.05, 0.66]]
+   16 [2.56 2.29 1.86 0.58 0.54 0.48] parts x kinds [[0.55, 0.54, 0.64], [0.06, 0.69, 0.66], [0.83, 0.49, 0.39]]
+   16 [2.12 1.99 1.82 0.52 0.49 0.46] parts x kinds [[0.69, 0.47, 0.52], [0.55, 0.83, 0.05], [0.47, 0.28, 0.85]]
+   16 [3.08 1.75 1.62 0.69 0.54 0.47] parts x kinds [[0.74, 0.65, 0.39], [0.58, 0.71, 0.2], [0.33, 0.26, 0.89]]
+   16 [2.19 2.13 1.67 0.54 0.5  0.46] parts x kinds [[0.33, 0.7, 0.49], [0.91, 0.26, 0.43], [0.24, 0.66, 0.75]]
+8 s
+
+===== 08_shut.py
+All three kinds together, never met. Error at each moment. Eyes open for moments 1-12, then shut
+   fresh                      0.99 0.86 0.84 0.84 0.85 0.83 0.80 0.76 0.74 0.72 0.70 0.69 0.62 0.63 0.64 0.65 0.65 0.66 0.66 0.66 0.66 0.65 0.65 0.65
+   after 40 worlds            0.99 0.86 0.81 0.77 0.74 0.72 0.70 0.69 0.67 0.64 0.63 0.62 0.55 0.56 0.58 0.60 0.63 0.66 0.70 0.73 0.77 0.81 0.85 0.90
+   believes nothing changes   0.99 0.86 0.85 0.87 0.92 0.95 0.96 0.97 0.98 0.98 0.99 0.99 0.95 1.06 1.12 1.14 1.13 1.09 1.04 1.00 0.96 0.92 0.90 0.87
+   told                       0.99 0.83 0.74 0.68 0.63 0.61 0.59 0.57 0.57 0.56 0.55 0.55 0.48 0.47 0.46 0.44 0.43 0.42 0.40 0.39 0.38 0.37 0.36 0.35
+   after 160 worlds           0.99 0.86 0.81 0.77 0.73 0.71 0.69 0.68 0.66 0.63 0.62 0.61 0.54 0.55 0.57 0.60 0.62 0.66 0.69 0.73 0.77 0.81 0.85 0.89
+
+Match of its own parts to the hidden kinds, if few may be awake at once (1 = the same). Chance level from shuffled worlds
+   20 worlds [0.86 0.99 0.95 0.99 0.99 0.98 0.96 0.98]  mean 0.96   any other turn of the same three lines 0.87
+   40 worlds [0.99 0.98 0.97 0.99 0.98 0.99 0.99 0.99]  mean 0.98   any other turn of the same three lines 0.89
+   80 worlds [1.   0.99 0.98 1.   0.99 1.   1.   0.99]  mean 0.99   any other turn of the same three lines 0.91
+   160 worlds [1.   1.   0.99 1.   0.99 1.   1.   0.99]  mean 0.99   any other turn of the same three lines 0.91
+31 s
+
+===== 09_unbroken.py
+8 touches. Moments since the world switched, unannounced [(0, 4), (4, 8), (8, 15), (15, 30), (30, 50)] | left: last ten mixtures of life. right: all three at once, never met
+   no slow layer     0.003    0.84   0.92   0.87   0.82   0.78   |    0.92   0.95   0.94   0.90   0.86
+   no slow layer     0.01     0.85   0.92   0.86   0.79   0.74   |    0.93   0.95   0.92   0.87   0.82
+   no slow layer     0.03     0.88   0.92   0.83   0.76   0.71   |    0.93   0.94   0.90   0.84   0.77
+   lines             0.01     0.86   0.91   0.80   0.72   0.67   |    0.92   0.93   0.88   0.81   0.73
+   lines             0.03     0.85   0.84   0.75   0.70   0.67   |    0.94   0.91   0.84   0.75   0.70
+   lines             0.1      0.85   0.81   0.76   0.74   0.73   |    0.92   0.86   0.80   0.74   0.74
+   lines rearranged  0.03     0.87   0.91   0.83   0.77   0.73   |    0.94   0.94   0.90   0.85   0.79
+   told when         0        0.85   0.86   0.85   0.84   0.84   |    0.93   0.94   0.96   0.95   0.92
+   told what         0        0.61   0.61   0.61   0.61   0.61   |    0.62   0.62   0.63   0.62   0.62
+
+16 touches. Moments since the world switched, unannounced [(0, 4), (4, 8), (8, 15), (15, 30), (30, 50)] | left: last ten mixtures of life. right: all three at once, never met
+   no slow layer     0.003    0.83   0.87   0.79   0.71   0.64   |    0.88   0.89   0.86   0.80   0.74
+   no slow layer     0.01     0.83   0.85   0.74   0.66   0.59   |    0.91   0.89   0.84   0.76   0.67
+   no slow layer     0.03     0.83   0.81   0.70   0.62   0.58   |    0.92   0.88   0.80   0.70   0.62
+   lines             0.01     0.80   0.77   0.65   0.57   0.56   |    0.90   0.85   0.75   0.63   0.58
+   lines             0.03     0.78   0.69   0.60   0.57   0.57   |    0.89   0.79   0.67   0.59   0.57
+   lines             0.1      0.75   0.66   0.61   0.60   0.60   |    0.86   0.72   0.64   0.60   0.61
+   lines rearranged  0.03     0.82   0.81   0.71   0.64   0.60   |    0.91   0.87   0.81   0.73   0.66
+   told when         0        0.72   0.73   0.71   0.69   0.67   |    0.80   0.81   0.79   0.75   0.74
+   told what         0        0.53   0.53   0.53   0.53   0.53   |    0.52   0.52   0.53   0.52   0.52
+40 s
+
+===== 10_places.py
+16 touches. Moments since the world switched [(0, 4), (4, 8), (8, 15), (15, 30), (30, 45)] 
+| last mixtures of life | all three at once, never met | halves changing differently, never met
+   no slow layer  memory 0.97 evening out 99     0.81 0.84 0.77 0.69 0.62  |  0.90 0.91 0.86 0.78 0.67  |  0.86 0.92 0.87 0.79 0.77  | 
+   no slow layer  memory 0.97 evening out 8      0.76 0.82 0.77 0.71 0.66  |  0.86 0.89 0.88 0.84 0.78  |  0.83 0.91 0.86 0.78 0.77  | 
+   lines          memory 0.95 evening out 99     0.79 0.81 0.77 0.73 0.71  |  0.90 0.88 0.86 0.81 0.78  |  0.86 0.90 0.86 0.81 0.83  | 
+   lines          memory 0.95 evening out 8      0.87 0.94 0.94 0.95 0.95  |  1.02 1.08 1.08 1.08 1.07  |  0.99 1.04 1.05 1.01 1.04  | 
+   lines          memory 0.95 evening out 3      0.91 0.98 0.98 0.99 0.99  |  1.06 1.12 1.12 1.12 1.11  |  1.04 1.08 1.09 1.06 1.09  | 
+   told what      memory 0 evening out 0         0.52 0.53 0.53 0.52 0.52  |  0.53 0.52 0.52 0.53 0.51  |  0.54 0.55 0.55 0.53 0.54  | 
+24 s
+
+===== 11_doubt.py
+16 touches. Moments since the world switched [(0, 4), (4, 8), (8, 15), (15, 30), (30, 45)] 
+| last mixtures of life | all three at once, never met | halves changing differently, never met
+   no slow layer  memory 0.97 evening 99 patch 256   0.84 0.91 0.81 0.70 0.63  |  0.95 0.95 0.89 0.79 0.70  |  0.87 0.92 0.86 0.81 0.78  | 
+   no slow layer  memory 0.97 evening 1 patch 25     0.86 0.93 0.88 0.77 0.74  |  0.97 0.99 0.95 0.92 0.87  |  0.89 0.94 0.91 0.87 0.91  | 
+   lines          memory 0.95 evening 99 patch 256   0.85 0.90 0.76 0.64 0.58  |  0.98 0.97 0.87 0.74 0.64  |  0.88 0.92 0.85 0.78 0.76  | 
+   lines          memory 0.95 evening 2 patch 37     0.83 0.87 0.77 0.67 0.62  |  0.93 0.94 0.88 0.79 0.74  |  0.88 0.90 0.82 0.77 0.80  | 
+   lines          memory 0.95 evening 1 patch 19     0.81 0.86 0.79 0.70 0.66  |  0.91 0.93 0.89 0.83 0.80  |  0.87 0.90 0.84 0.81 0.88  | 
+   lines          memory 0.9 evening 99 patch 256    0.84 0.84 0.68 0.59 0.57  |  1.00 0.94 0.81 0.65 0.57  |  0.89 0.88 0.81 0.76 0.75  | 
+21 s
+
+===== 12_things.py
+16 touches. Two halves that change differently. Moments since the switch [(0, 8), (8, 15), (15, 30), (30, 60), (60, 90)]
+   lines    memory 0.95 evening 99   1.30 1.08 0.95 0.84 0.87   how readily laws pass between neighbours: across the true border, elsewhere [0. 0.]
+   lines    memory 0.95 evening 1    1.53 2.65 1.24 0.89 1.02   how readily laws pass between neighbours: across the true border, elsewhere [0.41 0.5 ]
+   agree    memory 0.95 evening 2    4.29 1.58 1.51 2.53 27.10   how readily laws pass between neighbours: across the true border, elsewhere [0.38 0.5 ]
+   agree    memory 0.95 evening 4    54.34 8.50 168.83 20345.56 6.78   how readily laws pass between neighbours: across the true border, elsewhere [0.41 0.5 ]
+   told     memory 0 evening 0       0.55 0.56 0.55 0.55 0.56   how readily laws pass between neighbours: across the true border, elsewhere [0. 0.]
+21 s
+
+=== medium pilots, seeds 1601-1616. medium_no_trace.py is the first design; p1 to p3 used it. ===
+--- p3, 16 and 8 touches
+16 touches. Moments 5-8, 9-15, 16-30, 31-45 |  ['usual', 'three', 'back', 'fast', 'new']
+told                             .526 .522 .526 .523 | .528 .529 .529 .525 | .528 .530 .522 .528 | .528 .523 .529 .527 | .531 .529 .529 .532
+quick born .05 shift .1 pull     .650 .611 .600 .600 | .714 .649 .612 .615 | .726 .642 .593 .598 | .762 .676 .632 .620 | .687 .623 .605 .604
+quick born .05 shift .03 pull    .680 .620 .587 .585 | .740 .657 .592 .585 | .786 .685 .594 .584 | .795 .709 .622 .591 | .736 .645 .598 .586
+quick born .15 shift .03 pull    .662 .629 .622 .619 | .701 .649 .621 .623 | .731 .664 .617 .621 | .748 .667 .635 .629 | .697 .643 .628 .624
+quick born .015 shift .1 pull    .692 .634 .593 .582 | .793 .719 .676 .655 | .804 .696 .600 .579 | .847 .788 .739 .693 | .743 .658 .601 .585
+reset born .05                   .653 .625 .589 .573 | .751 .679 .598 .574 | .651 .639 .579 .573 | .751 .683 .611 .580 | .662 .627 .594 .576
+sheet .03                        .653 .586 .564 .560 | .712 .621 .574 .569 | .809 .681 .575 .562 | .765 .637 .578 .572 | .793 .706 .645 .597
+sheet .06                        .629 .591 .579 .580 | .679 .615 .583 .582 | .750 .644 .577 .574 | .710 .618 .584 .586 | .755 .675 .616 .585
+sheet .1                         .626 .602 .595 .599 | .664 .622 .599 .596 | .713 .639 .592 .591 | .685 .625 .599 .603 | .727 .656 .614 .601
+sheet .03 pull                   .658 .579 .549 .545 | .728 .634 .576 .563 | .834 .733 .626 .581 | .789 .660 .578 .564 | .816 .756 .726 .706
+sheet .06 pull                   .624 .567 .552 .550 | .698 .616 .576 .570 | .799 .707 .620 .592 | .740 .621 .574 .571 | .800 .753 .729 .717
+true ways .03                    .653 .586 .564 .557 | .718 .624 .573 .566 | .810 .683 .576 .561 | .765 .634 .574 .568 | .794 .708 .656 .619
+true ways .06                    .630 .591 .576 .570 | .686 .614 .581 .576 | .756 .646 .577 .570 | .712 .615 .580 .579 | .759 .682 .630 .596
+true ways .1                     .627 .601 .587 .583 | .671 .620 .592 .585 | .722 .639 .589 .579 | .687 .620 .591 .588 | .734 .665 .620 .593
+shuffled .03                     .745 .669 .612 .574 | .807 .708 .628 .581 | .873 .778 .682 .617 | .868 .790 .719 .639 | .803 .717 .644 .595
+spread of laws along its first ways: learned [0.113  0.0651 0.0354 0.0063 0.0049 0.0043 0.0036 0.0032] true [0.1149 0.0683 0.0276 0.     0.    ]
+41 s
+8 touches. Moments 5-8, 9-15, 16-30, 31-45 |  ['usual', 'three', 'back', 'fast', 'new']
+told                             .614 .613 .617 .617 | .615 .607 .615 .614 | .613 .613 .617 .621 | .619 .623 .617 .617 | .627 .626 .609 .612
+quick born .05 shift .1 pull     .830 .762 .722 .709 | .863 .803 .784 .772 | .888 .806 .733 .710 | .934 .883 .832 .788 | .841 .796 .727 .714
+quick born .05 shift .03 pull    .858 .774 .717 .690 | .878 .794 .748 .715 | .920 .841 .760 .706 | .949 .890 .825 .752 | .869 .817 .731 .700
+quick born .15 shift .03 pull    .840 .772 .744 .741 | .836 .781 .753 .746 | .881 .811 .765 .743 | .911 .852 .779 .753 | .848 .808 .753 .745
+quick born .015 shift .1 pull    .872 .814 .772 .752 | .929 .884 .875 .875 | .935 .866 .798 .761 | .987 .952 .939 .924 | .861 .830 .770 .738
+reset born .05                   .838 .783 .727 .692 | .892 .831 .761 .706 | .802 .763 .718 .687 | .949 .874 .790 .726 | .828 .783 .717 .691
+sheet .03                        .826 .743 .689 .676 | .833 .754 .705 .682 | .926 .843 .754 .691 | .941 .855 .751 .703 | .881 .850 .780 .733
+sheet .06                        .804 .742 .706 .702 | .799 .747 .714 .706 | .884 .804 .736 .710 | .904 .813 .739 .719 | .854 .823 .758 .721
+sheet .1                         .805 .760 .738 .734 | .791 .762 .740 .738 | .860 .793 .748 .741 | .875 .807 .758 .751 | .846 .809 .755 .738
+sheet .03 pull                   .834 .750 .682 .659 | .867 .790 .743 .711 | .971 .896 .841 .786 | .973 .907 .801 .732 | .905 .882 .837 .813
+sheet .06 pull                   .802 .735 .681 .669 | .848 .790 .754 .733 | .951 .881 .836 .798 | .955 .884 .789 .746 | .889 .876 .840 .819
+true ways .03                    .824 .741 .688 .676 | .834 .756 .704 .680 | .926 .842 .752 .690 | .941 .851 .744 .700 | .880 .850 .784 .742
+true ways .06                    .803 .741 .702 .696 | .802 .747 .712 .697 | .886 .805 .735 .703 | .905 .809 .736 .713 | .855 .823 .761 .724
+true ways .1                     .803 .758 .728 .716 | .795 .758 .734 .720 | .864 .794 .741 .723 | .877 .804 .750 .731 | .848 .811 .755 .726
+shuffled .03                     .882 .811 .752 .712 | .890 .819 .766 .725 | .951 .880 .823 .774 | .968 .918 .861 .802 | .893 .855 .778 .727
+spread of laws along its first ways: learned [0.1037 0.0637 0.0366 0.0116 0.0088 0.007  0.0058 0.0049] true [0.1107 0.072  0.0284 0.     0.    ]
+21 s
+--- p7, 16 and 8 touches, second design (traces)
+16 touches. Moments 5-8, 9-15, 16-30, 31-45 |  ['usual', 'three', 'back', 'fast', 'new']
+told                             .526 .522 .526 .523 | .528 .529 .529 .525 | .528 .530 .522 .528 | .528 .523 .529 .527 | .531 .529 .529 .532
+quick born 0.02 shift 0.03       .666 .615 .563 .551 | .746 .672 .585 .560 | .801 .723 .605 .553 | .821 .763 .667 .578 | .733 .654 .572 .553
+quick born 0.02 shift 0.06       .635 .590 .562 .560 | .718 .646 .584 .574 | .753 .666 .569 .555 | .791 .726 .629 .579 | .689 .611 .566 .561
+quick born 0.02 shift 0.1        .618 .582 .569 .569 | .706 .643 .597 .592 | .713 .628 .564 .563 | .774 .708 .627 .599 | .659 .592 .571 .570
+quick born 0.02 shift 0.15       .611 .583 .579 .579 | .706 .654 .620 .617 | .681 .609 .569 .572 | .767 .706 .646 .627 | .641 .586 .577 .579
+quick born 0.05 shift 0.03       .632 .585 .565 .565 | .687 .610 .571 .568 | .745 .660 .571 .559 | .760 .686 .595 .567 | .685 .608 .571 .566
+quick born 0.05 shift 0.06       .614 .580 .575 .577 | .661 .598 .581 .581 | .697 .620 .570 .570 | .725 .648 .590 .581 | .649 .592 .580 .579
+quick born 0.05 shift 0.1        .608 .585 .586 .588 | .652 .602 .594 .594 | .664 .606 .578 .581 | .704 .633 .600 .596 | .631 .591 .589 .589
+quick born 0.05 shift 0.15       .608 .593 .595 .597 | .653 .613 .609 .608 | .643 .604 .588 .591 | .694 .634 .616 .613 | .623 .596 .597 .599
+quick born 0.1 shift 0.03        .618 .583 .578 .580 | .651 .592 .580 .580 | .705 .629 .574 .574 | .715 .640 .586 .578 | .655 .598 .584 .581
+quick born 0.1 shift 0.06        .614 .593 .594 .597 | .636 .599 .595 .596 | .668 .615 .587 .590 | .684 .620 .597 .595 | .634 .601 .598 .598
+quick born 0.1 shift 0.1         .618 .606 .607 .610 | .636 .611 .610 .609 | .650 .617 .600 .604 | .668 .622 .613 .610 | .629 .610 .611 .612
+quick born 0.1 shift 0.15        .626 .617 .619 .621 | .643 .624 .625 .622 | .644 .625 .612 .615 | .662 .629 .627 .624 | .632 .620 .622 .624
+sheet shift 0.06 floor 0.0003    .583 .551 .549 .550 | .630 .575 .561 .560 | .739 .635 .556 .547 | .685 .591 .556 .553 | .744 .672 .609 .564
+sheet shift 0.06 floor 0.001     .583 .553 .551 .552 | .628 .575 .562 .561 | .730 .631 .556 .548 | .680 .591 .558 .555 | .733 .660 .595 .560
+sheet shift 0.06 floor 0.003     .584 .557 .555 .557 | .627 .576 .564 .563 | .715 .626 .557 .552 | .672 .592 .561 .558 | .714 .639 .579 .560
+sheet shift 0.1 floor 0.0003     .572 .556 .556 .559 | .607 .572 .566 .566 | .685 .604 .555 .554 | .635 .576 .561 .561 | .713 .643 .586 .564
+sheet shift 0.1 floor 0.001      .573 .558 .559 .561 | .607 .573 .568 .568 | .679 .603 .557 .556 | .633 .578 .563 .563 | .702 .632 .580 .565
+sheet shift 0.1 floor 0.003      .577 .562 .563 .567 | .608 .575 .571 .571 | .670 .603 .560 .561 | .631 .581 .568 .567 | .685 .615 .577 .570
+sheet shift 0.15 floor 0.0003    .572 .562 .564 .567 | .597 .575 .573 .573 | .649 .593 .560 .563 | .609 .575 .568 .568 | .688 .622 .581 .572
+sheet shift 0.15 floor 0.001     .574 .565 .567 .570 | .599 .576 .575 .575 | .646 .594 .562 .565 | .609 .577 .571 .571 | .679 .615 .580 .574
+sheet shift 0.15 floor 0.003     .580 .570 .572 .577 | .602 .580 .580 .579 | .643 .598 .567 .572 | .612 .582 .576 .576 | .665 .605 .583 .580
+reset born .05 shift .01         .605 .576 .554 .550 | .663 .602 .563 .556 | .613 .581 .545 .546 | .666 .610 .567 .553 | .614 .569 .556 .552
+reset born .05 shift .03         .606 .576 .565 .565 | .662 .600 .571 .568 | .615 .582 .556 .559 | .667 .608 .573 .567 | .611 .572 .568 .566
+past_when .01                    .543 .538 .538 .534 | .582 .561 .552 .548 | .604 .567 .536 .535 | .575 .547 .543 .542 | .707 .660 .619 .580
+spread of laws along its first ways: learned [0.1114 0.0652 0.0343 0.007  0.0061 0.0053 0.0046 0.0041]
+163 s
+8 touches. Moments 5-8, 9-15, 16-30, 31-45 |  ['usual', 'three', 'back', 'fast', 'new']
+told                             .614 .613 .617 .617 | .615 .607 .615 .614 | .613 .613 .617 .621 | .619 .623 .617 .617 | .627 .626 .609 .612
+quick born 0.02 shift 0.03       .821 .767 .703 .665 | .865 .814 .763 .710 | .916 .865 .787 .708 | .945 .918 .874 .810 | .848 .811 .724 .670
+quick born 0.02 shift 0.06       .796 .745 .694 .675 | .854 .810 .767 .724 | .887 .830 .741 .680 | .932 .907 .861 .804 | .825 .786 .703 .672
+quick born 0.02 shift 0.1        .782 .738 .699 .690 | .851 .819 .789 .762 | .863 .803 .721 .686 | .927 .907 .868 .829 | .808 .769 .701 .683
+quick born 0.02 shift 0.15       .778 .742 .714 .711 | .859 .839 .823 .816 | .841 .781 .716 .702 | .930 .914 .892 .871 | .799 .763 .707 .699
+quick born 0.05 shift 0.03       .788 .734 .687 .674 | .825 .772 .715 .677 | .880 .821 .737 .682 | .912 .880 .801 .724 | .827 .785 .703 .678
+quick born 0.05 shift 0.06       .772 .724 .694 .689 | .811 .765 .714 .692 | .850 .788 .715 .686 | .894 .861 .775 .733 | .808 .765 .697 .690
+quick born 0.05 shift 0.1        .763 .725 .705 .704 | .810 .770 .728 .713 | .822 .760 .711 .699 | .885 .852 .779 .754 | .793 .754 .703 .705
+quick born 0.05 shift 0.15       .766 .732 .718 .719 | .816 .785 .751 .743 | .804 .740 .719 .714 | .881 .851 .799 .780 | .788 .756 .710 .717
+quick born 0.1 shift 0.03        .774 .726 .697 .694 | .797 .746 .705 .687 | .854 .794 .729 .694 | .882 .845 .759 .722 | .820 .773 .706 .697
+quick born 0.1 shift 0.06        .768 .731 .710 .709 | .789 .747 .716 .711 | .823 .763 .725 .710 | .866 .823 .759 .738 | .811 .766 .717 .719
+quick born 0.1 shift 0.1         .772 .746 .728 .727 | .793 .759 .733 .731 | .809 .753 .737 .726 | .858 .817 .772 .758 | .809 .772 .729 .737
+quick born 0.1 shift 0.15        .776 .753 .743 .745 | .805 .769 .752 .751 | .797 .748 .751 .739 | .855 .814 .787 .784 | .808 .782 .743 .749
+sheet shift 0.06 floor 0.0003    .742 .686 .664 .659 | .762 .708 .673 .662 | .874 .810 .716 .670 | .881 .798 .705 .678 | .847 .815 .748 .697
+sheet shift 0.06 floor 0.001     .742 .688 .666 .661 | .762 .709 .674 .664 | .868 .805 .715 .671 | .878 .797 .706 .680 | .843 .809 .739 .688
+sheet shift 0.06 floor 0.003     .743 .692 .672 .666 | .762 .712 .678 .668 | .858 .796 .713 .675 | .870 .794 .707 .685 | .835 .799 .724 .682
+sheet shift 0.1 floor 0.0003     .729 .686 .675 .670 | .736 .696 .678 .673 | .837 .775 .702 .678 | .843 .763 .700 .687 | .831 .798 .727 .686
+sheet shift 0.1 floor 0.001      .731 .690 .678 .673 | .737 .699 .680 .675 | .833 .773 .704 .681 | .840 .764 .702 .690 | .828 .793 .721 .686
+sheet shift 0.1 floor 0.003      .737 .698 .685 .679 | .740 .703 .685 .680 | .827 .771 .708 .686 | .835 .766 .707 .699 | .822 .785 .714 .688
+sheet shift 0.15 floor 0.0003    .732 .700 .690 .684 | .725 .697 .689 .686 | .814 .762 .707 .689 | .814 .752 .707 .702 | .824 .789 .718 .692
+sheet shift 0.15 floor 0.001     .735 .705 .693 .687 | .730 .700 .691 .689 | .812 .762 .710 .690 | .812 .753 .709 .705 | .822 .786 .717 .695
+sheet shift 0.15 floor 0.003     .741 .713 .701 .696 | .735 .707 .697 .696 | .810 .762 .715 .698 | .811 .757 .717 .714 | .821 .781 .720 .704
+reset born .05 shift .01         .788 .743 .679 .657 | .833 .780 .712 .671 | .757 .717 .672 .654 | .868 .828 .751 .697 | .790 .745 .675 .654
+reset born .05 shift .03         .783 .730 .684 .674 | .834 .780 .707 .677 | .763 .712 .682 .670 | .872 .828 .747 .707 | .791 .741 .678 .673
+past_when .01                    .673 .647 .637 .634 | .693 .662 .651 .645 | .771 .729 .674 .644 | .771 .725 .675 .654 | .817 .801 .753 .715
+spread of laws along its first ways: learned [0.1048 0.0668 0.0362 0.0142 0.0113 0.0093 0.0081 0.0068]
+130 s

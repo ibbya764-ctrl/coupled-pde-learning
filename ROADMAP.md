@@ -1,3 +1,25 @@
+# Roadmap, January 2027: a sheet that learns how things change
+
+**The direction changes here**, agreed with the owner. In E326 to E328, carrying an old lesson to new places was worth 1 to 3 points in 100, in a world where nothing moved. From now on the world moves, and what the sheet learns is how things change.
+
+**The old first proposal failed its check.** It was to make something new by joining halves of two old lessons. In a still world the right halves did no better than a plain average of the two lessons (0.762 against 0.753, and 0.942 against 0.948, `experiments/329-moving/early/01_halves.py`). It was dropped before anything was built on it.
+
+**The big things, in order.**
+
+1. **A world that moves.** The sheet works out for itself how many kinds of change there are. First the whole sheet changes alike, later several things move differently at once. *It works when* its past makes it clearly quicker with a mixture it has never met, with nobody announcing anything.
+2. **Eyes shut.** It runs changes forward with nothing coming in, together or one after another. *It works when* its picture, fixed before the world answers, beats that of a sheet without its past.
+3. **The same law somewhere else.** One level up, the sheet would see only how changes follow each other: there and back, swinging, twice as fast. At that level it should not matter whether they came from touch or sound. *It works when* a pattern lived in one sense makes it quicker in another, and it rarely sees patterns that are not there. Not yet tested in any form.
+4. **One whole life.** Stirring by itself, quiet time, limited room and time, and choosing where to look all come back, and A, B, C, A is repeated. *It works when* the whole does something the parts cannot.
+5. **Out of the toy world.** Real moving pictures and sound, next to ordinary methods. *It works when* it is useful for something, or we can say clearly why not.
+
+**Done.** E329, a world that moves, met its condition: a past closed 34% of the distance on a mixture never met, where the plan asked for 25%. It slows the sheet when something truly new arrives, and it only works if life already held mixtures. The page for watching is in experiments/329-moving/window.
+
+**Next.** E330, eyes shut. Then stop and choose between several things moving at once and the same law somewhere else.
+
+Learning how long to trust a habit, a harder world and an independent review (proposals 2 to 4 below) stay open. The first two are taken up inside E329.
+
+---
+
 # Roadmap after E328
 
 **Lessons now live in the medium.** Proposal 1 of the section below was carried out. Places hold the lessons, each wakes one by what it hears, and halves of a sheet can use different lessons together. Having neighbours settle the choice added nothing.
