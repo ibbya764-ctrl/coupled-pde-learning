@@ -53,4 +53,31 @@ Run `python run.py results.csv 1501 1524 && python report.py results.csv > summa
 - **E303.** At rates 1 and 0.1 the memory was gone by 6000 units. At 0.01 own flow fell from 0.482 to 0.334. Replay gave no dependable protection: lived minus scrambled `kept` was +0.019 at rate 0.03 and -0.009 at rate 0.01.
 - **E304.** Novel joined passages averaged 2.79 per world against 0.63 after journey A alone. They already occurred during experience (8.38), made by the medium's own spread and not by any stimulus. The couplings hold no record of which journey is under way, so joining is blind branching.
 
-**Limits.** The plasticity law favours earlier-to-later links, so directed replay is a consequence of a supplied law with a threshold. It is not a discovered memory mechanism. The planned half time-step check on 1501–1506 has **not** been run, and nobody has reviewed this independently. HISTORY, EVIDENCE and HANDOFF are not updated yet.
+**Limits.** The plasticity law favours earlier-to-later links, so directed replay is a consequence of a supplied law with a threshold. It is not a discovered memory mechanism. The half time-step check below corrects part of E303. Nobody has reviewed this independently. HISTORY, EVIDENCE and HANDOFF are not updated yet.
+
+## Half time-step check, and a correction to E303
+
+`python run.py half_step.csv 1501 1506 .05` took 291 s. Both columns use the same six worlds. Jitter draws differ between steps.
+
+| Measure | Step 0.1 | Step 0.05 |
+|---|---:|---:|
+| E302 lived own flow | 0.600 | 0.580 |
+| E302 lived longest run | 22.3 | 22.0 |
+| E302 reversed own flow | -0.552 | -0.559 |
+| E303 kept, rate 1 | 0.013 | 0.008 |
+| E303 kept, rate 0.03 | 0.703 | **0.468** |
+| E303 own flow, rate 0.01 | 0.349 | 0.247 |
+| E304 novel joins, both journeys | 2.83 | 1.67 |
+
+E301 and E302 hold. **The speed of forgetting in E303 does not converge.** The law learns from every rise in activity, including each sub-threshold upward step of the jitter, and the total of those steps grows as the time step shrinks. The novel-join count also fell, from few events, and should be read as present or absent only.
+
+`gate.py` repeats 3000 units alone while learning only above activity 0.2 (gate.txt, post hoc, same six worlds).
+
+| Rate | Learning from | Longest run, step 0.1 | Longest run, step 0.05 |
+|---:|---|---:|---:|
+| 1 | all rises | 3.7 | 4.7 |
+| 1 | firing only | 4.2 | 4.0 |
+| 0.03 | all rises | 9.5 | 7.0 |
+| 0.03 | firing only | 23.3 | 21.8 |
+
+Fast learning while alone still erases the memory. Much of the loss at slow rates came from learning on background jitter, so the E303 rates above should not be used as forgetting times. Later work should use the firing-only rule.
