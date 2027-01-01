@@ -1,0 +1,10 @@
+                          hit           healthy                    
+case                drift 25% drift 75%   world drift 25% drift 75%
+setting                                                            
+as run                   0.34      0.73    0.07      0.20      0.60
+wide field 20            0.40      0.74    0.08      0.17      0.52
+wide field 80            0.31      0.73    0.07      0.21      0.63
+narrow field 3           0.32      0.69    0.12      0.19      0.56
+clock twice as slow      0.37      0.75    0.07      0.19      0.57
+clock twice as fast      0.33      0.73    0.07      0.20      0.60
+weaker fields            0.38      0.75    0.07      0.18      0.55

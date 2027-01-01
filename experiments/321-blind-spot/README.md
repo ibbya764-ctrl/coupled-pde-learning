@@ -121,3 +121,39 @@ Widths and strengths come from one scan on seeds 1601–1602 (`early/scan.csv`),
 5. no_deep predicts as well as whole. As in stage 1, moving the clock gives nothing to prediction by itself.
 
 Held-out seeds 2725–2748, one run, no changes to sheet.py.
+
+## Results
+
+Stage 1 ran once on seeds 2701–2724 (`run.py results_2701.csv 2701 2708`, then 2709–2716 and 2717–2724). Stage 2 ran once on seeds 2725–2748 (`sheet.py sheet_results.csv 2725 2748 2`). Full tables are in summary.txt and sheet_summary.txt. All predictions of both stages held, though 6 in stage 1 turned out not to be special to `compare`.
+
+**Separate parts.** Share of the fault left, and how far healthy clocks were moved, both out of 1:
+
+| Who drifted | Averaging: fault left | Averaging: healthy moved | Comparing: fault left | Comparing: healthy moved |
+|---|---:|---:|---:|---:|
+| A quarter | 0.32 | 0.24 | 0.30 | 0.09 |
+| Half | 0.55 | 0.47 | 0.44 | 0.17 |
+| Three quarters | 0.77 | 0.70 | 0.65 | 0.25 |
+| Everyone | 1.00 | – | 1.00 | – |
+| Nobody, the world slowed | – | 0.03 | – | 0.00 |
+
+**The sheet, with no rule for blame.** Two fields gather the same surprise, one narrow and one wide, and the clock follows the narrow one:
+
+| | Fault left, a quarter drifted | Clocks wrongly moved when the world slowed |
+|---|---:|---:|
+| Narrow and wide fields | 0.33 | 0.07 |
+| Narrow only | 0.13 | 0.96 |
+| Wide only, or no slow layer | 1.00 | 0.00 |
+
+1. **Breadth can tell self from world.** With only its own surprise to go on, a place cannot know whether it has changed or the world has. A surprise shared by the whole sheet fills the wide field and leaves the clocks alone. A local one stays in the narrow field and corrects them. The clocks then sort out the blame with no rule that names a fault.
+2. **A shared cause should be found once.** With a layer for "how everything here is going lately", error on familiar things not yet met since the change was 0.07, against 0.43 when each was relearned separately.
+3. **What everyone shares cannot be seen.** When every part drifted together nothing was corrected, in either stage. Only a medium that blames itself for everything moved, and it moved just as far when the world was what had changed. This is a matter of logic. It fits the owner's remark that the deepest patterns may escape notice because they do the observing.
+4. **The past is a second witness.** A part that weighs its own history as well as its neighbours was not simply overruled by a faulty majority, as my plan expected. The sheet has no such witness and follows the majority: at three quarters drifted it moved healthy clocks by 0.60. Adding one brought that to 0.33.
+5. **When you do not know how you work, test small changes.** In the other half of the worlds, parts did not know how their clock responds to adjustment. Every way of changing freely ran away. Parts that nudged, waited and kept only what worked stayed stable and removed 44% [36%, 53%] of the fault.
+
+**What did not come out.** Blaming correctly did not improve a part's own predictions at all. A wrong clock and a slower world have the same effect on them. It mattered only for lessons passed between parts, and there simple averaging did slightly better than comparing (0.02 against 0.04 after everyone had drifted in turn), and so nearly did a medium that blames itself for everything (0.04). A medium that never adjusts had 0.21. So the benefit shown is from staying in step. I have not shown a benefit from knowing who is at fault.
+
+**Relations.** A lesson told as how beats compare with one another needed no agreed clock at all (0.02 in every case). That is by construction. The price is that a medium told only relations never learned that its clocks had drifted.
+
+**Checks.** After the held-out run, `robust.py` varied field widths, strengths and the speed of the clock on eight held-out worlds. Fault left stayed between 0.31 and 0.40, and clocks wrongly moved between 0.07 and 0.12.
+
+**Limits.** The fields, widths and learning rules are supplied. A place meets a single thing, and the sheet is scored on its clocks and not on any task. Fields settle instantly. Numbers capped at 9 in the tables mean a runaway. Not independently reviewed.
