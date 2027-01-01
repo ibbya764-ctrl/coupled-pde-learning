@@ -35,3 +35,22 @@ The recovery term in E8 was `v-2w`. With it a uniformly active site has a second
 **Seeds and stopping.** Confirmation uses 1501–1524 once, with no changes to medium.py or run.py. The world is the unit. Intervals are 5000 paired bootstrap draws, without multiplicity correction. A half time-step run on 1501–1506 checks the numerics.
 
 **What would count against the idea.** Own flow no better than another world's, or scrambled couplings doing as well.
+
+## Results on seeds 1501–1524
+
+Run `python run.py results.csv 1501 1524 && python report.py results.csv > summary.txt`, with Python 3.13 and NumPy. It took 142 s on four cores. Every arm is in summary.txt and every per-world score in results.csv.
+
+| Couplings, same jitter | Own flow | Other worlds' flow | Mean longest run of 24 |
+|---|---:|---:|---:|
+| Lived | 0.577 | -0.007 | 22.67 |
+| Naive | -0.020 | 0.006 | 4.13 |
+| Reversed history | -0.560 | 0.011 | 3.17 |
+| Undirected | -0.030 | 0.007 | 9.17 |
+| Scrambled | 0.007 | 0.000 | 3.71 |
+
+- **E301.** Energy alone gave a synchronous beat (sync 0.974) with own flow 0.039.
+- **E302.** Lived beat naive, scrambled and swapped couplings on own flow in all 24 worlds. Passive reach8 was -0.001.
+- **E303.** At rates 1 and 0.1 the memory was gone by 6000 units. At 0.01 own flow fell from 0.482 to 0.334. Replay gave no dependable protection: lived minus scrambled `kept` was +0.019 at rate 0.03 and -0.009 at rate 0.01.
+- **E304.** Novel joined passages averaged 2.79 per world against 0.63 after journey A alone. They already occurred during experience (8.38), made by the medium's own spread and not by any stimulus. The couplings hold no record of which journey is under way, so joining is blind branching.
+
+**Limits.** The plasticity law favours earlier-to-later links, so directed replay is a consequence of a supplied law with a threshold. It is not a discovered memory mechanism. The planned half time-step check on 1501–1506 has **not** been run, and nobody has reviewed this independently. HISTORY, EVIDENCE and HANDOFF are not updated yet.
