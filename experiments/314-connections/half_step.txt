@@ -1,0 +1,130 @@
+VARIETY. 24 journeys met, spread over J relatives. Scores are (prepared - false)/7.
+
+known
+J             1.0   2.0   3.0   6.0
+kind                               
+awake        1.00  0.82  0.78  0.98
+awake_twice  1.00   NaN   NaN   NaN
+no_blocking  0.98  0.87  0.86  0.94
+place_only   1.00  1.00  1.00  1.00
+replay       0.98  0.77  0.80  0.98
+vivid        0.95  0.84  0.93  0.96
+
+relative
+J             1.0   2.0   3.0   6.0
+kind                               
+awake        0.00  0.00  0.41  0.79
+awake_twice  0.00   NaN   NaN   NaN
+no_blocking  0.82  0.75  0.32  0.80
+place_only   0.00  0.00  0.00  0.00
+replay       0.79  0.11  0.36  0.79
+vivid        0.80  0.66  0.79  0.80
+
+stranger_false
+J             1.0   2.0   3.0   6.0
+kind                               
+awake        0.00  0.00  0.62  1.25
+awake_twice  0.00   NaN   NaN   NaN
+no_blocking  1.25  1.38  1.12  1.25
+place_only   0.00  0.00  0.00  0.00
+replay       1.25  0.50  1.00  1.25
+vivid        2.12  1.25  1.38  1.38
+
+ROOM. Six journeys, 48 met.
+
+known
+room                   8.0   12.0  16.0  24.0  32.0  inf 
+family    kind  reach                                    
+kin       both  5.0    0.00  0.01  0.11  0.58  0.84  0.90
+                16.0   0.04  0.47  0.81  0.98  0.98  0.98
+          place 16.0   0.00  0.00  0.00  0.91  1.00  1.00
+strangers both  16.0   0.00  0.01  0.18  0.65  0.79  0.82
+          place 16.0   0.00  0.00  0.00  0.90  1.00  1.00
+
+relative
+room                   8.0   12.0  16.0  24.0  32.0  inf 
+family    kind  reach                                    
+kin       both  5.0     0.0  0.00  0.00  0.02  0.00  0.00
+                16.0    0.0  0.54  0.55  0.79  0.79  0.79
+          place 16.0    0.0  0.00  0.00  0.00  0.00  0.00
+strangers both  16.0    0.0  0.00  0.00  0.04  0.00  0.05
+          place 16.0    0.0  0.00  0.00  0.00  0.00  0.00
+
+place
+room                   8.0    12.0   16.0   24.0   32.0   inf 
+family    kind  reach                                         
+kin       both  5.0    6.51   9.75  13.01  18.30  25.69  30.61
+                16.0   6.50   9.13  12.71  18.03  18.03  18.03
+          place 16.0   8.00  12.00  16.00  24.00  32.00  36.48
+strangers both  16.0   6.52   9.74  12.97  18.27  25.87  29.13
+          place 16.0   8.00  12.00  16.00  24.00  32.00  36.48
+
+pattern
+room                   8.0   12.0  16.0  24.0  32.0  inf 
+family    kind  reach                                    
+kin       both  5.0    1.49  2.25  2.99  5.70  6.31  7.70
+                16.0   1.50  2.87  3.29  3.91  3.91  3.91
+          place 16.0   0.00  0.00  0.00  0.00  0.00  0.00
+strangers both  16.0   1.48  2.26  3.03  5.73  6.13  6.90
+          place 16.0   0.00  0.00  0.00  0.00  0.00  0.00
+
+MIXED. Three relatives beside three loners, 48 met.
+
+kin
+room   8.0   12.0  16.0  24.0  32.0  inf 
+kind                                     
+both    0.0  0.12  0.41  0.62  0.74  0.76
+place   0.0  0.00  0.01  0.92  1.00  1.00
+
+loners
+room   8.0   12.0  16.0  24.0  32.0  inf 
+kind                                     
+both    0.0  0.03   0.2  0.72  0.88  0.88
+place   0.0  0.00   0.0  0.89  1.00  1.00
+
+relative
+room   8.0   12.0  16.0  24.0  32.0  inf 
+kind                                     
+both    0.0   0.0  0.02  0.45  0.27  0.45
+place   0.0   0.0  0.00  0.00  0.00  0.00
+
+RATE of pattern learning (0.1 above). Score on a new relative
+rate       0.05  0.20  0.35
+kind  J                    
+awake 1.0  0.00  0.00  0.52
+      6.0  0.00  0.82  0.82
+vivid 1.0  0.80  0.77  0.71
+      6.0  0.59  0.80  0.80
+
+UNRELATED. Six journeys with nothing in common, 48 met
+
+known
+room        16.0  inf 
+kind                  
+awake       0.18  0.82
+place_only  0.00  1.00
+replay      0.18  0.80
+vivid       0.21  0.49
+
+stranger_false
+room        16.0  inf 
+kind                  
+awake        0.0  0.12
+place_only   0.0  0.00
+replay       0.0  1.75
+vivid        0.0  7.25
+
+Paired by world, mean [95% interval]
+relative: six varied minus one repeated            0.79 [0.68, 0.86] above 0 in 8 of 8
+relative: one repeated + replay minus awake        0.79 [0.68, 0.86] above 0 in 8 of 8
+relative: one + replay minus one awake twice       0.79 [0.68, 0.86] above 0 in 8 of 8
+relative: six minus one, no blocking              -0.02 [-0.05, 0.00] above 0 in 0 of 8
+known, kin, room 12: both minus place              0.47 [0.46, 0.48] above 0 in 8 of 8
+known, strangers, room 24: both minus place       -0.26 [-0.29, -0.23] above 0 in 0 of 8
+known, strangers, free: both minus place          -0.18 [-0.20, -0.15] above 0 in 0 of 8
+relative, kin: room 12 minus free                 -0.25 [-0.29, -0.18] above 0 in 0 of 8
+relative: two varied + vivid minus awake           0.66 [0.52, 0.79] above 0 in 8 of 8
+relative: one repeated, no blocking minus awake    0.82 [0.77, 0.86] above 0 in 8 of 8
+unrelated, free: known, vivid minus awake         -0.33 [-0.38, -0.26] above 0 in 0 of 8
+unrelated, free: false on a stranger, vivid minus awake   7.12 [5.75, 8.38] above 0 in 8 of 8
+mixed, room 16: kin minus loners                   0.21 [0.14, 0.29] above 0 in 8 of 8
