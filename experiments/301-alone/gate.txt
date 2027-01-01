@@ -1,0 +1,8 @@
+original dt 0.1 rate 1.0 kept -0.002 strength kept 1.294 longest 3.7
+original dt 0.1 rate 0.03 kept 0.909 strength kept 0.467 longest 9.5
+original dt 0.05 rate 1.0 kept -0.015 strength kept 1.821 longest 4.7
+original dt 0.05 rate 0.03 kept 0.852 strength kept 0.359 longest 7.0
+firing-only learning dt 0.1 rate 1.0 kept 0.028 strength kept 1.692 longest 4.2
+firing-only learning dt 0.1 rate 0.03 kept 0.94 strength kept 0.766 longest 23.3
+firing-only learning dt 0.05 rate 1.0 kept 0.022 strength kept 1.808 longest 4.0
+firing-only learning dt 0.05 rate 0.03 kept 0.915 strength kept 0.698 longest 21.8

@@ -1,0 +1,108 @@
+E301 rest                     rate=0.000 own=0.000 other=0.000 longest=0.000 journeys=0.000 back_longest=0.000 back_journeys=0.000 sync=0.000 reach1=0.000 reach8=0.000
+E301 energy_only              rate=5.515 own=0.039 other=-0.006 longest=15.292 journeys=3.750 back_longest=11.375 back_journeys=1.625 sync=0.974 reach1=0.006 reach8=0.034
+E302 lived                    rate=2.829 own=0.577 other=-0.007 longest=22.667 journeys=6.875 back_longest=3.000 back_journeys=0.000 sync=0.142 reach1=0.357 reach8=0.366
+E302 naive                    rate=2.398 own=-0.020 other=0.006 longest=4.125 journeys=0.000 back_longest=4.458 back_journeys=0.000 sync=0.141 reach1=-0.007 reach8=-0.013
+E302 reversed_history         rate=2.812 own=-0.560 other=0.011 longest=3.167 journeys=0.000 back_longest=22.333 back_journeys=6.417 sync=0.143 reach1=-0.344 reach8=-0.403
+E302 undirected               rate=2.439 own=-0.030 other=0.007 longest=9.167 journeys=0.208 back_longest=10.167 back_journeys=0.333 sync=0.142 reach1=-0.019 reach8=-0.011
+E302 scrambled                rate=2.497 own=0.007 other=0.000 longest=3.708 journeys=0.000 back_longest=4.542 back_journeys=0.000 sync=0.141 reach1=-0.004 reach8=0.003
+E302 swapped                  rate=2.819 own=-0.004 other=0.109 longest=4.667 journeys=0.000 back_longest=4.833 back_journeys=0.000 sync=0.140 reach1=-0.002 reach8=0.008
+E302 passive                  rate=0.000 own=0.000 other=0.000 longest=0.000 journeys=0.000 back_longest=0.000 back_journeys=0.000 sync=0.000 reach1=-0.000 reach8=-0.001
+E303 lived_rate1@0            own=0.482 longest=21.083
+E303 scrambled_rate1@0        own=0.000 longest=3.708
+E303 lived_rate0.1@0          own=0.482 longest=21.083
+E303 scrambled_rate0.1@0      own=0.000 longest=3.708
+E303 lived_rate0.03@0         own=0.482 longest=21.083
+E303 scrambled_rate0.03@0     own=0.000 longest=3.708
+E303 lived_rate0.01@0         own=0.482 longest=21.083
+E303 scrambled_rate0.01@0     own=0.000 longest=3.708
+E303 naive_rate1@0            own=0.001 longest=3.917
+E303 lived_rate1@1500         kept=0.001 route=0.251 strength=15.520 same=0.001
+E303 scrambled_rate1@1500     kept=0.013 route=0.254 strength=15.811 same=0.013
+E303 lived_rate0.1@1500       kept=0.602 route=0.371 strength=4.952 same=0.602
+E303 scrambled_rate0.1@1500   kept=0.581 route=0.360 strength=4.777 same=0.581
+E303 lived_rate0.03@1500      kept=0.970 route=0.554 strength=7.907 same=0.970
+E303 scrambled_rate0.03@1500  kept=0.975 route=0.550 strength=7.836 same=0.975
+E303 lived_rate0.01@1500      kept=0.997 route=0.657 strength=10.344 same=0.997
+E303 scrambled_rate0.01@1500  kept=0.998 route=0.656 strength=10.354 same=0.998
+E303 naive_rate1@1500         kept=0.000 route=0.255 strength=15.700 same=0.000
+E303 lived_rate1@3000         kept=-0.012 route=0.241 strength=15.632 same=-0.000
+E303 scrambled_rate1@3000     kept=-0.002 route=0.250 strength=15.453 same=-0.038
+E303 lived_rate0.1@3000       kept=0.191 route=0.282 strength=4.096 same=0.320
+E303 scrambled_rate0.1@3000   kept=0.186 route=0.280 strength=4.043 same=0.298
+E303 lived_rate0.03@3000      kept=0.911 route=0.454 strength=5.589 same=0.949
+E303 scrambled_rate0.03@3000  kept=0.920 route=0.444 strength=5.351 same=0.946
+E303 lived_rate0.01@3000      kept=0.992 route=0.601 strength=8.957 same=0.997
+E303 scrambled_rate0.01@3000  kept=0.995 route=0.598 strength=8.896 same=0.997
+E303 naive_rate1@3000         kept=0.000 route=0.247 strength=15.478 same=0.008
+E303 lived_rate1@4500         kept=0.017 route=0.260 strength=15.693 same=-0.017
+E303 scrambled_rate1@4500     kept=-0.003 route=0.249 strength=15.611 same=-0.011
+E303 lived_rate0.1@4500       kept=0.048 route=0.258 strength=3.985 same=0.253
+E303 scrambled_rate0.1@4500   kept=0.057 route=0.259 strength=4.030 same=0.261
+E303 lived_rate0.03@4500      kept=0.825 route=0.389 strength=4.177 same=0.915
+E303 scrambled_rate0.03@4500  kept=0.825 route=0.376 strength=3.876 same=0.899
+E303 lived_rate0.01@4500      kept=0.985 route=0.554 strength=7.807 same=0.996
+E303 scrambled_rate0.01@4500  kept=0.990 route=0.549 strength=7.688 same=0.996
+E303 naive_rate1@4500         kept=0.000 route=0.254 strength=15.620 same=0.006
+E303 lived_rate1@6000         kept=-0.009 route=0.246 strength=15.514 same=0.021 own=-0.011 longest=3.708
+E303 scrambled_rate1@6000     kept=-0.005 route=0.248 strength=15.876 same=-0.002 own=0.008 longest=4.417
+E303 lived_rate0.1@6000       kept=0.011 route=0.251 strength=3.935 same=0.245 own=-0.015 longest=3.500
+E303 scrambled_rate0.1@6000   kept=0.009 route=0.252 strength=3.942 same=0.248 own=-0.014 longest=3.583
+E303 lived_rate0.03@6000      kept=0.710 route=0.346 strength=3.343 same=0.865 own=0.104 longest=5.208
+E303 scrambled_rate0.03@6000  kept=0.691 route=0.333 strength=3.064 same=0.844 own=0.009 longest=3.667
+E303 lived_rate0.01@6000      kept=0.975 route=0.516 strength=6.871 same=0.995 own=0.334 longest=12.542
+E303 scrambled_rate0.01@6000  kept=0.985 route=0.508 strength=6.671 same=0.995 own=-0.007 longest=3.958
+E303 naive_rate1@6000         kept=0.000 route=0.256 strength=15.582 same=-0.026 own=0.015 longest=4.375
+E304 during_experience        lived=16.000 novel=8.375
+E304 both                     lived=2.250 novel=2.792
+E304 only_A                   lived=9.042 novel=0.625
+E304 naive                    lived=0.000 novel=0.000
+
+Paired differences: mean, 95% bootstrap low, high, worlds positive of 24
+own minus other history       [0.584, 0.567, 0.6, 24]
+own: lived minus naive                 [0.597, 0.57, 0.623, 24]
+own: lived minus reversed_history      [1.138, 1.119, 1.157, 24]
+own: lived minus undirected            [0.607, 0.551, 0.656, 24]
+own: lived minus scrambled             [0.57, 0.532, 0.61, 24]
+own: lived minus swapped               [0.581, 0.555, 0.609, 24]
+own: lived minus passive               [0.577, 0.565, 0.589, 24]
+longest: lived minus naive             [18.542, 17.792, 19.208, 24]
+longest: lived minus reversed_history  [19.5, 18.75, 20.167, 24]
+longest: lived minus undirected        [13.5, 12.125, 14.75, 24]
+longest: lived minus scrambled         [18.958, 18.25, 19.583, 24]
+longest: lived minus swapped           [18.0, 17.083, 18.875, 24]
+longest: lived minus passive           [22.667, 22.124, 23.167, 24]
+journeys: lived minus naive            [6.875, 6.333, 7.458, 24]
+journeys: lived minus reversed_history [6.875, 6.333, 7.458, 24]
+journeys: lived minus undirected       [6.667, 6.083, 7.25, 24]
+journeys: lived minus scrambled        [6.875, 6.333, 7.458, 24]
+journeys: lived minus swapped          [6.875, 6.333, 7.458, 24]
+journeys: lived minus passive          [6.875, 6.333, 7.458, 24]
+reach1: lived minus naive              [0.364, 0.342, 0.386, 24]
+reach1: lived minus reversed_history   [0.701, 0.686, 0.714, 24]
+reach1: lived minus undirected         [0.375, 0.341, 0.407, 24]
+reach1: lived minus scrambled          [0.361, 0.337, 0.384, 24]
+reach1: lived minus swapped            [0.359, 0.334, 0.386, 24]
+reach1: lived minus passive            [0.357, 0.347, 0.366, 24]
+reach8: lived minus naive              [0.379, 0.331, 0.427, 24]
+reach8: lived minus reversed_history   [0.769, 0.716, 0.823, 24]
+reach8: lived minus undirected         [0.377, 0.333, 0.423, 24]
+reach8: lived minus scrambled          [0.363, 0.315, 0.413, 24]
+reach8: lived minus swapped            [0.359, 0.309, 0.405, 23]
+reach8: lived minus passive            [0.367, 0.322, 0.412, 24]
+sync: energy_only minus jitter         [0.832, 0.82, 0.843, 24]
+own: jitter minus energy_only          [0.538, 0.497, 0.579, 24]
+E303 rate 1 kept: lived minus scrambled [-0.004, -0.03, 0.022, 11]
+E303 rate 1 own: end minus start       [-0.492, -0.519, -0.462, 0]
+E303 rate 1 longest: end minus start   [-17.375, -18.542, -16.042, 0]
+E303 rate 0.1 kept: lived minus scrambled [0.001, -0.018, 0.021, 12]
+E303 rate 0.1 own: end minus start     [-0.497, -0.525, -0.466, 0]
+E303 rate 0.1 longest: end minus start [-17.583, -18.75, -16.25, 0]
+E303 rate 0.03 kept: lived minus scrambled [0.019, 0.004, 0.033, 16]
+E303 rate 0.03 own: end minus start    [-0.378, -0.405, -0.348, 0]
+E303 rate 0.03 longest: end minus start [-15.875, -17.292, -14.333, 0]
+E303 rate 0.01 kept: lived minus scrambled [-0.009, -0.011, -0.008, 0]
+E303 rate 0.01 own: end minus start    [-0.148, -0.178, -0.118, 1]
+E303 rate 0.01 longest: end minus start [-8.542, -10.375, -6.708, 0]
+E304 novel: both minus only_A          [2.167, 1.542, 2.833, 21]
+E304 novel: both minus naive           [2.792, 2.208, 3.375, 24]
+E304 both: lived minus novel           [-0.542, -1.208, 0.083, 3]
