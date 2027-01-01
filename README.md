@@ -2,7 +2,7 @@
 
 Can a medium learn how to represent, predict and transform its own experience through local interactions? This repository collects numerical experiments on that question. The most recent system couples wave propagation to slowly changing local representations on a periodic grid.
 
-**Start here** · [Research vision](VISION.md) · [60 archived studies](HISTORY.md) · [Results and caveats](EVIDENCE.md) · [Next experiments](ROADMAP.md) · [Working together](AGENTS.md)
+**Start here** · [Research vision](VISION.md) · [Research design and proposed experiments](RESEARCH_DESIGN.md) · [60 archived studies](HISTORY.md) · [Results and caveats](EVIDENCE.md) · [Next experiments](ROADMAP.md) · [Working together](AGENTS.md)
 
 ## Current result · E297–300
 
