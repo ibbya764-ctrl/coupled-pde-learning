@@ -216,3 +216,55 @@ whole minus sheet
    31 to 45  -0.032 [-0.043, -0.019] above 0 in 0 of 8
 
 loudest place in any test {'quick': 3.9, 'reset': 3.82, 'sheet': 3.94, 'shuffled': 3.99, 'told': nan, 'whole': 3.95}
+
+===== Just watching =====
+
+ways that stand out, number of worlds
+ways      1  2  3
+arm              
+quick     0  2  6
+sheet     0  0  8
+shuffled  1  4  3
+
+means
+arm             quick  sheet  shuffled
+ways            2.750  3.000     2.250
+way1            0.097  0.113     0.100
+way2            0.058  0.067     0.060
+way3            0.030  0.034     0.031
+way4            0.013  0.007     0.017
+way5            0.012  0.006     0.013
+way6            0.011  0.005     0.010
+match           0.811  0.875     0.867
+match_any_turn  0.771  0.788     0.790
+share           0.630  0.933     0.775
+loud            2.593  1.297     2.066
+three_at_once   0.025  0.117     0.073
+dream_along     0.102  0.155     0.116
+dream_across    0.112  0.190     0.146
+dream_turn      0.136  0.247     0.098
+dream_split     0.044  0.029     0.040
+before_new        NaN  0.645       NaN
+before_three      NaN  0.584       NaN
+later_ways        NaN  3.750       NaN
+later_way1        NaN  0.107       NaN
+later_way2        NaN  0.072       NaN
+later_way3        NaN  0.048       NaN
+later_way4        NaN  0.021       NaN
+later_way5        NaN  0.007       NaN
+later_way6        NaN  0.006       NaN
+later_new         NaN  0.585       NaN
+later_three       NaN  0.595       NaN
+
+own parts against real kinds, minus the same parts turned at random
+   sheet      0.087 [0.050, 0.113] above 0 in 7 of 8
+   quick      0.040 [0.008, 0.076] above 0 in 5 of 8
+   shuffled   0.076 [0.029, 0.117] above 0 in 6 of 8
+
+how much of what changes with eyes shut is a drift or turn: sheet minus
+   quick      0.303 [0.247, 0.362] above 0 in 8 of 8
+   shuffled   0.159 [0.072, 0.253] above 0 in 7 of 8
+
+after thirty more stretches in which the new kind takes part: ways that stand out {3.0: 2, 4.0: 6}
+   error with the new kind, before minus after    0.060 [0.042, 0.077] above 0 in 8 of 8
+   error with all three, before minus after      -0.011 [-0.024, 0.003] above 0 in 3 of 8
