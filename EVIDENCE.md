@@ -27,6 +27,7 @@ These are selected historical results. The protocols differ in grid, task, clock
 | [E319](experiments/319-fading/) | A's lesson faded under new experience and survived a season of dreams alone. A rival sharing A's beginning protected it. | Dreaming during a busy season did not protect it. |
 | [E321](experiments/321-blind-spot/) | A sheet with a narrow and a wide field of surprise corrected two thirds of a local clock fault, and left its clocks alone when the world was what changed (0.07 against 0.96 without the wide field). | Fields and widths were supplied. A fault shared by all stays invisible. Correct blame gave no better predictions. |
 | [E322](experiments/322-relations/) | Old lessons told four ways, from literal values to the rule behind them, competed to predict new domains. The medium found which way carried in each world and stayed within 0.05 of being told. | The four ways of telling were supplied. Where nothing was shared, looking for connections cost 0.05. Bare sequences, outside the sheet. |
+| [E323](experiments/323-paths/) | A medium whose paths change slowly learned problems 21–30 with 0.50 error against 0.80 alone, with no old answer kept. The same paths joining the wrong places did not help. Watching its own paths removed most of their harm where problems shared nothing. | The path rule was supplied, and any place could join any other. Several depths did not beat the best single one. |
 
 E318 and E320 are parked pilots without support for their idea. None of E301–320 has been independently reviewed.
 
