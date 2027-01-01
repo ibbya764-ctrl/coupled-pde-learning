@@ -67,3 +67,5 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [301-alone](experiments/301-alone/README.md) | E301–304 – A medium left alone |
 | [305-practice](experiments/305-practice/README.md) | E305 – Practice and habit while alone |
 | [306-serve](experiments/306-serve/README.md) | E306 – Keeping or releasing a habit |
+| [308-elsewhere](experiments/308-elsewhere/README.md) | E308 – The same pattern in a new place (pilot, parked) |
+| [312-its-own-time](experiments/312-its-own-time/README.md) | E312 – What is worth its time? |

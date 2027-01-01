@@ -1,3 +1,17 @@
+# Roadmap after E312
+
+**New centre, from the owner.** The medium has limited room and limited time, and should register that time spent here could have gone elsewhere. What it gives its time to gains room, and what has room shapes what it notices next.
+
+[E312](experiments/312-its-own-time/README.md) supports this as a direction. Weighing alternatives helped most when room was limited. It also covers the curiosity test planned as E310 below.
+
+1. **E313, move the choice into the medium.** Remove the list of things and the outside chooser. Regions compete for one limited pool of activity. Recent improvement excites a region, and a shared field carrying what others could gain suppresses it. Compare with the E312 rule and with random choice. This asks the medium to take over the job we performed for it.
+2. **E314, does limited room reward connections?** Offer several journeys with a common shape and several without, at different amounts of room. If limits favour abstraction, media with less room should come to use one shared movement memory where a roomier one keeps separate habits. The alternative is that they simply forget. Builds on the E308 pilot.
+3. **E315, a common language.** Remove the shared meaning of left and right from E308. Let neighbours learn to translate for each other, as in E265–300.
+
+The plan below is kept as a record. E307, E309 and E311 stay open.
+
+---
+
 # Roadmap after E306
 
 E301–306 departed from the sketch kept below. See [alone](experiments/301-alone/README.md), [practice](experiments/305-practice/README.md) and [serving](experiments/306-serve/README.md). A wider research design was then used to revise the plan. This is what it changed.

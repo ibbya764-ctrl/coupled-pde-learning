@@ -1,0 +1,55 @@
+Understanding of the six real things, (prepared - false)/7, mean over worlds. 1 is perfect.
+
+ROOM free
+moment                12    24    36    48    72  whole life  new@72  old@72  time on noise
+arm                                                                                        
+turns               0.50  0.81  1.00  0.65  1.00        0.79    1.00    1.00           0.33
+random              0.56  0.76  0.93  0.65  0.92        0.76    0.93    0.90           0.32
+stay_until_done     0.65  0.66  0.66  0.24  0.25        0.49    0.17    0.33           0.92
+biggest_surprise    0.50  0.53  0.64  0.46  0.58        0.54    0.83    0.33           0.81
+equal_pull          0.50  1.00  1.00  0.66  1.00        0.83    1.00    1.00           0.28
+opportunity         0.50  1.00  1.00  0.67  1.00        0.83    1.00    1.00           0.19
+opportunity+clock   0.50  1.00  1.00  1.00  1.00        0.90    1.00    1.00           0.21
+opportunity+mortal  0.50  1.00  1.00  0.80  1.00        0.86    1.00    1.00           0.22
+opportunity+rest    0.41  0.15 -0.29 -0.42 -0.96       -0.22   -0.73   -1.19           0.18
+told                1.00  1.00  1.00  0.98  1.00        1.00    1.00    1.00           0.00
+
+ROOM limited
+moment                12    24    36    48    72  whole life  new@72  old@72  time on noise
+arm                                                                                        
+turns               0.50  0.60  0.65  0.35  0.38        0.50    0.46    0.30           0.33
+random              0.56  0.67  0.65  0.36  0.43        0.53    0.44    0.42           0.32
+stay_until_done     0.65  0.64  0.37  0.09  0.05        0.36    0.02    0.09           0.92
+biggest_surprise    0.50  0.48  0.02  0.03  0.02        0.21    0.04    0.00           0.79
+equal_pull          0.50  0.57  0.66  0.33  0.46        0.50    0.60    0.32           0.31
+opportunity         0.50  0.72  0.71  0.56  0.66        0.63    0.60    0.72           0.23
+opportunity+clock   0.50  0.78  0.87  0.61  0.73        0.70    0.63    0.84           0.22
+opportunity+mortal  0.50  0.63  0.49  0.60  0.38        0.52    0.25    0.52           0.24
+opportunity+rest    0.05  0.00  0.01  0.04  0.10        0.04    0.07    0.13           0.20
+told                1.00  1.00  1.00  1.00  1.00        1.00    1.00    1.00           0.00
+
+Whole-life difference, paired by world, mean [95% interval]
+free     opportunity minus turns                        0.04 [0.03, 0.05] above 0 in 22 of 24
+free     opportunity minus random                       0.07 [0.04, 0.10] above 0 in 19 of 24
+free     opportunity minus stay_until_done              0.34 [0.30, 0.38] above 0 in 24 of 24
+free     opportunity minus biggest_surprise             0.29 [0.27, 0.31] above 0 in 24 of 24
+free     opportunity minus equal_pull                   0.00 [0.00, 0.00] above 0 in 2 of 24
+free     opportunity minus told                        -0.16 [-0.17, -0.16] above 0 in 0 of 24
+free     opportunity+clock minus opportunity            0.07 [0.06, 0.07] above 0 in 24 of 24
+free     opportunity+mortal minus opportunity           0.03 [0.02, 0.03] above 0 in 20 of 24
+free     opportunity+rest minus opportunity            -1.06 [-1.24, -0.89] above 0 in 0 of 24
+limited  opportunity minus turns                        0.13 [0.11, 0.16] above 0 in 24 of 24
+limited  opportunity minus random                       0.10 [0.07, 0.12] above 0 in 20 of 24
+limited  opportunity minus stay_until_done              0.27 [0.23, 0.30] above 0 in 24 of 24
+limited  opportunity minus biggest_surprise             0.42 [0.40, 0.44] above 0 in 24 of 24
+limited  opportunity minus equal_pull                   0.13 [0.11, 0.14] above 0 in 24 of 24
+limited  opportunity minus told                        -0.37 [-0.38, -0.36] above 0 in 0 of 24
+limited  opportunity+clock minus opportunity            0.07 [0.05, 0.09] above 0 in 21 of 24
+limited  opportunity+mortal minus opportunity          -0.11 [-0.13, -0.10] above 0 in 0 of 24
+limited  opportunity+rest minus opportunity            -0.59 [-0.60, -0.58] above 0 in 0 of 24
+free moment 48, clock minus plain   0.33 [0.33, 0.33] above 0 in 24 of 24
+free moment 24, opportunity minus turns   0.19 [0.15, 0.23] above 0 in 20 of 24
+free time on noise, opportunity minus equal_pull  -0.10 [-0.10, -0.09] above 0 in 0 of 24
+limited moment 48, clock minus plain   0.05 [-0.00, 0.11] above 0 in 12 of 24
+limited moment 24, opportunity minus turns   0.12 [0.10, 0.15] above 0 in 23 of 24
+limited time on noise, opportunity minus equal_pull  -0.08 [-0.09, -0.07] above 0 in 0 of 24
