@@ -1,3 +1,16 @@
+# Roadmap after E328
+
+**Lessons now live in the medium.** Proposal 1 of the section below was carried out. Places hold the lessons, each wakes one by what it hears, and halves of a sheet can use different lessons together. Having neighbours settle the choice added nothing.
+
+**Proposals, in the order I would take them.** For the owner to weigh.
+
+1. **Make something new from two old lessons.** Give the sheet a kind of world that shares one part with A and another part with B, so that neither lesson fits but pieces of both do. That needs lessons with parts. Ask whether the sheet can put the parts together faster than it learns afresh. This is the first real step towards connecting unrelated things.
+2. **Learn how long to trust a habit.** Habit delayed recall in E327 and helped in E328, where each place hears little. So the right amount depends on the situation, and could be learned from how often first impressions proved right.
+3. **A harder world.** More styles, and differences that are not a matter of direction.
+4. **An independent review** of E301–328. The stack of unreviewed work is now long, and this grows more useful with each study.
+
+---
+
 # Roadmap after E327
 
 **The central test has passed once, by a small margin, in a small world.** Proposals 1 to 3 of the section below were tried together, guided by the owner's idea that the way an experience spreads through the medium can tell it what it is experiencing. Lessons that conflict are now kept apart, and called back by how touches spread. Lasting trust in the last lesson hides the gain on the first problem.

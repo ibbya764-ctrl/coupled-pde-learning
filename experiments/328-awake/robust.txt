@@ -1,0 +1,18 @@
+X, half and half: one law minus this | share of places awake to their own kind
+   as run               told     0.017 [0.015, 0.020] | nan
+   as run               medium   0.008 [0.006, 0.009] | 0.73
+   hears 128 (cheat)    medium   0.016 [0.014, 0.019] | 0.78
+   no carry-over        medium   0.005 [0.004, 0.006] | 0.6
+   wider patch (24)     medium   0.008 [0.006, 0.010] | 0.72
+   narrow patch (4)     medium   0.006 [0.005, 0.008] | 0.71
+   milder styles (2.5)  told     0.009 [0.007, 0.010] | nan
+   milder styles (2.5)  medium   0.002 [0.001, 0.003] | 0.62
+C, first ten problems: one law minus this | share of places awake to their own kind
+   as run               told     0.042 [0.033, 0.053] | nan
+   as run               medium   0.029 [0.021, 0.038] | 0.89
+   hears 128 (cheat)    medium   0.033 [0.023, 0.043] | 0.96
+   no carry-over        medium   0.014 [0.011, 0.017] | 0.73
+   wider patch (24)     medium   0.032 [0.023, 0.042] | 0.89
+   narrow patch (4)     medium   0.022 [0.016, 0.028] | 0.87
+   milder styles (2.5)  told     0.019 [0.014, 0.023] | nan
+   milder styles (2.5)  medium   0.006 [0.002, 0.010] | 0.84

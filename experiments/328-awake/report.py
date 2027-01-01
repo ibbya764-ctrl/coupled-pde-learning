@@ -1,0 +1,22 @@
+import pandas as pd,numpy as np,sys
+d=pd.read_csv(sys.argv[1]);A=list(d.arm.unique())
+def ci(v):
+    v=np.asarray(v,float);i=np.random.default_rng(328).integers(len(v),size=(5000,len(v)));return f'{v.mean():6.3f} [{np.percentile(v[i].mean(1),2.5):.3f}, {np.percentile(v[i].mean(1),97.5):.3f}] above 0 in {(v>0).sum()} of {len(v)}'
+def V(a,h,lo=1,hi=40,c='e'):return d[(d.arm==a)&(d.history==h)&(d.season==3)&d.k.between(lo,hi)].groupby('seed')[c].mean().sort_index().to_numpy()
+c=d[d.season==3].assign(stage=lambda x:pd.cut(x.k,[0,1,5,10,20,40],labels=['1','2-5','6-10','11-20','21-40']));print('Season 3. Error after 32 touches');print(c.groupby(['arm','history','stage'],observed=True,sort=False).e.mean().unstack().round(3).to_string())
+print('\nWhole seasons');print(d.groupby(['arm','history','season'],sort=False).e.mean().unstack().round(3).to_string())
+print('\nPaired by world, mean [95% interval]\n\n1. Half and half (A, B, X), all 40 problems: one law minus each')
+for a in A[1:]:print('  ',a.ljust(8),ci(V('law','ABX')-V(a,'ABX')))
+print('\n2. Half and half: each minus medium')
+for a in A[:-1]:print('  ',a.ljust(8),ci(V(a,'ABX')-V('medium','ABX')))
+print('\n3. C after A, B, first ten problems: one law minus each')
+for a in A[1:]:print('  ',a.ljust(8),ci(V('law','ABC',1,10)-V(a,'ABC',1,10)))
+print('\n4. C after A, B, first ten: each minus medium')
+for a in A[:-1]:print('  ',a.ljust(8),ci(V(a,'ABC',1,10)-V('medium','ABC',1,10)))
+print('\n5. Gain from having met A, first ten problems of C: O, B, C minus A, B, C')
+for a in A:print('  ',a.ljust(8),ci(V(a,'OBC',1,10)-V(a,'ABC',1,10)))
+print('\n6. Share of places whose waking lesson had learned mostly from their own kind (A or B)')
+for a in('whole','alone','medium'):print('  ',a.ljust(8),'half and half, far from the border',ci(V(a,'ABX',c='far')),'\n','  '.ljust(10),'half and half, within two of it   ',ci(V(a,'ABX',c='near')),'\n','  '.ljust(10),'C                                 ',ci(V(a,'ABC',c='right')))
+print('\n7. Half and half: does waking get better or worse with time? Share right, problems 21-40 minus 1-20')
+for a in('alone','medium'):print('  ',a.ljust(8),ci(V(a,'ABX',21,40,'right')-V(a,'ABX',1,20,'right')))
+print('\nslots used by the end of life');print(d.groupby(['arm','history'],sort=False).slots.max().unstack().to_string())
