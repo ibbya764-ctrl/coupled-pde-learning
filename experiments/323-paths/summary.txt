@@ -1,0 +1,102 @@
+
+Life: shared. average error while first meeting the 64 places. 1 = knows nothing
+              1st   2-5  6-10  21-30  first B  B 2-5  B 21-30  A again  A 2-5
+arm                                                                          
+alone        0.78  0.77  0.84   0.80     0.80   0.87     0.77     0.73   0.77
+neighbours   0.84  0.84  0.91   0.86     0.85   0.95     0.83     0.80   0.82
+old_answers  0.78  0.79  0.88   0.83     0.84   0.92     0.81     0.78   0.81
+trust        0.78  0.76  0.83   0.77     0.78   0.84     0.74     0.70   0.74
+paths        0.78  0.71  0.70   0.55     0.88   0.87     0.54     0.65   0.64
+both         0.78  0.71  0.68   0.49     0.85   0.80     0.46     0.54   0.54
+both_fast    0.78  0.70  0.66   0.48     0.92   0.85     0.46     0.85   0.77
+both_slow    0.78  0.73  0.74   0.56     0.80   0.80     0.53     0.52   0.54
+both_depths  0.78  0.70  0.67   0.50     0.83   0.77     0.47     0.54   0.53
+no_tiring    0.78  0.72  0.73   0.65     0.89   0.89     0.70     0.79   0.79
+notices      0.78  0.71  0.68   0.51     0.81   0.77     0.48     0.55   0.54
+rearranged   0.78  0.77  0.85   0.81     0.82   0.90     0.79     0.78   0.79
+told         0.33  0.33  0.34   0.34     0.33   0.35     0.33     0.32   0.33
+
+Life: shared. error after 16 touches. 1 = knows nothing
+              1st   2-5  6-10  21-30  first B  B 2-5  B 21-30  A again  A 2-5
+arm                                                                          
+alone        0.84  0.83  0.92   0.88     0.88   0.97     0.84     0.80   0.83
+neighbours   0.89  0.90  0.99   0.93     0.92   1.04     0.90     0.86   0.88
+old_answers  0.84  0.85  0.97   0.91     0.93   1.02     0.88     0.86   0.88
+trust        0.84  0.83  0.92   0.86     0.87   0.95     0.82     0.78   0.82
+paths        0.84  0.77  0.76   0.58     0.97   0.97     0.56     0.74   0.73
+both         0.84  0.76  0.74   0.51     0.96   0.90     0.47     0.63   0.63
+both_fast    0.84  0.75  0.71   0.50     0.99   0.92     0.47     0.93   0.85
+both_slow    0.84  0.80  0.83   0.60     0.91   0.92     0.56     0.56   0.59
+both_depths  0.84  0.75  0.73   0.53     0.95   0.87     0.49     0.63   0.61
+no_tiring    0.84  0.76  0.75   0.63     0.97   0.94     0.66     0.81   0.82
+notices      0.84  0.76  0.74   0.53     0.93   0.86     0.49     0.63   0.61
+rearranged   0.84  0.84  0.94   0.91     0.92   1.01     0.89     0.87   0.88
+told         0.34  0.34  0.35   0.36     0.31   0.35     0.34     0.31   0.36
+
+Life: nothing. average error while first meeting the 64 places. 1 = knows nothing
+              1st   2-5  6-10  21-30  first B  B 2-5  B 21-30  A again  A 2-5
+arm                                                                          
+alone        0.81  0.83  0.84   0.84     0.82   0.84     0.83     0.84   0.82
+neighbours   0.88  0.90  0.91   0.91     0.89   0.91     0.90     0.92   0.89
+old_answers  0.81  0.85  0.87   0.88     0.85   0.88     0.87     0.88   0.86
+trust        0.81  0.83  0.83   0.81     0.79   0.82     0.80     0.81   0.79
+paths        0.81  0.84  0.87   0.89     0.87   0.91     0.90     0.91   0.89
+both         0.81  0.84  0.85   0.87     0.86   0.89     0.89     0.91   0.89
+both_fast    0.81  0.86  0.90   0.93     0.92   0.94     0.93     0.96   0.93
+both_slow    0.81  0.83  0.83   0.83     0.81   0.83     0.83     0.84   0.82
+both_depths  0.81  0.84  0.86   0.86     0.84   0.87     0.86     0.87   0.85
+no_tiring    0.81  0.86  0.88   0.89     0.87   0.89     0.89     0.89   0.87
+notices      0.81  0.83  0.83   0.82     0.80   0.82     0.81     0.82   0.79
+rearranged   0.81  0.84  0.85   0.85     0.85   0.87     0.86     0.87   0.85
+told         0.78  0.80  0.81   0.81     0.79   0.81     0.80     0.81   0.79
+
+Life: nothing. error after 16 touches. 1 = knows nothing
+              1st   2-5  6-10  21-30  first B  B 2-5  B 21-30  A again  A 2-5
+arm                                                                          
+alone        0.89  0.92  0.93   0.93     0.92   0.93     0.92     0.93   0.90
+neighbours   0.97  0.98  0.99   1.00     0.99   0.99     0.99     1.00   0.97
+old_answers  0.89  0.94  0.97   0.97     0.95   0.98     0.96     0.98   0.96
+trust        0.89  0.92  0.92   0.91     0.91   0.92     0.91     0.92   0.89
+paths        0.89  0.93  0.95   0.97     0.96   0.98     0.97     0.98   0.95
+both         0.89  0.93  0.95   0.98     0.97   0.99     0.99     1.00   0.98
+both_fast    0.89  0.96  0.98   1.00     1.00   1.02     1.01     1.03   1.01
+both_slow    0.89  0.92  0.92   0.93     0.92   0.94     0.93     0.94   0.91
+both_depths  0.89  0.94  0.95   0.96     0.96   0.98     0.97     0.97   0.96
+no_tiring    0.89  0.94  0.96   0.96     0.95   0.97     0.95     0.96   0.93
+notices      0.89  0.92  0.93   0.92     0.91   0.92     0.91     0.92   0.89
+rearranged   0.89  0.93  0.95   0.96     0.96   0.97     0.97     0.97   0.95
+told         0.88  0.91  0.91   0.91     0.91   0.92     0.91     0.92   0.89
+
+How far notices listens to its paths
+stage    (0, 1]  (1, 5]  (5, 10]  (10, 20]  (20, 30]  (30, 31]  (31, 35]  (35, 50]  (50, 60]  (60, 61]  (61, 65]  (65, 70]
+life                                                                                                                      
+nothing     0.5    0.42     0.31      0.27      0.23      0.21      0.21      0.19      0.17      0.15      0.18      0.16
+shared      0.5    0.72     0.92      0.94      0.96      0.46      0.69      0.95      0.97      0.95      0.95      0.97
+
+Paired by world, mean [95% interval]
+tenth problem onwards (6-10): alone minus both                0.167 [0.146, 0.190] above 0 in 24 of 24
+problems 21-30: alone minus both                              0.312 [0.289, 0.335] above 0 in 24 of 24
+problems 21-30: both minus told                               0.151 [0.139, 0.164] above 0 in 24 of 24
+problems 21-30: trust alone: alone minus trust                0.028 [0.026, 0.031] above 0 in 24 of 24
+problems 21-30: paths minus both                              0.060 [0.056, 0.065] above 0 in 24 of 24
+problems 21-30: alone minus paths                             0.251 [0.229, 0.274] above 0 in 24 of 24
+old habits after the change (31): both minus trust            0.072 [0.053, 0.091] above 0 in 23 of 24
+back to A (61): change relative to problem 1, both            0.237 [0.130, 0.352] above 0 in 18 of 24
+back to A (61-65): both minus both_depths                     0.004 [0.001, 0.008] above 0 in 15 of 24
+after the change (31-35): both minus both_depths              0.025 [0.022, 0.029] above 0 in 24 of 24
+after the change (31-35): both_slow minus both_depths         0.018 [0.013, 0.024] above 0 in 24 of 24
+back to A (61-65): both_fast minus both_depths                0.248 [0.210, 0.286] above 0 in 24 of 24
+whole life: best single depth minus both_depths              -0.001 [-0.001, -0.000] above 0 in 8 of 24
+nothing shared, 21-60: both minus trust                       0.077 [0.075, 0.080] above 0 in 24 of 24
+nothing shared, 21-60: both_fast minus trust                  0.125 [0.122, 0.128] above 0 in 24 of 24
+nothing shared, 21-60: old_answers minus alone                0.035 [0.033, 0.037] above 0 in 24 of 24
+after the change (31-35): both_depths minus notices           0.009 [0.006, 0.012] above 0 in 21 of 24
+after the change (31-35): trust minus notices                 0.055 [0.041, 0.071] above 0 in 24 of 24
+nothing shared, 21-60: both_depths minus notices              0.048 [0.047, 0.050] above 0 in 24 of 24
+nothing shared, 21-60: notices minus trust                    0.004 [0.003, 0.004] above 0 in 24 of 24
+problems 21-30: notices minus both_depths                     0.002 [0.002, 0.003] above 0 in 23 of 24
+gain over trust alone, problems 1-5: both_depths              0.049 [0.036, 0.064] above 0 in 24 of 24
+gain over trust alone, problems 31-35: both_depths            0.047 [0.031, 0.064] above 0 in 23 of 24
+gain over trust alone, problems 61-65: both_depths            0.199 [0.173, 0.227] above 0 in 24 of 24
+21-30: rearranged minus trust                                 0.035 [0.028, 0.041] above 0 in 24 of 24
+21-30: no_tiring minus both                                   0.163 [0.156, 0.171] above 0 in 24 of 24
