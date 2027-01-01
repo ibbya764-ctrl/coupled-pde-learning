@@ -1,0 +1,94 @@
+                       whole life  learns A  learns B  C after season 1  C, first meeting  C, over season 3  A, on return  A, over season 4
+arm                                                                                                                                        
+whole                        0.68      0.79      0.75              0.23              0.07              0.73          0.64              0.65
+no_patterns                  0.77      1.00      0.86              0.00              0.00              0.95          0.00              0.01
+no_dreams                    0.65      0.89      0.64              0.00              0.00              0.61          0.25              0.51
+no_choice                    0.56      0.54      0.61              0.00              0.04              0.45          0.25              0.67
+no_release                   0.42      0.68      0.36              0.25             -0.05              0.38          0.21              0.32
+free_room                    0.37      0.32      0.39             -0.21             -0.82              0.31         -0.50              0.26
+never_met_A                  0.75      0.68      0.71              0.02             -0.07              0.81          0.61              0.81
+faint_whole                  0.53      0.82      0.11              0.50              0.25              0.55          0.64              0.53
+faint_no_patterns            0.24      0.43      0.43              0.00              0.00              0.04          0.29              0.23
+private_language             0.65      0.75      0.61             -0.25             -0.25              0.69         -0.32              0.26
+no_patterns_free_room        0.96      1.00      0.86              0.00              0.00              1.00          0.43              0.95
+nothing                      0.65      1.00      0.79              0.00              0.00              0.60          0.00              0.57
+
+Time spent
+                       real  noise  quiet
+arm                                      
+whole                  0.20   0.10   0.70
+no_patterns            0.17   0.11   0.72
+no_dreams              0.18   0.12   0.71
+no_choice              0.29   0.30   0.40
+no_release             0.20   0.11   0.69
+free_room              0.21   0.13   0.66
+never_met_A            0.24   0.11   0.66
+faint_whole            0.17   0.11   0.72
+faint_no_patterns      0.13   0.10   0.77
+private_language       0.20   0.11   0.68
+no_patterns_free_room  0.21   0.11   0.68
+nothing                0.30   0.30   0.40
+
+whole minus each, paired by world, mean [95% interval]
+whole life
+   minus no_patterns             -0.08 [-0.26, 0.03] above 0 in 2 of 4
+   minus no_dreams                0.03 [-0.12, 0.17] above 0 in 2 of 4
+   minus no_choice                0.12 [0.05, 0.17] above 0 in 4 of 4
+   minus no_release               0.26 [0.11, 0.39] above 0 in 4 of 4
+   minus free_room                0.32 [0.17, 0.43] above 0 in 4 of 4
+   minus never_met_A             -0.07 [-0.17, 0.03] above 0 in 2 of 4
+   minus private_language         0.04 [-0.12, 0.13] above 0 in 3 of 4
+   minus no_patterns_free_room   -0.28 [-0.42, -0.15] above 0 in 0 of 4
+   minus nothing                  0.03 [-0.07, 0.12] above 0 in 3 of 4
+C after season 1
+   minus no_patterns              0.23 [0.02, 0.46] above 0 in 3 of 4
+   minus no_dreams                0.23 [0.02, 0.46] above 0 in 3 of 4
+   minus no_choice                0.23 [0.02, 0.46] above 0 in 3 of 4
+   minus no_release              -0.02 [-0.16, 0.11] above 0 in 1 of 4
+   minus free_room                0.45 [-0.07, 0.96] above 0 in 2 of 4
+   minus never_met_A              0.21 [-0.04, 0.46] above 0 in 3 of 4
+   minus private_language         0.48 [0.25, 0.71] above 0 in 4 of 4
+   minus no_patterns_free_room    0.23 [0.02, 0.46] above 0 in 3 of 4
+   minus nothing                  0.23 [0.02, 0.46] above 0 in 3 of 4
+C, first meeting
+   minus no_patterns              0.07 [-0.14, 0.29] above 0 in 2 of 4
+   minus no_dreams                0.07 [-0.14, 0.29] above 0 in 2 of 4
+   minus no_choice                0.04 [-0.14, 0.29] above 0 in 1 of 4
+   minus no_release               0.12 [0.04, 0.23] above 0 in 3 of 4
+   minus free_room                0.89 [0.68, 1.11] above 0 in 4 of 4
+   minus never_met_A              0.14 [-0.07, 0.43] above 0 in 2 of 4
+   minus private_language         0.32 [0.11, 0.54] above 0 in 3 of 4
+   minus no_patterns_free_room    0.07 [-0.14, 0.29] above 0 in 2 of 4
+   minus nothing                  0.07 [-0.14, 0.29] above 0 in 2 of 4
+C, over season 3
+   minus no_patterns             -0.22 [-0.52, -0.03] above 0 in 0 of 4
+   minus no_dreams                0.12 [-0.17, 0.35] above 0 in 3 of 4
+   minus no_choice                0.28 [0.04, 0.47] above 0 in 3 of 4
+   minus no_release               0.35 [0.22, 0.46] above 0 in 4 of 4
+   minus free_room                0.43 [0.01, 0.74] above 0 in 3 of 4
+   minus never_met_A             -0.08 [-0.27, 0.04] above 0 in 2 of 4
+   minus private_language         0.04 [-0.23, 0.20] above 0 in 3 of 4
+   minus no_patterns_free_room   -0.27 [-0.54, -0.10] above 0 in 0 of 4
+   minus nothing                  0.13 [-0.02, 0.30] above 0 in 3 of 4
+A, over season 4
+   minus no_patterns              0.64 [0.35, 0.93] above 0 in 4 of 4
+   minus no_dreams                0.14 [-0.10, 0.38] above 0 in 2 of 4
+   minus no_choice               -0.02 [-0.18, 0.08] above 0 in 2 of 4
+   minus no_release               0.33 [-0.10, 0.56] above 0 in 3 of 4
+   minus free_room                0.39 [0.10, 0.68] above 0 in 3 of 4
+   minus never_met_A             -0.16 [-0.36, 0.04] above 0 in 2 of 4
+   minus private_language         0.39 [0.15, 0.60] above 0 in 4 of 4
+   minus no_patterns_free_room   -0.30 [-0.61, -0.00] above 0 in 1 of 4
+   minus nothing                  0.08 [-0.18, 0.33] above 0 in 2 of 4
+
+faint_whole minus each, paired by world, mean [95% interval]
+whole life
+   minus faint_no_patterns        0.28 [0.15, 0.39] above 0 in 4 of 4
+C after season 1
+   minus faint_no_patterns        0.50 [0.29, 0.71] above 0 in 4 of 4
+C, first meeting
+   minus faint_no_patterns        0.25 [-0.14, 0.64] above 0 in 2 of 4
+C, over season 3
+   minus faint_no_patterns        0.51 [0.35, 0.63] above 0 in 4 of 4
+A, over season 4
+   minus faint_no_patterns        0.30 [0.08, 0.49] above 0 in 3 of 4

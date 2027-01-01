@@ -1,0 +1,136 @@
+                       whole life  learns A  learns B  C after season 1  C, first meeting  C, over season 3  A, on return  A, over season 4
+arm                                                                                                                                        
+whole                        0.78      0.81      0.74              0.37              0.11              0.89          0.67              0.86
+given_language               0.82      0.86      0.64              0.49              0.29              0.90          0.83              0.94
+private_language             0.64      0.69      0.62             -0.14             -0.19              0.66         -0.14              0.23
+no_patterns                  0.83      1.00      0.86              0.00              0.00              0.96          0.00              0.24
+no_dreams                    0.67      0.86      0.67              0.00              0.02              0.60          0.36              0.55
+dreams_of_anything           0.78      0.86      0.57              0.30              0.07              0.88          0.71              0.80
+no_choice                    0.59      0.55      0.55              0.02              0.01              0.55          0.19              0.64
+no_release                   0.48      0.60      0.24              0.25              0.08              0.55          0.24              0.41
+free_room                    0.45      0.79      0.31              0.35             -0.38              0.37         -0.17              0.33
+no_noise                     0.74      0.86      0.50              0.42              0.24              0.84          0.60              0.74
+never_met_A                  0.78      0.60      0.79             -0.13              0.01              0.86          0.62              0.84
+nothing                      0.63      0.98      0.57              0.00              0.00              0.44          0.00              0.66
+no_patterns_free_room        0.96      1.00      0.86              0.00              0.00              1.00          0.43              0.95
+faint_whole                  0.63      0.86     -0.14              0.32              0.24              0.64          0.60              0.71
+faint_no_patterns            0.28      0.62      0.43              0.00              0.00              0.03          0.36              0.37
+faint_no_dreams              0.60      0.64      0.57              0.13              0.11              0.67          0.62              0.70
+faint_never_met_A            0.67      0.79      0.45             -0.19             -0.04              0.69          0.64              0.67
+faint_no_choice              0.57      0.79      0.40              0.20              0.05              0.54          0.48              0.64
+
+Time spent
+                       real  noise  quiet
+arm                                      
+whole                  0.21   0.10   0.69
+given_language         0.20   0.10   0.70
+private_language       0.20   0.10   0.70
+no_patterns            0.18   0.10   0.72
+no_dreams              0.18   0.10   0.72
+dreams_of_anything     0.21   0.09   0.70
+no_choice              0.31   0.31   0.38
+no_release             0.20   0.10   0.71
+free_room              0.21   0.12   0.67
+no_noise               0.21   0.00   0.79
+never_met_A            0.23   0.10   0.67
+nothing                0.30   0.31   0.40
+no_patterns_free_room  0.20   0.11   0.69
+faint_whole            0.18   0.10   0.72
+faint_no_patterns      0.13   0.10   0.77
+faint_no_dreams        0.17   0.09   0.73
+faint_never_met_A      0.21   0.10   0.69
+faint_no_choice        0.31   0.31   0.38
+
+whole minus each, paired by world, mean [95% interval]
+whole life
+   minus given_language          -0.03 [-0.07, -0.00] above 0 in 0 of 6
+   minus private_language         0.14 [0.09, 0.21] above 0 in 6 of 6
+   minus no_patterns             -0.05 [-0.09, -0.01] above 0 in 1 of 6
+   minus no_dreams                0.11 [0.06, 0.16] above 0 in 6 of 6
+   minus dreams_of_anything       0.01 [-0.02, 0.03] above 0 in 3 of 6
+   minus no_choice                0.19 [0.14, 0.25] above 0 in 6 of 6
+   minus no_release               0.31 [0.22, 0.38] above 0 in 6 of 6
+   minus free_room                0.33 [0.25, 0.41] above 0 in 6 of 6
+   minus no_noise                 0.04 [0.01, 0.07] above 0 in 5 of 6
+   minus never_met_A             -0.00 [-0.03, 0.03] above 0 in 2 of 6
+   minus nothing                  0.15 [0.08, 0.23] above 0 in 6 of 6
+   minus no_patterns_free_room   -0.18 [-0.22, -0.14] above 0 in 0 of 6
+C after season 1
+   minus given_language          -0.12 [-0.24, -0.02] above 0 in 0 of 6
+   minus private_language         0.51 [0.17, 0.81] above 0 in 5 of 6
+   minus no_patterns              0.37 [0.14, 0.58] above 0 in 5 of 6
+   minus no_dreams                0.37 [0.14, 0.58] above 0 in 5 of 6
+   minus dreams_of_anything       0.07 [-0.14, 0.30] above 0 in 2 of 6
+   minus no_choice                0.35 [0.15, 0.54] above 0 in 5 of 6
+   minus no_release               0.12 [0.01, 0.26] above 0 in 4 of 6
+   minus free_room                0.02 [-0.07, 0.14] above 0 in 1 of 6
+   minus no_noise                -0.05 [-0.21, 0.08] above 0 in 2 of 6
+   minus never_met_A              0.50 [0.30, 0.71] above 0 in 6 of 6
+   minus nothing                  0.37 [0.14, 0.58] above 0 in 5 of 6
+   minus no_patterns_free_room    0.37 [0.14, 0.58] above 0 in 5 of 6
+C, first meeting
+   minus given_language          -0.18 [-0.46, 0.05] above 0 in 1 of 6
+   minus private_language         0.30 [0.17, 0.38] above 0 in 5 of 6
+   minus no_patterns              0.11 [0.00, 0.21] above 0 in 3 of 6
+   minus no_dreams                0.08 [-0.01, 0.19] above 0 in 3 of 6
+   minus dreams_of_anything       0.04 [-0.12, 0.18] above 0 in 2 of 6
+   minus no_choice                0.10 [0.04, 0.15] above 0 in 4 of 6
+   minus no_release               0.02 [-0.19, 0.24] above 0 in 3 of 6
+   minus free_room                0.49 [0.14, 0.83] above 0 in 5 of 6
+   minus no_noise                -0.13 [-0.42, 0.13] above 0 in 2 of 6
+   minus never_met_A              0.10 [-0.07, 0.26] above 0 in 3 of 6
+   minus nothing                  0.11 [0.00, 0.21] above 0 in 3 of 6
+   minus no_patterns_free_room    0.11 [0.00, 0.21] above 0 in 3 of 6
+C, over season 3
+   minus given_language          -0.02 [-0.11, 0.07] above 0 in 1 of 6
+   minus private_language         0.23 [0.15, 0.29] above 0 in 6 of 6
+   minus no_patterns             -0.08 [-0.17, -0.01] above 0 in 1 of 6
+   minus no_dreams                0.29 [0.18, 0.38] above 0 in 6 of 6
+   minus dreams_of_anything       0.01 [-0.02, 0.04] above 0 in 4 of 6
+   minus no_choice                0.34 [0.26, 0.41] above 0 in 6 of 6
+   minus no_release               0.34 [0.19, 0.49] above 0 in 5 of 6
+   minus free_room                0.52 [0.30, 0.71] above 0 in 6 of 6
+   minus no_noise                 0.05 [-0.00, 0.10] above 0 in 5 of 6
+   minus never_met_A              0.03 [-0.01, 0.07] above 0 in 4 of 6
+   minus nothing                  0.45 [0.35, 0.56] above 0 in 6 of 6
+   minus no_patterns_free_room   -0.11 [-0.19, -0.06] above 0 in 0 of 6
+A, over season 4
+   minus given_language          -0.08 [-0.18, 0.01] above 0 in 1 of 6
+   minus private_language         0.63 [0.46, 0.79] above 0 in 6 of 6
+   minus no_patterns              0.62 [0.43, 0.77] above 0 in 6 of 6
+   minus no_dreams                0.31 [0.19, 0.42] above 0 in 6 of 6
+   minus dreams_of_anything       0.06 [0.02, 0.09] above 0 in 5 of 6
+   minus no_choice                0.21 [0.10, 0.35] above 0 in 5 of 6
+   minus no_release               0.44 [0.27, 0.60] above 0 in 6 of 6
+   minus free_room                0.53 [0.35, 0.69] above 0 in 6 of 6
+   minus no_noise                 0.12 [-0.02, 0.24] above 0 in 4 of 6
+   minus never_met_A              0.02 [-0.02, 0.06] above 0 in 3 of 6
+   minus nothing                  0.20 [-0.01, 0.42] above 0 in 4 of 6
+   minus no_patterns_free_room   -0.10 [-0.21, -0.01] above 0 in 0 of 6
+
+faint_whole minus each, paired by world, mean [95% interval]
+whole life
+   minus faint_no_patterns        0.36 [0.30, 0.41] above 0 in 6 of 6
+   minus faint_no_dreams          0.03 [-0.02, 0.09] above 0 in 3 of 6
+   minus faint_never_met_A       -0.03 [-0.05, -0.01] above 0 in 0 of 6
+   minus faint_no_choice          0.06 [0.04, 0.08] above 0 in 6 of 6
+C after season 1
+   minus faint_no_patterns        0.32 [0.12, 0.52] above 0 in 5 of 6
+   minus faint_no_dreams          0.19 [0.05, 0.38] above 0 in 3 of 6
+   minus faint_never_met_A        0.51 [0.30, 0.73] above 0 in 6 of 6
+   minus faint_no_choice          0.12 [0.01, 0.25] above 0 in 3 of 6
+C, first meeting
+   minus faint_no_patterns        0.24 [-0.05, 0.50] above 0 in 4 of 6
+   minus faint_no_dreams          0.13 [-0.14, 0.38] above 0 in 4 of 6
+   minus faint_never_met_A        0.27 [0.04, 0.52] above 0 in 4 of 6
+   minus faint_no_choice          0.19 [0.02, 0.37] above 0 in 3 of 6
+C, over season 3
+   minus faint_no_patterns        0.62 [0.54, 0.69] above 0 in 6 of 6
+   minus faint_no_dreams         -0.03 [-0.14, 0.09] above 0 in 2 of 6
+   minus faint_never_met_A       -0.05 [-0.13, 0.03] above 0 in 3 of 6
+   minus faint_no_choice          0.10 [-0.02, 0.21] above 0 in 5 of 6
+A, over season 4
+   minus faint_no_patterns        0.33 [0.21, 0.46] above 0 in 6 of 6
+   minus faint_no_dreams          0.01 [-0.12, 0.13] above 0 in 4 of 6
+   minus faint_never_met_A        0.04 [-0.08, 0.13] above 0 in 4 of 6
+   minus faint_no_choice          0.07 [-0.03, 0.17] above 0 in 4 of 6
