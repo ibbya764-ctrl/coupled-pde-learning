@@ -1,25 +1,19 @@
-# E305 | Practice, habit and release (pilot only)
+# E305 | Does living alone strengthen what was practised?
 
-**Status.** Exploratory. Three worlds (seeds 1601–1603), no naive, scrambled or swapped controls, no fixed predictions, no held-out run. Do not cite these numbers as findings.
+Replaces the uncontrolled pilot in `early/`, which learned from sub-threshold jitter and diverged at high rates. Here only real firing teaches and incoming links always sum to 0.1.
 
-This copies the E301 sheet and adds two optional laws to medium.py.
-- **Slow layer.** Working couplings lean back towards a slow copy, which follows them. Relapse after a short reversal is largely built in by that leak.
-- **Habit.** Each incoming link changes in proportion to its present strength, `dC_d = eta * rise * C_d * (r_d - sum(C r)/0.1)`. The total stays fixed in exact arithmetic.
+## Protocol, committed before seeds 1701–1716
 
-`lean` is +1 when path sites listen only to the site before them and -1 when only to the site after. Each medium practised a 24-site journey, lived alone for 3000 units with learning on, and then practised the reversed journey eight times.
+**Laws.** Delta moves incoming links towards whichever neighbours were just active (the E301 law). Habit multiplies each link by exp(rate × rise × recent neighbour activity) and renormalises, so an established link gains more from the same event. Both are supplied. Neither stores a sequence or knows whether activity came from outside or from itself.
 
-| Habit rate | Passes | After practice | After living alone | After 8 reversed passes |
-|---:|---:|---:|---:|---:|
-| 0.5 | 2 | 0.09 | 0.30 | -0.02 |
-| 0.5 | 8 | 0.46 | 0.82 | 0.62 |
-| 0.5 | 32 | 0.98 | 1.00 | 0.99 |
-| 1 | 8 | 0.85 | 0.91 | 0.89 |
-| 2 | 8 | 0.99 | 0.84 | 0.85 |
+**Schedule.** 0, 2, 8 or 24 passes along a random 24-site journey, 3000 units alone with learning on, then 8 passes of the reversed journey. Zero passes is the naive control.
 
-**Reading it.** At rates 0.5 and 1 the memory strengthened while the medium was alone, where the E301 law at rate 1 erased it. At rate 2 eight passes weakened from 0.99 to 0.84. Well-practised media hardly changed when the journey reversed, so this law also entrenches. Rate 4 diverged to NaN, and couplings left their allowed range (lean above 1). An unlived medium may strengthen arbitrary patterns in the same way, which has not been tested.
+**Measures.** `lean` is +1 when path sites listen only to the site before, -1 only to the site after. `longest` is the longest in-order replay of 24 with learning off. `sharpness` is the mean share of the strongest incoming link over the whole sheet (0.25 is uniform), which shows habits formed anywhere, lived or not.
 
-**Known flaw.** This pilot inherits the E301 rule that also learns from sub-threshold jitter, which made forgetting depend on the time step (see the correction in ../301-alone/README.md). The changes while alone may be affected and must be repeated with firing-only learning.
+**Predictions from pilot seeds 1601–1604.**
+1. Habit: lean rises while alone after 2 and 8 passes at both rates, and longest after 2 passes at least doubles at rate 0.5.
+2. Delta: lean falls while alone after 8 and 24 passes at both rates.
+3. Naive habit media become sharp (above 0.45) with lean near zero. They invent habits nobody gave them.
+4. Habit media that practised 8 or more times stay above 0.5 lean after the reversed practice. This is entrenchment and counts as a defect.
 
-**Run.** `python pilot.py 0` to `3`, one habit rate each, output in pilot_habit.txt. Slow-layer settings were tried earlier and their output was not kept here.
-
-**Next.** Bound the update, add the missing controls, then add release through repeated local failure and compare with a single learning rate.
+One held-out run, no changes to medium.py or habit.py. The world is the unit. Seeds 1701–1704 repeat at half the time step.

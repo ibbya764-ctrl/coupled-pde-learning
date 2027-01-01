@@ -33,8 +33,10 @@ class Sheet:
         if noise is not None:new=new+noise
         if stim is not None:new=np.maximum(new,stim)
         if learn:
-            rise=np.maximum(new-v,0)[:,None]; rn=nb(self.r)
-            if p['habit']:self.C=self.C*(1+p['eta']*rise*(rn-(self.C*rn).sum(1,keepdims=True)/S))
+            # Only real firing teaches. Learning from every rise also learns the jitter (see E303 correction).
+            rise=(np.maximum(new-v,0)*(new>.2))[:,None]; rn=nb(self.r)
+            if p['habit']:
+                self.C=self.C*np.exp(p['eta']*rise*rn);self.C*=S/self.C.sum(1,keepdims=True)
             else:self.C+=p['eta']*rise*(S*rn-self.C*rn.sum(1,keepdims=True))
         if learn:
             gap=self.M-self.C
