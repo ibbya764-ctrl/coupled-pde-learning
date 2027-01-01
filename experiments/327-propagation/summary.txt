@@ -1,0 +1,95 @@
+Error on C after 32 touches
+stage                       1    2-5   6-10  11-20  21-40
+arm            history                                   
+law            ABCA     0.792  0.766  0.751  0.748  0.727
+               OBCA     0.790  0.767  0.753  0.749  0.726
+told           ABCA     0.751  0.729  0.713  0.721  0.713
+               OBCA     0.790  0.740  0.716  0.723  0.713
+ring           ABCA     0.789  0.738  0.718  0.723  0.715
+               OBCA     0.791  0.753  0.730  0.733  0.717
+ring_unweighed ABCA     0.795  0.745  0.723  0.731  0.718
+               OBCA     0.794  0.757  0.735  0.739  0.721
+settle         ABCA     0.788  0.737  0.717  0.726  0.715
+               OBCA     0.789  0.744  0.718  0.725  0.714
+settle_look    ABCA     0.789  0.732  0.709  0.721  0.710
+               OBCA     0.786  0.738  0.715  0.725  0.712
+near           ABCA     0.789  0.751  0.733  0.740  0.724
+               OBCA     0.793  0.762  0.743  0.746  0.727
+far            ABCA     0.790  0.753  0.735  0.739  0.724
+               OBCA     0.788  0.765  0.744  0.745  0.727
+
+Whole seasons
+season                      1      2      3      4
+arm            history                            
+law            ABCA     0.717  0.730  0.741  0.717
+               OBCA     0.736  0.722  0.741  0.714
+told           ABCA     0.717  0.720  0.718  0.709
+               OBCA     0.735  0.718  0.720  0.707
+ring           ABCA     0.718  0.722  0.721  0.707
+               OBCA     0.738  0.722  0.728  0.709
+ring_unweighed ABCA     0.720  0.727  0.726  0.711
+               OBCA     0.740  0.727  0.732  0.712
+settle         ABCA     0.717  0.723  0.722  0.707
+               OBCA     0.736  0.719  0.722  0.706
+settle_look    ABCA     0.716  0.721  0.717  0.703
+               OBCA     0.735  0.717  0.720  0.704
+near           ABCA     0.721  0.736  0.734  0.716
+               OBCA     0.739  0.729  0.739  0.718
+far            ABCA     0.719  0.731  0.734  0.716
+               OBCA     0.736  0.726  0.739  0.715
+
+Paired by world, mean [95% interval]. First ten problems of C unless said
+
+1. Gain from having met A: never met A (O, B, C) minus met A (A, B, C)
+   law              0.001 [-0.000, 0.003] above 0 in 17 of 32
+   told             0.010 [0.006, 0.013] above 0 in 28 of 32
+   ring             0.012 [0.006, 0.019] above 0 in 24 of 32
+   ring_unweighed   0.011 [0.006, 0.017] above 0 in 24 of 32
+   settle           0.004 [0.000, 0.007] above 0 in 26 of 32
+   settle_look      0.005 [0.001, 0.010] above 0 in 22 of 32
+   near             0.010 [0.006, 0.013] above 0 in 27 of 32
+   far              0.009 [0.004, 0.016] above 0 in 21 of 32
+
+   the same, first problem only
+   law             -0.003 [-0.004, -0.001] above 0 in 8 of 32
+   told             0.039 [0.031, 0.047] above 0 in 31 of 32
+   ring             0.002 [-0.002, 0.008] above 0 in 12 of 32
+   ring_unweighed  -0.001 [-0.009, 0.007] above 0 in 14 of 32
+   settle           0.001 [-0.002, 0.004] above 0 in 16 of 32
+   settle_look     -0.002 [-0.009, 0.004] above 0 in 13 of 32
+   near             0.003 [-0.003, 0.012] above 0 in 17 of 32
+   far             -0.002 [-0.009, 0.004] above 0 in 15 of 32
+
+2. After A, B: one law minus each
+   told             0.038 [0.033, 0.042] above 0 in 32 of 32
+   ring             0.028 [0.024, 0.032] above 0 in 32 of 32
+   ring_unweighed   0.022 [0.018, 0.026] above 0 in 31 of 32
+   settle           0.029 [0.025, 0.033] above 0 in 31 of 32
+   settle_look      0.034 [0.029, 0.040] above 0 in 31 of 32
+   near             0.015 [0.011, 0.019] above 0 in 27 of 32
+   far              0.013 [0.008, 0.018] above 0 in 27 of 32
+
+3. After A, B: each minus told
+   ring             0.010 [0.007, 0.013] above 0 in 29 of 32
+   ring_unweighed   0.015 [0.012, 0.019] above 0 in 30 of 32
+   settle           0.008 [0.006, 0.011] above 0 in 29 of 32
+   settle_look      0.003 [-0.002, 0.008] above 0 in 21 of 32
+   near             0.023 [0.019, 0.026] above 0 in 30 of 32
+   far              0.024 [0.019, 0.030] above 0 in 31 of 32
+
+4. After A, B: pairs
+   near minus ring                 0.013 [0.010, 0.016] above 0 in 30 of 32
+   far minus ring                  0.014 [0.009, 0.020] above 0 in 27 of 32
+   near minus settle               0.014 [0.011, 0.018] above 0 in 28 of 32
+   far minus settle                0.016 [0.010, 0.022] above 0 in 26 of 32
+   ring_unweighed minus ring       0.006 [0.002, 0.009] above 0 in 22 of 32
+   settle minus settle_look        0.005 [0.003, 0.009] above 0 in 19 of 32
+   ring minus settle               0.001 [-0.002, 0.005] above 0 in 18 of 32
+
+5. A, B, C, A. Share of problems in C that used a lesson which until then had learned mostly from A, and number of lessons at the end of life
+   ring            problem 1, 2-5, 6-10, 11-40: [0.62 0.87 0.92 0.98]  newly opened in first ten: 0.08  lessons: 5.1
+   ring_unweighed  problem 1, 2-5, 6-10, 11-40: [0.38 0.9  0.95 0.97]  newly opened in first ten: 0.0  lessons: 8.0
+   settle          problem 1, 2-5, 6-10, 11-40: [0.53 0.79 0.76 0.64]  newly opened in first ten: 0.22  lessons: 8.0
+   settle_look     problem 1, 2-5, 6-10, 11-40: [0.5  0.66 0.73 0.57]  newly opened in first ten: 0.3  lessons: 7.9
+   near            problem 1, 2-5, 6-10, 11-40: [0.5  0.75 0.88 0.86]  newly opened in first ten: 0.05  lessons: 8.0
+   far             problem 1, 2-5, 6-10, 11-40: [0.66 0.89 0.9  0.9 ]  newly opened in first ten: 0.01  lessons: 5.0

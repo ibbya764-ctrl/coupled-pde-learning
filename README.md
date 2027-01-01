@@ -4,7 +4,7 @@ Can a medium learn how to represent, predict and transform its own experience th
 
 **Start here** · [Research vision](VISION.md) · [60 archived studies](HISTORY.md) · [Results and caveats](EVIDENCE.md) · [Next experiments](ROADMAP.md) · [Working together](AGENTS.md)
 
-**Recent work.** E301 to E326 look at a medium that is active on its own. They are summarised in [EVIDENCE.md](EVIDENCE.md), and the latest proposals are at the top of [ROADMAP.md](ROADMAP.md). None has been independently reviewed.
+**Recent work.** E301 to E327 look at a medium that is active on its own. They are summarised in [EVIDENCE.md](EVIDENCE.md), and the latest proposals are at the top of [ROADMAP.md](ROADMAP.md). None has been independently reviewed.
 
 ## Archived baseline · E297–300
 
