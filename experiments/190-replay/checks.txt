@@ -1,0 +1,48 @@
+clean
+none [ 18.896  77.005   0.      0.      0.    100.      0.   ]
+adaptive [1.0383e+01 9.9088e+01 7.9200e+00 5.7000e-02 1.5896e+01 5.0122e+01
+ 2.3218e+01]
+matched [1.1622e+01 9.7690e+01 7.9200e+00 5.7000e-02 1.5896e+01 5.0122e+01
+ 2.3218e+01]
+spread [14.733 90.191  7.92   7.919  7.92   0.     0.   ]
+ordered [ 10.852  97.835  24.     24.     24.      0.    100.   ]
+random [ 10.965  97.895  24.     24.     24.      0.    100.   ]
+priority [ 10.052  99.088  24.     24.     24.      0.    100.   ]
+none minus adaptive 8.513 [7.903 9.199] wins 16
+spread minus adaptive 4.35 [3.929 4.786] wins 16
+matched minus adaptive 1.239 [1.058 1.43 ] wins 16
+ordered minus adaptive 0.469 [0.315 0.638] wins 15
+random minus adaptive 0.582 [0.43  0.742] wins 16
+priority minus adaptive -0.331 [-0.351 -0.311] wins 0
+bad
+none [ 23.473  59.231   0.      0.      0.    100.      0.   ]
+adaptive [12.956 95.163 22.556 21.636 23.488  4.37  93.042]
+matched [14.752 92.012 22.556 21.636 23.488  4.37  93.042]
+spread [15.013 91.638 22.556 22.547 22.566  0.     0.928]
+ordered [ 14.438  92.267  24.     24.     24.      0.    100.   ]
+random [ 14.687  92.356  24.     24.     24.      0.    100.   ]
+priority [ 12.937  95.163  24.     24.     24.      0.    100.   ]
+none minus adaptive 10.517 [ 9.766 11.284] wins 16
+spread minus adaptive 2.056 [1.782 2.327] wins 16
+matched minus adaptive 1.796 [1.552 2.027] wins 16
+ordered minus adaptive 1.481 [1.256 1.725] wins 16
+random minus adaptive 1.73 [1.483 2.005] wins 16
+priority minus adaptive -0.02 [-0.024 -0.016] wins 0
+clean adaptive [10.409 99.056  7.843 22.876 85.929]
+clean trim [10.584 99.056  6.248 14.844 66.953]
+clean defer [10.584 99.056  6.248 14.844 79.506]
+clean chunk [10.497 98.962  6.921 15.894 54.636]
+clean ordered [ 10.872  98.051  24.    100.    101.776]
+trim minus adaptive, 95% [0.161 0.189]
+defer minus adaptive, 95% [0.161 0.189]
+chunk minus adaptive, 95% [0.059 0.116]
+ordered minus adaptive, 95% [0.335 0.61 ]
+bad adaptive [ 12.516  96.105  22.467  92.578 243.929]
+bad trim [ 12.757  96.105  12.839  39.966 123.675]
+bad defer [ 12.623  96.203   9.974  30.884 107.112]
+bad chunk [12.969 95.209 13.397 41.577 88.026]
+bad ordered [ 13.9    93.659  24.    100.     80.92 ]
+trim minus adaptive, 95% [0.224 0.258]
+defer minus adaptive, 95% [0.079 0.134]
+chunk minus adaptive, 95% [0.341 0.558]
+ordered minus adaptive, 95% [1.265 1.522]

@@ -1,0 +1,12 @@
+rotation maximum absorbed RMS 2.0066707197384791e-07
+stretch maximum absorbed RMS 2.0617645539594805e-07
+rough maximum absorbed RMS 2.969067837298277e-07
+rotation largest absolute change in pp with half gain timestep 0.0024338882967211983
+stretch largest absolute change in pp with half gain timestep 0.0029541459269505355
+rough largest absolute change in pp with half gain timestep 0.0008758934305352906
+baseline [0.26020691 0.         0.        ] 6 [-0.71122083  0.07642923]
+diffuse [0.27050472 1.         1.        ] 15 [0.1318285  1.27581505]
+validated [0.26189538 0.62225834 0.62225834] 6 [-0.35007521  0.06967779]
+local [0.26323262 0.64619931 0.00070957] 0 [0. 0.]
+permuted [0.26517361 0.35073099 0.34766325] 10 [-0.27366232  0.61805803]
+smooth gain greater 16

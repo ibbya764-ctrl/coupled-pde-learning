@@ -1,0 +1,29 @@
+0 [0.9378 0.1901 0.1901 0.     0.     0.     0.    ]
+3 [0.9371 0.3103 0.0859 0.1481 0.     0.     0.    ]
+4 [0.9378 0.0852 0.31   0.     0.     0.     0.    ]
+7 [0.764  0.1912 0.1912 0.1471 0.     0.     0.    ]
+8 [0.7649 0.31   0.086  0.     0.     0.     0.    ]
+11 [0.7643 0.0867 0.3105 0.1474 0.     0.     0.    ]
+normal dense 4.367 4.689
+normal fine 4.144 77.893
+normal instant 4.144 106.565
+normal iso 77.521 102.389
+normal shift 4.144 177.05
+normal sparse 4.144 4.115
+offset dense 4.164 48.649
+offset fine 3.8 71.959
+offset instant 3.8 111.179
+offset iso 75.774 97.641
+offset shift 3.8 204.59
+offset sparse 3.8 48.983
+nonlinear dense 47.896 46.987
+nonlinear fine 47.838 89.263
+nonlinear instant 47.838 135.936
+nonlinear iso 93.068 115.247
+nonlinear shift 47.838 207.848
+nonlinear sparse 47.838 48.543
+sizes (array([16]), array([3456])) [12]
+fresh 3.834788003473461 4.368187363521336
+isotropic 88.63932832817622 87.8173910823901
+parts 4.604459499886813 4.859839233979051
+whole 4.509475541102401 122.87487815545322

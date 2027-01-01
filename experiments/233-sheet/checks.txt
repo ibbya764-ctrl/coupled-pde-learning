@@ -1,0 +1,35 @@
+independent minus smooth repeat 1 16 1.611 16 [1.328 1.902]
+reservoir minus smooth repeat 1 16 1.422 16 [1.188 1.671]
+smooth minus growing repeat 1 16 1.812 16 [1.548 2.062]
+sparse minus smooth repeat 1 16 0.273 12 [0.096 0.459]
+independent minus aligned repeat 1 16 1.232 16 [0.941 1.514]
+sharp minus aligned repeat 1 16 1.58 16 [1.282 1.897]
+smooth minus aligned repeat 1 16 -0.379 3 [-0.567 -0.18 ]
+aligned minus gated repeat 1 16 0.197 11 [0.029 0.373]
+aligned minus both repeat 1 16 -0.765 1 [-1.028 -0.51 ]
+shuffle minus ring repeat 1 16 1.229 15 [0.985 1.433]
+aligned_shuffle minus both repeat 1 16 1.603 16 [1.344 1.884]
+independent minus ring repeat 1 16 -0.174 4 [-0.336  0.005]
+fifo16 minus gated repeat 1 16 3.406 16 [3.051 3.721]
+reservoir minus gated repeat 1 16 1.24 15 [0.965 1.483]
+sparse minus gated repeat 1 16 0.09 12 [-0.173  0.305]
+gated minus growing repeat 1 16 1.995 16 [1.702 2.313]
+reservoir minus smooth all -1 16 0.545 16 [0.497 0.593]
+reservoir minus smooth novel 1 16 -0.287 3 [-0.469 -0.114]
+reservoir minus smooth long 1 16 1.44 16 [1.168 1.739]
+reservoir minus smooth second 1 16 0.957 15 [0.696 1.202]
+growing 3.0957
+limited 3.3609
+no_history 3.3615
+sparse 3.1957
+independent 3.261
+ring 3.2704
+shuffle 3.3327
+aligned 3.2
+gated 3.1897
+stride12 3.2816
+fifo16 3.3604
+reservoir 3.2514
+both 3.2383
+aligned_shuffle 3.3202
+smooth 3.183

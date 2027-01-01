@@ -1,0 +1,1 @@
+32 streams passed. No temporal mixing in first-layer relaxation. Isolated updates rank one. Training actions orthogonal. Test action sets disjoint.

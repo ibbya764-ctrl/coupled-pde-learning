@@ -1,0 +1,6 @@
+flat chose aligned 0 hidden change 1.3015889359464303
+selected test wave error 8.824068511437888
+curved chose aligned 16 hidden change 1.3015889359464303
+selected test wave error 9.05025220289295
+rough chose aligned 0 hidden change 1.3015889359464303
+selected test wave error 20.463567011835558

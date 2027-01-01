@@ -1,0 +1,2 @@
+1200-step maximum transport deficit 7.511190745557172e-05
+C vs NumPy, neighbour pairs, heat convergence, explicit propagation and batched kernel passed.

@@ -1,0 +1,19 @@
+scatter flat wave,edge {'empty': [43.709, 100.0], 'equal': [8.824, 5.357], 'plain': [8.851, 5.556], 'aligned': [8.876, 5.504], 'complete': [8.748, 4.552]}
+equal minus aligned 95% [[-0.064 -0.184]
+ [-0.04  -0.106]]
+scatter curved wave,edge {'empty': [43.705, 100.0], 'equal': [9.528, 7.553], 'plain': [9.823, 8.612], 'aligned': [9.05, 6.127], 'complete': [8.75, 4.464]}
+equal minus aligned 95% [[0.372 1.12 ]
+ [0.594 1.731]]
+scatter rough wave,edge {'empty': [43.706, 100.0], 'equal': [20.464, 36.03], 'plain': [21.883, 39.456], 'aligned': [22.685, 40.435], 'complete': [8.728, 4.46]}
+equal minus aligned 95% [[-2.59  -5.115]
+ [-1.898 -3.8  ]]
+block flat wave,edge {'empty': [29.008, 100.0], 'equal': [27.085, 91.858], 'plain': [27.086, 91.86], 'aligned': [27.087, 91.859], 'complete': [8.748, 4.547]}
+equal minus aligned 95% [[-0.004 -0.003]
+ [ 0.001  0.001]]
+block curved wave,edge {'empty': [29.015, 100.0], 'equal': [27.216, 92.076], 'plain': [27.208, 92.139], 'aligned': [27.133, 91.997], 'complete': [8.75, 4.53]}
+equal minus aligned 95% [[0.073 0.066]
+ [0.093 0.092]]
+block rough wave,edge {'empty': [29.018, 100.0], 'equal': [27.474, 92.969], 'plain': [27.503, 92.937], 'aligned': [27.596, 93.275], 'complete': [8.728, 4.496]}
+equal minus aligned 95% [[-0.186 -0.439]
+ [-0.057 -0.177]]
+largest frame error 1.1022092766856922e-16

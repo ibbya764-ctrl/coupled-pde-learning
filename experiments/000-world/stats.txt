@@ -1,0 +1,32 @@
+plastic [1.05874 1.05617 0.47963 1.     ]
+   capture before and after switch 0.4757 0.4804
+fixed [1.05041 1.04915 0.47847 1.     ]
+   capture before and after switch 0.5125 0.4717
+rotated [1.0665  1.06507 0.47164 1.     ]
+   capture before and after switch 0.4826 0.4694
+uniform [0.91017 0.91017 0.59074 1.     ]
+   capture before and after switch 0.6028 0.5883
+decay [0.86633 0.86622 0.6419  1.     ]
+   capture before and after switch 0.6556 0.6392
+snapshot [4.10403 4.10403 0.      0.5    ]
+   capture before and after switch 0.0 0.0
+velocity [0.4852  0.48529 0.95694 1.     ]
+   capture before and after switch 0.9653 0.9553
+locked [1.06163 1.05828 0.47731 1.     ]
+   capture before and after switch 0.5125 0.4703
+plastic minus fixed 0.0011574074074074125 [-0.01157407  0.01469907]
+plastic minus uniform -0.11111111111111115 [-0.12152778 -0.10104167]
+plastic minus decay -0.16226851851851853 [-0.17291956 -0.15162037]
+plastic minus velocity -0.47731481481481475 [-0.48391493 -0.47048611]
+structure [ 0.23306687 -0.12272999  0.77213542] 12
+structure [-0.10735219  0.25044257  0.78369141] 12
+plastic [ 1.4348   0.      15.23194  1.     ]
+fixed [ 1.45618  0.      15.20417  1.     ]
+uniform [ 1.45268  0.      15.15139  1.     ]
+decay [ 1.45165  0.      15.15972  1.     ]
+velocity [ 1.21809  0.      13.59028  1.     ]
+snapshot [ 4.3809   0.      43.02222  0.36528]
+plastic minus fixed -0.021388000694712323 [-0.02564786 -0.01735528]
+plastic minus uniform -0.017883046177732138 [-0.02026688 -0.01526712]
+plastic minus decay -0.016851830332326696 [-0.01920254 -0.01426822]
+plastic minus velocity 0.21670527304641565 [0.20334133 0.22885107]

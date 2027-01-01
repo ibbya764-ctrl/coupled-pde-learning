@@ -1,0 +1,140 @@
+patches direct start 16 32 80 [91.06 51.83 35.68 15.74] within across [0.8712 0.    ]
+patches error start 16 32 80 [91.47 39.99 21.4  17.37] within across [0.7215 0.    ]
+patches both start 16 32 80 [91.61 44.86 28.12 18.26] within across [0.6542 0.    ]
+patches fast start 16 32 80 [90.01 46.7  26.6  15.63] within across [0.8848 0.    ]
+patches slow start 16 32 80 [85.36 47.75 35.12 15.29] within across [0.9711 0.    ]
+patches signed start 16 32 80 [91.28 40.45 20.61 16.31] within across [0.8316 0.    ]
+patches soft start 16 32 80 [88.98 41.77 21.52 15.05] within across [0.9867 0.0045]
+curved direct start 16 32 80 [88.16 47.46 27.33 14.13] within across [0.8949 0.    ]
+curved error start 16 32 80 [88.5  40.34 20.64 15.67] within across [0.7436 0.    ]
+curved both start 16 32 80 [88.62 42.81 26.26 16.47] within across [0.6905 0.    ]
+curved fast start 16 32 80 [87.55 45.92 28.53 14.21] within across [0.9029 0.    ]
+curved slow start 16 32 80 [84.11 46.23 35.6  19.41] within across [0.9562 0.0918]
+curved signed start 16 32 80 [88.32 39.48 19.72 14.68] within across [0.8443 0.    ]
+curved soft start 16 32 80 [85.85 43.6  26.03 17.16] within across [0.9842 0.0786]
+bands direct start 16 32 80 [90.67 43.32 20.97 12.2 ] within across [0.9174 0.    ]
+bands error start 16 32 80 [90.91 38.83 19.49 13.82] within across [0.7591 0.    ]
+bands both start 16 32 80 [90.97 40.22 22.29 14.27] within across [0.7218 0.    ]
+bands fast start 16 32 80 [90.57 40.37 20.72 12.14] within across [0.9261 0.    ]
+bands slow start 16 32 80 [90.37 42.16 22.6  11.77] within across [0.9822 0.    ]
+bands signed start 16 32 80 [90.78 37.75 18.63 12.89] within across [0.8551 0.    ]
+bands soft start 16 32 80 [90.33 37.98 18.15 11.68] within across [0.9941 0.0043]
+uniform direct start 16 32 80 [11.03 11.1  11.02 11.12] within across [0.9293    nan]
+uniform error start 16 32 80 [12.58 12.64 12.54 12.69] within across [0.7694    nan]
+uniform both start 16 32 80 [12.89 12.96 12.86 13.02] within across [0.7389    nan]
+uniform fast start 16 32 80 [10.98 11.04 10.96 11.06] within across [0.9368    nan]
+uniform slow start 16 32 80 [10.66 10.72 10.65 10.73] within across [0.9851    nan]
+uniform signed start 16 32 80 [11.73 11.79 11.69 11.83] within across [0.8606    nan]
+uniform soft start 16 32 80 [10.6  10.65 10.58 10.67] within across [0.9958    nan]
+patches direct time mean 34.636
+patches error time mean 29.105
+patches both time mean 32.635
+patches fast time mean 31.105
+patches slow time mean 33.55
+patches signed time mean 28.394
+patches soft time mean 28.58
+curved direct time mean 30.564
+curved error time mean 28.126
+curved both time mean 30.76
+curved fast time mean 30.941
+curved slow time mean 35.721
+curved signed time mean 27.245
+curved soft time mean 30.715
+bands direct time mean 27.375
+bands error time mean 26.844
+bands both time mean 28.114
+bands fast time mean 26.711
+bands slow time mean 27.35
+bands signed time mean 25.971
+bands soft time mean 25.342
+uniform direct time mean 11.039
+uniform error time mean 12.616
+uniform both time mean 12.936
+uniform fast time mean 10.983
+uniform slow time mean 10.662
+uniform signed time mean 11.757
+uniform soft time mean 10.598
+bands both minus error 16 [1.391 1.299 1.483] wins 0
+bands both minus error 80 [0.45  0.428 0.476] wins 0
+bands fast minus direct 16 [-2.946 -3.122 -2.777] wins 12
+bands fast minus direct 80 [-0.058 -0.06  -0.055] wins 12
+bands signed minus error 16 [-1.077 -1.129 -1.018] wins 12
+bands signed minus error 80 [-0.925 -0.943 -0.907] wins 12
+bands signed minus direct 16 [-5.568 -5.729 -5.407] wins 12
+bands signed minus direct 80 [0.696 0.632 0.767] wins 0
+bands soft minus direct 16 [-5.339 -5.527 -5.161] wins 12
+bands soft minus direct 80 [-0.513 -0.52  -0.505] wins 12
+curved both minus error 16 [2.468 2.293 2.649] wins 0
+curved both minus error 80 [0.8   0.736 0.878] wins 0
+curved fast minus direct 16 [-1.541 -1.758 -1.332] wins 12
+curved fast minus direct 80 [0.087 0.066 0.107] wins 0
+curved signed minus error 16 [-0.866 -0.949 -0.783] wins 12
+curved signed minus error 80 [-0.988 -1.008 -0.968] wins 12
+curved signed minus direct 16 [-7.989 -8.313 -7.715] wins 12
+curved signed minus direct 80 [0.553 0.475 0.63 ] wins 0
+curved soft minus direct 16 [-3.869 -4.196 -3.562] wins 12
+curved soft minus direct 80 [3.03  2.118 3.864] wins 1
+patches both minus error 16 [4.875 4.763 4.997] wins 0
+patches both minus error 80 [0.894 0.841 0.948] wins 0
+patches fast minus direct 16 [-5.139 -5.255 -5.038] wins 12
+patches fast minus direct 80 [-0.111 -0.119 -0.104] wins 12
+patches signed minus error 16 [0.46  0.393 0.524] wins 0
+patches signed minus error 80 [-1.064 -1.089 -1.034] wins 12
+patches signed minus direct 16 [-11.387 -11.534 -11.232] wins 12
+patches signed minus direct 80 [0.569 0.497 0.637] wins 0
+patches soft minus direct 16 [-10.066 -10.211  -9.942] wins 12
+patches soft minus direct 80 [-0.69  -0.708 -0.671] wins 12
+uniform both minus error 16 [0.32 0.31 0.33] wins 0
+uniform both minus error 80 [0.329 0.316 0.345] wins 0
+uniform fast minus direct 16 [-0.056 -0.06  -0.052] wins 12
+uniform fast minus direct 80 [-0.056 -0.059 -0.054] wins 12
+uniform signed minus error 16 [-0.849 -0.874 -0.825] wins 12
+uniform signed minus error 80 [-0.866 -0.885 -0.848] wins 12
+uniform signed minus direct 16 [0.692 0.62  0.757] wins 0
+uniform signed minus direct 80 [0.709 0.663 0.757] wins 0
+uniform soft minus direct 16 [-0.444 -0.455 -0.433] wins 12
+uniform soft minus direct 80 [-0.448 -0.456 -0.439] wins 12
+matched_patches direct start 16 32 80 [91.08 51.88 35.79 15.74] within across [0.8681 0.    ]
+matched_patches error start 16 32 80 [91.08 39.89 21.44 17.34] within across [0.7228 0.    ]
+matched_patches both start 16 32 80 [91.08 44.42 27.76 18.19] within across [0.6573 0.    ]
+matched_patches fast start 16 32 80 [91.08 47.39 27.06 15.63] within across [0.8826 0.    ]
+matched_patches signed start 16 32 80 [91.08 40.46 20.63 16.26] within across [0.8353 0.    ]
+matched_patches soft start 16 32 80 [91.08 43.31 21.42 15.02] within across [0.986  0.0045]
+matched_curved direct start 16 32 80 [88.05 47.5  27.54 14.18] within across [0.8927 0.    ]
+matched_curved error start 16 32 80 [88.05 40.28 20.9  15.79] within across [0.7458 0.    ]
+matched_curved both start 16 32 80 [88.05 42.45 26.35 16.65] within across [0.6921 0.    ]
+matched_curved fast start 16 32 80 [88.05 46.12 28.42 14.28] within across [0.9013 0.    ]
+matched_curved signed start 16 32 80 [88.05 39.41 19.89 14.75] within across [0.8489 0.    ]
+matched_curved soft start 16 32 80 [88.05 44.36 25.21 16.18] within across [0.9855 0.0537]
+matched_patches direct time mean 34.739
+matched_patches error time mean 29.083
+matched_patches both time mean 32.384
+matched_patches fast time mean 31.536
+matched_patches signed time mean 28.4
+matched_patches soft time mean 29.057
+matched_curved direct time mean 30.597
+matched_curved error time mean 28.122
+matched_curved both time mean 30.702
+matched_curved fast time mean 31.011
+matched_curved signed time mean 27.225
+matched_curved soft time mean 30.391
+matched_curved both minus error 16 [2.168 1.97  2.361] wins 0
+matched_curved both minus error 80 [0.858 0.789 0.943] wins 0
+matched_curved fast minus direct 16 [-1.378 -1.524 -1.234] wins 8
+matched_curved fast minus direct 80 [0.099 0.061 0.136] wins 1
+matched_curved signed minus error 16 [-0.878 -0.951 -0.801] wins 8
+matched_curved signed minus error 80 [-1.044 -1.086 -1.   ] wins 8
+matched_curved signed minus direct 16 [-8.092 -8.349 -7.825] wins 8
+matched_curved signed minus direct 80 [0.566 0.481 0.654] wins 0
+matched_curved soft minus direct 16 [-3.138 -3.353 -2.915] wins 8
+matched_curved soft minus direct 80 [1.991 1.324 2.911] wins 0
+matched_patches both minus error 16 [4.537 4.38  4.7  ] wins 0
+matched_patches both minus error 80 [0.848 0.802 0.898] wins 0
+matched_patches fast minus direct 16 [-4.49  -4.57  -4.409] wins 8
+matched_patches fast minus direct 80 [-0.116 -0.122 -0.108] wins 8
+matched_patches signed minus error 16 [0.571 0.497 0.636] wins 0
+matched_patches signed minus error 80 [-1.085 -1.116 -1.056] wins 8
+matched_patches signed minus direct 16 [-11.421 -11.632 -11.209] wins 8
+matched_patches signed minus direct 80 [0.516 0.428 0.622] wins 0
+matched_patches soft minus direct 16 [-8.572 -8.683 -8.455] wins 8
+matched_patches soft minus direct 80 [-0.726 -0.743 -0.704] wins 8

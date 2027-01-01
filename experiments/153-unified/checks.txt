@@ -1,0 +1,96 @@
+first block          0       1       2       3
+method                                  
+forget    1.4886  1.6320  1.6825  1.6750
+full      1.4886  1.6324  1.0540  1.6372
+isolated  1.4886  1.6331  1.2015  1.6392
+leaky     1.4886  1.6324  1.6825  1.6750
+uniform   1.4886  1.6055  1.3364  1.6080 method
+forget      1.619528
+full        1.453047
+isolated    1.490573
+leaky       1.619633
+uniform     1.509600
+Name: error, dtype: float64
+forget minus full 16.648071140379585 [16.55031122 16.74395792]
+isolated minus full 3.7526014288419405 [3.68899234 3.81926626]
+uniform minus full 5.655256481039414 [5.54608377 5.75673285]
+leaky minus full 16.658638052038352 [16.5610094  16.75460369]
+first eight block          0       1       2       3
+method                                  
+forget    1.5786  1.3867  1.3836  1.3860
+full      1.5786  1.3870  0.3626  1.3873
+isolated  1.5884  1.3887  0.4467  1.3889
+leaky     1.5786  1.3870  1.3830  1.3861
+uniform   1.3779  1.2864  0.9192  1.2852 method
+forget      1.433709
+full        1.178886
+isolated    1.203178
+leaky       1.433691
+uniform     1.217181
+Name: error, dtype: float64
+forget minus full 25.48232946466685 [25.42279657 25.54525845]
+isolated minus full 2.429193825224095 [2.39003801 2.46687312]
+uniform minus full 3.829496047665514 [3.68246313 3.98656591]
+leaky minus full 25.480520371171067 [25.42107066 25.54339826]
+last twenty block          0       1       2       3
+method                                  
+forget    0.0694  0.2203  0.1892  0.1936
+full      0.0695  0.2201  0.0725  0.2176
+isolated  0.0725  0.2316  0.0776  0.2281
+leaky     0.0695  0.2207  0.1889  0.1938
+uniform   0.3682  0.3958  0.3760  0.3952 method
+forget      0.168110
+full        0.144928
+isolated    0.152463
+leaky       0.168238
+uniform     0.383768
+Name: error, dtype: float64
+forget minus full 2.3182540236799425 [2.30691659 2.3295298 ]
+isolated minus full 0.7535690852330493 [0.74261636 0.76472136]
+uniform minus full 23.884063594714455 [23.85098824 23.9164375 ]
+leaky minus full 2.331034481498436 [2.31921757 2.34277132]
+whole stream block          0       1       2       3
+method                                  
+forget    0.2925  0.5491  0.4961  0.5036
+full      0.2928  0.5490  0.1111  0.5443
+isolated  0.2992  0.5546  0.1276  0.5483
+leaky     0.2928  0.5494  0.4951  0.5036
+uniform   0.4882  0.5743  0.4595  0.5721 method
+forget      0.395793
+full        0.342944
+isolated    0.350422
+leaky       0.395823
+uniform     0.509937
+Name: error, dtype: float64
+forget minus full 5.284906314361908 [5.27595622 5.29345921]
+isolated minus full 0.7478404164210731 [0.74170957 0.75391777]
+uniform minus full 16.69931059768799 [16.66756668 16.7313311 ]
+leaky minus full 5.287891950444662 [5.27919113 5.29633346]
+block
+0    0.007434
+1    0.000075
+2    0.036307
+3    0.000088
+Name: recall, dtype: float64
+band           highest    seen   short
+scale method                          
+1     native    1.7196  0.0659  1.3835
+2     fourier   0.1604  0.0967  0.1514
+      linear    0.3821  0.1609  0.4900
+3     fourier   0.0865  0.1621  0.1029
+method        1       2       3       4
+band                                   
+highest  1.7213  0.1605  0.0860  0.0860
+mixed    0.9815  0.1213  0.1218  0.1218
+seen     0.0658  0.0968  0.1624  0.0658
+short    1.3847  0.1508  0.1032  0.1032
+band
+highest    3.0
+mixed      3.0
+seen       1.0
+short      3.0
+Name: avg_scale, dtype: float64
+highest native minus selected 163.52324609031797 [163.28721371 163.73331437]
+mixed native minus selected 85.9739364657668 [85.89793951 86.0433019 ]
+seen native minus selected 0.0 [0. 0.]
+short native minus selected 128.14841489332412 [128.01309746 128.26871275]

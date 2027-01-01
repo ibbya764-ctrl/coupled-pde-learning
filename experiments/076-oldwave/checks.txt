@@ -1,0 +1,11 @@
+results 600
+shared 168
+forecast 324
+stable 648
+radial 216
+route 216
+prior 0 [np.float64(0.256945), np.float64(0.184721), np.float64(0.141954), np.float64(0.127844)]
+prior 0.9 [np.float64(0.256584), np.float64(0.256584), np.float64(0.203628), np.float64(0.215672)]
+fresh 0 [np.float64(0.259814), np.float64(0.18594), np.float64(0.143049), np.float64(0.116962)]
+fresh 0.9 [np.float64(0.259551), np.float64(0.259551), np.float64(0.1825), np.float64(0.196789)]
+causal check passed

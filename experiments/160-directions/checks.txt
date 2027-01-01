@@ -1,0 +1,43 @@
+rank transitions Counter({(1, 2): 10, (2, 3): 6})
+speed
+early 6.524 delta 95% [-0.215  0.014]
+first 11.129 delta 95% [2.662 6.591]
+local 23.279 delta 95% [14.356 19.021]
+diffuse 6.615 delta 95% [0. 0.]
+pooled 6.856 delta 95% [0.174 0.298]
+ls 6.818 delta 95% [0.095 0.28 ]
+ridge 6.836 delta 95% [0.097 0.324]
+8 seed diffuse 6.686251821016944
+both
+early 43.391 delta 95% [34.396 36.321]
+first 45.232 delta 95% [36.509 38.258]
+local 28.595 delta 95% [17.402 24.031]
+diffuse 7.963 delta 95% [0. 0.]
+pooled 8.329 delta 95% [0.295 0.43 ]
+ls 8.287 delta 95% [0.213 0.407]
+ridge 7.274 delta 95% [-0.926 -0.471]
+8 seed diffuse 7.933370044944306
+outside
+early 110.06 delta 95% [94.61  97.522]
+first 112.654 delta 95% [ 97.234 100.704]
+local 56.063 delta 95% [34.298 50.246]
+diffuse 13.935 delta 95% [0. 0.]
+pooled 14.297 delta 95% [-0.034  0.662]
+ls 14.12 delta 95% [-0.38   0.624]
+ridge 9.709 delta 95% [-5.316 -3.287]
+8 seed diffuse 14.218231458305254
+noisy
+early 43.019 delta 95% [30.796 32.44 ]
+first 44.68 delta 95% [32.506 34.22 ]
+local 87.091 delta 95% [ 35.809 145.382]
+diffuse 11.385 delta 95% [0. 0.]
+pooled 10.228 delta 95% [-1.252 -1.068]
+ls 10.207 delta 95% [-1.28 -1.08]
+ridge 16.351 delta 95% [4.3   5.698]
+8 seed diffuse 11.477698568586227
+linked Counter({('2', '2'): 7, ('1', '1'): 1})
+speed 6.697289296764649
+both 6.68479398101824
+cap Counter({('1', '1'): 8})
+speed 11.277740347195943
+both 44.52823914240838

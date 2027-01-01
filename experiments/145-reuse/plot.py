@@ -1,0 +1,20 @@
+import pandas as pd, numpy as np, matplotlib.pyplot as plt
+fig,(a,b)=plt.subplots(1,2,figsize=(11,5),layout='constrained')
+w=pd.read_csv('pairing.csv').query('method=="field"').iloc[:,-81:].mean(0).values.reshape(9,9)
+m=a.imshow(w,cmap='RdBu',vmin=-.36,vmax=.36)
+labels=[str(i)+str(j) for i in range(1,4) for j in range(1,4)]
+a.set_xticks(range(9),labels);a.set_yticks(range(9),labels)
+a.set_ylabel('Entry position');a.set_xlabel('Row and column removed')
+a.set_title('Weights learned from 3 × 3 examples',weight='bold')
+for i,v in enumerate(w.diagonal()):a.text(i,i,'+' if v>0 else '−',ha='center',va='center',color='white',weight='bold')
+fig.colorbar(m,ax=a,shrink=.65)
+s=pd.read_csv('stress.csv').query('method=="recur"')
+for i,(case,label,c) in enumerate([('normal','Random rows','#117673'),('thin','Nearly dependent rows','#b5502c')]):
+    z=100*s[s.case==case].groupby('n').error.mean()
+    bars=b.bar(np.arange(3)+.34*(i-.5),z,.32,color=c,label=label)
+    for rect,v in zip(bars,z):b.text(rect.get_x()+.16,v*1.15,f'{v:.2f}%',ha='center',fontsize=9)
+b.set_yscale('log');b.set_ylim(.01,5000);b.set_xticks(range(3),['4 × 4','6 × 6','8 × 8'])
+b.set_title('Recursive prediction error',weight='bold');b.legend(frameon=False,loc='upper left')
+b.set_ylabel('Relative error in percent, log scale');b.spines[['right','top']].set_visible(False)
+fig.supxlabel('Mean over 32 pairs of previously trained fields. No higher-dimensional targets were used for training.',fontsize=10)
+fig.savefig('reuse_results.png',dpi=155);fig.savefig('small.png',dpi=70)

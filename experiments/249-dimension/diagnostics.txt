@@ -1,0 +1,22 @@
+bands common_hit common_median output_hit natural_hit min_norm
+[0.43272569 4.66666667 0.63888889 0.98730469 0.18161308]
+random common_hit common_median output_hit natural_hit min_norm
+[0.16666667 6.         0.22352431 0.98502604 0.25308338]
+line hidden, clean hidden, noisy input, clean input for 16 and 48
+16 [5. 0. 1. 1. 5. 0. 1. 1.]
+48 [5. 0. 1. 1. 5. 0. 1. 1.]
+circle hidden, clean hidden, noisy input, clean input for 16 and 48
+16 [4. 0. 1. 1. 5. 0. 1. 1.]
+48 [4. 0. 1. 1. 5. 0. 1. 1.]
+disc hidden, clean hidden, noisy input, clean input for 16 and 48
+16 [4. 0. 2. 1. 5. 0. 2. 1.]
+48 [4. 0. 2. 1. 6. 0. 2. 1.]
+harmonic hidden, clean hidden, noisy input, clean input for 16 and 48
+16 [5. 0. 1. 1. 5. 0. 1. 1.]
+48 [4. 0. 1. 1. 5. 0. 1. 1.]
+two hidden, clean hidden, noisy input, clean input for 16 and 48
+16 [3.    0.027 2.    1.    6.    0.    2.    1.   ]
+48 [3.    0.022 2.    0.981 7.    0.    2.    0.983]
+three hidden, clean hidden, noisy input, clean input for 16 and 48
+16 [4.    0.139 3.    0.76  7.    0.    3.    0.777]
+48 [5. 0. 5. 0. 9. 0. 5. 0.]

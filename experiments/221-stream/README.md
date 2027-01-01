@@ -1,0 +1,19 @@
+# E221–224 | Reusing changes inferred from moving waves
+
+Python 3, NumPy, SciPy and Matplotlib. Set OPENBLAS_NUM_THREADS=1. Run learner.py then analyse.py, orientation.py, picture.py and validation.py. stream.py regenerates the cached streams from the included frozen encoders. The earlier common, learn, flow and physical modules provide the original wave stencil, encoder and rollout. Their standalone entry points are unnecessary.
+
+## What was supplied
+
+Each site on a periodic 16 by 16 lattice receives three noisy frames per time interval of a pair of continuously moving waves. With speed c and drift d the characteristic speeds are d+c and d−c. Each interval lasts 0.75, sampled at offsets 0, .25 and .5. Phases carry through. The simulator changes the two parameters (c−1,d) with a hidden linear map each interval. There is either one common map or two independent maps on shifted bands. Each site starts differently. The learner sees estimated wave coordinates, with a calibration from waves at nominal parameters. It is given the observation clock, a pretrained two-coordinate encoder, spatial adjacency and a linear transition model. No input is a labelled action, composite or band index. The simulator still supplies a structured environment. NPZ files contain hidden actions and regions for generating evaluation targets only.
+
+## Field updates
+
+At each transition a fresh matrix field F starts at zero. For 36 relaxation steps each site gets the reaction .28 (y−Fx)xᵀ/(.5+||x||²) plus .13 times its four-neighbour Laplacian. Inputs x and outputs y are consecutive encoded states divided by .14. The isolated control drops diffusion. The global control uses the spatial mean reaction. Time is batched for speed, with no coupling between time slices. This is retrospective inference after seeing the transition. It does not predict which randomly drawn action will occur next.
+
+A separate field L estimates maps across two intervals by the same process. A slower 16 by 4 coefficient array per site learns from the error between L and the prediction from all pairwise products of entries of two consecutive F fields. Its update is normalized error feedback with .11 spatial diffusion. This is a designed bilinear feature space with specified temporal lags. Only the coefficients are learnt. The first 112 actions are rotations and reflections. One pass uses 111 adjacent pairs. Replay uses five passes. Scramble rolls L by 13 training positions. No evaluation data update these slow weights.
+
+## Evaluation
+
+The last 32 actions use conjugation by a fixed shear and scale. They need not be orthogonal but still have determinant ±1. One-step estimates from these observations are tested on fresh starting states. For composition we pair action 113 with 129, 114 with 130, and so on, in one-based indexing. They never occurred consecutively. Sequential applies the two inferred maps directly. Reverse supplies them to the learned rule backwards. The learned rule may compensate for shrinkage or noise in inferred maps. This experiment does not identify the mechanism of improvement.
+
+State error is the relative norm against independently encoded target states over 16 test cases and 256 sites per seed. Wave error tests only the first case per seed over 256 sites using a fresh wave rollout. Sensor uses directly sensed targets. Scores are fractions in scores.csv and percentages in results.txt. Intervals resample 16 paired seeds 5000 times. The illustrative orientation map uses the first opposing test transition of seed 1. The orientation audit uses all 256 mixed test transitions with opposite signs and averages within each seed then across seeds. It scores determinant sign, not full matrix accuracy. Inner rows exclude the two nearest rows at either edge of a band. The statistic is calculated by the evaluator and is never a training objective. Exploratory synthetic tests only.

@@ -1,0 +1,36 @@
+from physical import *
+N=112
+def action(M,x):return (M@x[...,None])[...,0]
+def generate(seed):
+    r=np.random.default_rng(221000+seed)
+    m=np.load(f'model{seed}.npz')
+    X,Y,*_=sample(r,np.ones((8,16)),np.zeros((8,16)),.003)
+    origin=infer(X,Y,m['w'],m['B'],8).mean((0,1,2))
+    def make(kind):
+        t=r.uniform(-np.pi,np.pi, (N+32,2))
+        c,s=np.cos(t),np.sin(t)
+        A=np.stack([c,-s,s,c],-1).reshape(*t.shape,2,2)
+        A[...,1]*=r.choice([-1,1],t.shape)[...,None]
+        Q=np.array([[1,.48],[0,.92]])
+        A[N:]=Q@A[N:]@np.linalg.inv(Q)
+        region=((np.arange(256)//16-seed)%16>=8).astype(int) if kind=='mixed' else np.zeros(256,int)
+        a=r.uniform(-np.pi,np.pi,256)
+        states=[np.stack([np.cos(a),np.sin(a)],-1)*r.uniform(.09,.17,(256,1))]
+        for B in A:states.append(action(B[region],states[-1]))
+        # 3 frames per interval with the same two travelling waves throughout.
+        S=np.array(states)
+        v1=S[...,1]+1+S[...,0];v2=S[...,1]-1-S[...,0]
+        def wave(v):
+            phase=r.uniform(0,2*np.pi,(1,1,256,4,1))
+            start=(np.cumsum(v,axis=0)-v)*3*dt
+            shift=start[None]+v[None]*np.arange(3)[:,None,None]*dt
+            return np.cos(np.arange(1,5)[:,None]*np.pi/8*(np.arange(16)-shift[...,None,None])+phase).sum(-2)/2
+        l=wave(v1);h=wave(v2)
+        a,b=[(f+r.normal(0,.003,f.shape)).reshape(3,-1,16,16) for f in [l+h,l-h]]
+        x=np.stack([inputs(a[1],b[1]),inputs(b[1],a[1])],-2)
+        y=np.stack([(a[2]-a[0])/(2*dt),(b[2]-b[0])/(2*dt)],-1)
+        z=np.concatenate([infer(i,j,m['w'],m['B'],8).mean(2) for i,j in zip(np.array_split(x,24),np.array_split(y,24))]).reshape(S.shape)-origin
+        np.savez(f'{kind}{seed}.npz',z=z,A=A,region=region,origin=origin)
+    for kind in ['shared','mixed']:make(kind)
+if __name__=='__main__':
+    with Pool(3) as pool:pool.map(generate,range(1,17))

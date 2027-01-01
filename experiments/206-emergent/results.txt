@@ -1,0 +1,37 @@
+scatter bridges repair wave, recovered, wrong count, above .05 [15.874 99.632  0.    99.632] wave by type [11.451 13.65  22.52 ]
+scatter continuous continuous wave, recovered, wrong count, above .05 [13.657 99.632  0.    99.632] wave by type [10.022 10.367 20.582]
+diff [2.217 0.   ] CI [[1.852 0.   ]
+ [2.58  0.   ]]
+scatter active boundary wave, recovered, wrong count, above .05 [ 14.546 100.      0.    100.   ] wave by type [10.73  12.194 20.713]
+block bridges repair wave, recovered, wrong count, above .05 [26.975 16.667  0.    16.667] wave by type [26.735 26.89  27.299]
+block continuous continuous wave, recovered, wrong count, above .05 [26.891 16.667  0.    16.667] wave by type [26.637 26.815 27.22 ]
+diff [0.084 0.   ] CI [[0.069 0.   ]
+ [0.1   0.   ]]
+block active boundary wave, recovered, wrong count, above .05 [23.772 51.678  0.    51.678] wave by type [22.832 23.954 24.531]
+grid learn [0.90021216 0.         0.90021216 0.88920889]
+grid equal [0.37918827 0.6189735  0.37918827 0.2589684 ]
+grid uncorrelated [0.43027754 0.56788422 0.43027754 0.25991702]
+grid wrong [0.         0.95808628 0.         0.69691705]
+grid refine [0.90021216 0.         0.90021216 0.88870174]
+random learn [0.00385415 0.90912301 0.00385415 0.42811757]
+scatter pulse random wave, recovered, wrong count, above .05 [12.939 99.632  0.    99.632] wave by type [ 9.859 10.086 18.871]
+scatter pulse uncertain wave, recovered, wrong count, above .05 [ 12.708 100.      0.    100.   ] wave by type [ 9.654  9.808 18.661]
+scatter pulse pulse wave, recovered, wrong count, above .05 [ 12.747 100.      0.    100.   ] wave by type [ 9.67   9.817 18.753]
+diff [ 0.192 -0.368] CI [[-0.122 -1.103]
+ [ 0.614  0.   ]]
+diff [-0.039  0.   ] CI [[-0.103  0.   ]
+ [ 0.027  0.   ]]
+block pulse random wave, recovered, wrong count, above .05 [26.031 34.086  0.    34.086] wave by type [25.661 25.944 26.488]
+block pulse uncertain wave, recovered, wrong count, above .05 [25.747 39.41   0.    39.41 ] wave by type [25.33  25.711 26.201]
+block pulse pulse wave, recovered, wrong count, above .05 [23.06  52.778  0.    52.778] wave by type [22.028 23.242 23.91 ]
+diff [  2.971 -18.692] CI [[  2.759 -20.11 ]
+ [  3.166 -17.274]]
+diff [  2.687 -13.368] CI [[  2.444 -14.468]
+ [  2.926 -12.24 ]]
+All cached source indices match true shifts
+scatter weak 48 48 finite, median finite error 0.11503064879796479 mean 0.14301787398533886
+scatter scalar 48 27 finite, median finite error 0.29480958397874935 mean nan
+scatter none 48 0 finite, median finite error None mean nan
+block weak 48 48 finite, median finite error 0.2703786182918959 mean 0.27109933984564205
+block scalar 48 0 finite, median finite error None mean nan
+block none 48 0 finite, median finite error None mean nan

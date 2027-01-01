@@ -1,0 +1,17 @@
+paired_adaptive 2 [-100.      17.516   11.277]
+paired_adaptive 4 [-100.       7.839    8.342]
+paired_adaptive 8 [-100.       7.2      8.208]
+paired_adaptive 16 [-100.       6.897    8.147]
+known_delay 13 [100.      6.969   8.161]
+zero_delay 13 [ 21.875 124.979  55.597]
+infer_local 13 [99.634 10.065  8.85 ]
+infer_field 13 [100.      6.969   8.161]
+infer_local minus inferred field
+[-0.366  3.095  0.689] [ 0 10 10] [[-0.537  1.676  0.374]
+ [-0.195  4.692  1.046]]
+zero_delay minus inferred field
+[-78.125 118.01   47.436] [ 0 16 16] [[-90.625 107.093  42.807]
+ [-65.625 128.933  52.157]]
+known_delay minus inferred field
+[0. 0. 0.] [0 0 0] [[0. 0. 0.]
+ [0. 0. 0.]]

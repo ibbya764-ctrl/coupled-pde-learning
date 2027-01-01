@@ -1,0 +1,37 @@
+local 384
+validation 720
+finaltest 960
+anticipate 10368
+regular persistent vs adaptive
+reduction pp -0.646 paired interval [-1.661  0.157] wins 6
+regular flat vs adaptive
+reduction pp 38.548 paired interval [33.942 43.286] wins 24
+random persistent vs adaptive
+reduction pp 18.308 paired interval [13.84 22.9 ] wins 22
+random flat vs adaptive
+reduction pp -0.198 paired interval [-1.35   1.005] wins 11
+reversal persistent vs adaptive
+reduction pp 5.276 paired interval [2.647 7.971] wins 20
+reversal flat vs adaptive
+reduction pp 15.378 paired interval [11.113 18.942] wins 22
+absent one vs two
+reduction pp 0.852 paired interval [0.328 1.46 ] wins 15
+absent shallow vs two
+reduction pp 0.0 paired interval [0. 0.] wins 0
+noisier one vs two
+reduction pp 2.473 paired interval [1.631 3.335] wins 17
+noisier shallow vs two
+reduction pp 0.486 paired interval [-0.018  0.991] wins 14
+other_rate one vs two
+reduction pp 9.676 paired interval [ 6.134 13.546] wins 21
+other_rate shallow vs two
+reduction pp -0.188 paired interval [-0.494  0.08 ] wins 8
+standard one vs two
+reduction pp 18.852 paired interval [15.299 22.238] wins 23
+standard shallow vs two
+reduction pp -0.068 paired interval [-0.226  0.025] wins 5
+0.5 retiming
+reduction pp 15.245 paired interval [14.094 16.396] wins 24
+2.0 retiming
+reduction pp 23.608 paired interval [19.242 27.277] wins 22
+diffusion matrix checks passed

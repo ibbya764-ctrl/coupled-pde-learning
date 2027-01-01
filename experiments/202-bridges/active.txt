@@ -1,0 +1,17 @@
+discovered word counts {'4'}
+scatter flat {'unsupported': [10.73, 100.0, 11.24], 'boundary': [10.73, 100.0, 11.22], 'interior': [10.73, 100.0, 11.24], 'random': [10.96, 99.63, 12.18]}
+scatter curved {'unsupported': [12.19, 100.0, 15.15], 'boundary': [12.19, 100.0, 15.15], 'interior': [12.22, 100.0, 15.2], 'random': [12.51, 99.63, 16.18]}
+scatter rough {'unsupported': [20.71, 100.0, 35.82], 'boundary': [20.71, 100.0, 35.82], 'interior': [20.72, 100.0, 35.81], 'random': [20.64, 100.0, 35.63]}
+scatter all {'unsupported': [14.55, 100.0, 20.74], 'boundary': [14.55, 100.0, 20.73], 'interior': [14.56, 100.0, 20.75], 'random': [14.71, 99.75, 21.33]}
+random minus unsupported 0.158 [-0.258  0.682]
+random minus boundary 0.159 [-0.272  0.684]
+random minus interior 0.147 [-0.284  0.661]
+random minus random 0.0 [0. 0.]
+block flat {'unsupported': [25.51, 39.41, 78.17], 'boundary': [22.83, 51.91, 69.99], 'interior': [26.04, 36.98, 79.67], 'random': [25.83, 33.77, 81.58]}
+block curved {'unsupported': [25.84, 39.84, 78.33], 'boundary': [23.95, 51.39, 72.25], 'interior': [26.28, 36.63, 80.04], 'random': [26.08, 32.9, 82.32]}
+block rough {'unsupported': [26.31, 38.98, 81.14], 'boundary': [24.53, 51.74, 75.8], 'interior': [26.8, 36.55, 82.14], 'random': [26.55, 35.24, 82.81]}
+block all {'unsupported': [25.89, 39.41, 79.21], 'boundary': [23.77, 51.68, 72.68], 'interior': [26.37, 36.72, 80.62], 'random': [26.16, 33.97, 82.24]}
+random minus unsupported 0.266 [0.05  0.486]
+random minus boundary 2.384 [2.168 2.596]
+random minus interior -0.214 [-0.353 -0.072]
+random minus random 0.0 [0. 0.]

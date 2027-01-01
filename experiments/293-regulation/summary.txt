@@ -1,0 +1,14 @@
+1 raw 12 err [ 25.7    52.257  26.765 164.758] signed [-0.493 -0.048  0.736  0.208] unstable 96 max 2.0037156
+1 designed 12 err [ 6.647  5.888  6.591 10.69 ] signed [-0.951  0.966  0.936  0.826] unstable 0 max 1.9999995
+1 direction 12 err [6.544 5.722 6.066 8.783] signed [-0.957  0.973  0.957  0.898] unstable 94 max 2.0003035
+1 scalar 12 err [4.24190000e+01 2.88978000e+02 8.80303200e+03 7.30336579e+06] signed [-0.626  0.086  0.467  8.876] unstable 96 max 2.047163
+1 unfiltered 12 err [ 11.003  12.184  26.207 325.243] signed [-0.886  0.877  0.772  0.576] unstable 88 max 2.0116984
+1 disturbed 12 err [6.548 5.728 6.183 9.924] signed [-0.956  0.973  0.957  0.896] unstable 91 max 2.0003833
+1 designed_disturbed 12 err [ 6.683  6.526 12.213 29.435] signed [-0.95   0.963  0.925  0.786] unstable 0 max 1.9999778
+0 raw 12 err [  5.849   8.612  30.555 224.949] signed [1.011 1.049 1.234 2.695] unstable 96 max 2.003861
+0 designed 12 err [5.592 5.597 5.625 5.672] signed [0.999 0.999 0.998 0.997] unstable 0 max 2.0
+0 direction 12 err [5.592 5.594 5.636 6.105] signed [0.999 0.999 0.999 0.997] unstable 96 max 2.0001243
+0 scalar 12 err [ 5.683  6.77  16.756 87.325] signed [1.001 1.009 1.052 1.425] unstable 96 max 2.0031674
+0 unfiltered 12 err [  6.09   7.67  20.5  272.28] signed [0.995 0.985 0.965 1.31 ] unstable 94 max 2.0116019
+0 disturbed 12 err [5.591 5.602 5.808 8.256] signed [0.999 0.998 0.996 0.989] unstable 92 max 2.0003758
+0 designed_disturbed 12 err [ 5.629  6.406 12.823 30.977] signed [0.992 0.973 0.904 0.73 ] unstable 0 max 1.99998

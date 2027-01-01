@@ -1,0 +1,64 @@
+degree      1  2   3
+n method            
+2 field     0  9   7
+  isolated  0  8   8
+  shuffle   5  6   5
+3 field     0  0  16
+  isolated  3  5   8
+  shuffle   5  5   6
+            seed  degree  linear  quadratic   cubic    corr    error  orientation  composition
+n method                                                                                      
+2 field     15.0  2.4375  1.2435     0.0187  0.0209  0.5672   0.7716       0.7819       0.6392
+  isolated  15.0  2.5000  1.0800     0.0209  0.0269  0.4919   0.8790       0.7481       0.7011
+  shuffle   15.0  2.0000  0.9932     0.9900  0.9976  0.0173  59.3232       0.5007      34.5637
+3 field     16.0  3.0000  0.9958     0.7376  0.0079  0.9974   0.0765       0.9752       0.2435
+  isolated  16.0  2.3125  1.0097     0.9190  0.8546  0.0700   5.5595       0.5275       2.1854
+  shuffle   16.0  2.0625  1.0276     1.0081  0.9819 -0.0157   9.7055       0.4921       3.4080
+degree        2   3
+n method           
+2 failure    18  14
+  joint      32   0
+  practised  32   0
+3 failure     0  32
+  joint       0  32
+  practised   0  32
+pattern       3
+n method       
+2 failure    32
+  joint      32
+  practised  32
+3 failure    32
+  joint      32
+  practised  32
+                      relative  orientation    volume  composition
+n case     method                                                 
+2 normal   failure    0.962260     0.776520  0.592365     0.807651
+           joint      0.022726     0.995331  0.022501     0.048488
+           practised  0.000713     0.999924  0.000717     0.001465
+  thin     failure    6.123395     0.605606  5.601850     0.807651
+           joint      2.273208     0.697556  1.946169     0.048488
+           practised  0.069014     0.984161  0.067340     0.001465
+  unscaled failure    1.674225     0.777237  1.234215     0.807651
+           joint      0.022632     0.994843  0.022418     0.048488
+           practised  0.000710     0.999878  0.000700     0.001465
+3 normal   failure    0.080922     0.976562  0.078616     0.248441
+           joint      0.080922     0.976562  0.078616     0.248441
+           practised  0.023202     0.996277  0.022966     0.041718
+  thin     failure    8.115469     0.556183  7.471908     0.248441
+           joint      8.115469     0.556183  7.471908     0.248441
+           practised  1.155102     0.772842  0.982075     0.041718
+  unscaled failure    0.081326     0.975449  0.080168     0.248441
+           joint      0.081326     0.975449  0.080168     0.248441
+           practised  0.023143     0.996262  0.022924     0.041718
+2 a0*a3 - a1*a2
+3 a0*a4*a8 - a0*a5*a7 - a1*a3*a8 + a1*a5*a6 + a2*a3*a7 - a2*a4*a6
+n  method   
+2  failure      18
+   joint        32
+   practised    32
+3  failure      32
+   joint        32
+   practised    32
+Name: exact, dtype: int64
+2 gain pp 2.201298092056706 [1.97370485 2.43805351]
+3 gain pp 5.772027311528479 [5.36592836 6.35130931]

@@ -1,0 +1,27 @@
+raw 16 median [4.61 4.86 5.28 4.62 5.92 7.25] circle disc right (np.float64(0.0), np.float64(1.0))
+hidden 16 median [3.1  2.23 2.53 1.65 2.22 3.34] circle disc right (np.float64(0.0), np.float64(1.0))
+metric 16 median [2.05 1.17 1.95 1.14 2.06 3.26] circle disc right (np.float64(1.0), np.float64(1.0))
+prediction 16 median [1.43 1.23 1.91 1.18 2.06 3.27] circle disc right (np.float64(0.9791666666666666), np.float64(1.0))
+clean 16 median [0.98 1.   1.9  1.   2.04 3.24] circle disc right (np.float64(1.0), np.float64(1.0))
+raw 32 median [4.39 4.72 5.02 4.64 5.94 7.17] circle disc right (np.float64(0.0), np.float64(1.0))
+hidden 32 median [2.44 1.57 2.21 1.23 2.2  3.53] circle disc right (np.float64(0.2708333333333333), np.float64(1.0))
+metric 32 median [1.37 1.05 1.88 1.04 2.12 3.46] circle disc right (np.float64(1.0), np.float64(1.0))
+prediction 32 median [1.13 1.07 1.87 1.05 2.12 3.49] circle disc right (np.float64(1.0), np.float64(1.0))
+clean 32 median [0.98 1.   1.85 1.01 2.11 3.45] circle disc right (np.float64(1.0), np.float64(1.0))
+raw 64 median [4.09 4.57 4.64 5.08 5.72 6.7 ] circle disc right (np.float64(0.0), np.float64(1.0))
+hidden 64 median [1.72 1.21 1.94 1.12 2.31 4.  ] circle disc right (np.float64(0.9791666666666666), np.float64(1.0))
+metric 64 median [1.08 1.03 1.79 1.07 2.25 3.96] circle disc right (np.float64(1.0), np.float64(1.0))
+prediction 64 median [1.   1.03 1.79 1.07 2.26 3.94] circle disc right (np.float64(1.0), np.float64(1.0))
+clean 64 median [0.97 1.01 1.79 1.06 2.25 3.96] circle disc right (np.float64(1.0), np.float64(1.0))
+8 ungated [37.649 46.376 23.351]
+8 instant [41.923 52.498 23.877]
+8 temporal [44.165 55.858 23.661]
+8 adaptive [44.064 55.666 23.784]
+32 ungated [17.349  8.211 24.054]
+32 instant [16.712 10.856 21.707]
+32 temporal [16.654 11.018 21.509]
+32 adaptive [16.525 10.803 21.421]
+96 ungated [17.152  4.712 24.851]
+96 instant [15.281  6.074 21.616]
+96 temporal [15.141  6.057 21.406]
+96 adaptive [14.963  5.905 21.18 ]

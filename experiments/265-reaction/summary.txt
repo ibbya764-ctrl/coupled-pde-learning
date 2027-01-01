@@ -1,0 +1,46 @@
+patches wide step 0 4 8 16 32 80 [83.85 23.2  14.33 11.9  10.41  8.76] final alignment 0.9996 min 0.9995 max err 8.95
+patches signed step 0 4 8 16 32 80 [91.27 74.32 56.19 40.35 20.79 16.11] final alignment 0.0000 min 0.0000 max err 16.49
+patches fixed step 0 4 8 16 32 80 [66.47 58.11 55.86 54.91 54.79 54.75] final alignment 0.0000 min 0.0000 max err 54.82
+patches localwide step 0 4 8 16 32 80 [84.33 26.47 14.65 11.21  9.48  7.6 ] final alignment 0.9999 min 0.9999 max err 7.88
+patches narrow step 0 4 8 16 32 80 [75.88 42.49 36.29 31.79 28.87 25.11] final alignment 0.5021 min 0.0014 max err 34.69
+patches inhibit step 0 4 8 16 32 80 [66.55 58.16 55.88 54.91 54.79 54.75] final alignment 0.0165 min 0.0042 max err 54.82
+patches excite step 0 4 8 16 32 80 [66.75 58.36 56.05 55.08 54.98 54.98] final alignment 0.0165 min 0.0034 max err 55.05
+patches zero step 0 4 8 16 32 80 [66.47 58.11 55.86 54.91 54.79 54.75] final alignment 0.0000 min 0.0000 max err 54.82
+bands wide step 0 4 8 16 32 80 [83.73 35.49 20.23 14.49 11.29  8.46] final alignment 0.9995 min 0.9991 max err 9.89
+bands signed step 0 4 8 16 32 80 [90.78 72.07 57.42 37.73 18.68 12.7 ] final alignment 0.0000 min 0.0000 max err 12.94
+bands fixed step 0 4 8 16 32 80 [77.25 59.66 48.92 38.35 32.32 30.56] final alignment 0.0000 min 0.0000 max err 30.62
+bands localwide step 0 4 8 16 32 80 [83.67 37.35 21.27 14.74 11.16  8.14] final alignment 0.9992 min 0.9985 max err 9.64
+curved wide step 0 4 8 16 32 80 [78.55 36.58 25.53 19.96 16.25 11.24] final alignment 0.9955 min 0.9693 max err 24.90
+curved signed step 0 4 8 16 32 80 [88.84 72.32 58.03 39.66 19.93 14.61] final alignment 0.0000 min 0.0000 max err 14.82
+curved fixed step 0 4 8 16 32 80 [71.23 57.94 51.08 45.46 42.88 42.28] final alignment 0.0000 min 0.0000 max err 42.36
+curved localwide step 0 4 8 16 32 80 [79.36 36.44 24.43 17.97 12.67  8.5 ] final alignment 0.9991 min 0.9978 max err 9.81
+curved narrow step 0 4 8 16 32 80 [75.54 47.2  38.03 31.33 27.35 21.5 ] final alignment 0.7046 min 0.0290 max err 32.47
+curved inhibit step 0 4 8 16 32 80 [71.82 58.42 51.36 45.44 42.64 41.96] final alignment 0.3722 min 0.3680 max err 42.04
+curved excite step 0 4 8 16 32 80 [72.65 59.21 51.98 45.78 42.78 42.1 ] final alignment 0.4531 min 0.4496 max err 42.19
+curved zero step 0 4 8 16 32 80 [71.23 57.94 51.08 45.46 42.88 42.28] final alignment 0.0000 min 0.0000 max err 42.36
+random wide step 0 4 8 16 32 80 [83.76 20.5  13.83 12.29 11.21  9.9 ] final alignment 0.9993 min 0.9992 max err 10.14
+random signed step 0 4 8 16 32 80 [92.65 78.95 59.91 48.69 28.34 22.75] final alignment 0.0000 min 0.0000 max err 24.67
+random fixed step 0 4 8 16 32 80 [66.01 62.21 61.33 60.85 60.66 60.67] final alignment 0.0000 min 0.0000 max err 61.77
+random localwide step 0 4 8 16 32 80 [85.32 24.74 12.87 10.25  8.99  7.43] final alignment 0.9999 min 0.9998 max err 7.54
+three wide step 0 4 8 16 32 80 [63.65 30.13 21.85 18.5  16.87 15.45] final alignment 0.9989 min 0.9981 max err 16.12
+three signed step 0 4 8 16 32 80 [72.75 59.4  48.44 33.45 18.79 14.95] final alignment 0.0000 min 0.0000 max err 15.34
+three fixed step 0 4 8 16 32 80 [56.34 46.67 42.32 39.07 37.73 37.42] final alignment 0.0000 min 0.0000 max err 37.47
+three localwide step 0 4 8 16 32 80 [63.77 31.34 22.34 18.3  16.54 15.26] final alignment 0.9989 min 0.9981 max err 16.00
+uniform wide step 0 4 8 16 32 80 [8.42 8.57 8.58 8.69 8.74 8.97] final alignment 0.0000 min 0.0000 max err 9.51
+uniform signed step 0 4 8 16 32 80 [11.61 11.8  11.78 11.77 11.73 11.63] final alignment 0.0000 min 0.0000 max err 11.87
+uniform fixed step 0 4 8 16 32 80 [9.74 9.86 9.83 9.85 9.76 9.63] final alignment 0.0000 min 0.0000 max err 9.84
+uniform localwide step 0 4 8 16 32 80 [8.43 8.58 8.59 8.7  8.75 8.98] final alignment 0.0000 min 0.0000 max err 9.46
+bands signed minus localwide [4.56 4.14 4.85] wins 8
+curved signed minus localwide [6.12 5.47 6.67] wins 8
+patches signed minus localwide [8.51 8.33 8.67] wins 8
+random signed minus localwide [15.32 14.63 16.09] wins 8
+three signed minus localwide [-0.32 -0.63 -0.03] wins 2
+uniform signed minus localwide [2.66 2.4  2.93] wins 8
+remix freeze step 0 4 8 16 32 80 [64.25 22.34 14.25 12.98 12.97 12.97] final alignment 0.9999 min 0.9998 max err 15.50
+remix scramble step 0 4 8 16 32 80 [64.25 64.38 64.39 64.43 64.39 64.4 ] final alignment 0.3521 min 0.0247 max err 64.78
+remix localwide step 0 4 8 16 32 80 [84.72 27.09 14.34 10.89  9.32  7.46] final alignment 0.9999 min 0.9998 max err 7.81
+ramp freeze step 0 4 8 16 32 80 [46.56 29.44 27.43 27.16 27.15 27.15] final alignment 0.9971 min 0.9961 max err 27.46
+ramp scramble step 0 4 8 16 32 80 [46.56 46.82 46.82 46.82 46.84 46.79] final alignment 0.2864 min 0.0043 max err 47.27
+ramp localwide step 0 4 8 16 32 80 [71.87 31.26 23.95 19.02 14.53 11.74] final alignment 0.9975 min 0.9970 max err 12.01
+ramp scramble minus freeze [19.64 19.42 19.81] wins 8
+remix scramble minus freeze [51.42 50.43 52.36] wins 8

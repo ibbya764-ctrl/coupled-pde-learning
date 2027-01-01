@@ -1,0 +1,91 @@
+inverse
+                 seed  identity  imagined    actual  accepted  success  false_accept
+train  case                                                                         
+circle mirror    15.5   0.00116   0.00519  10.18950   0.99561  0.00000       0.99561
+       regular   15.5   0.00116   0.00200   0.18406   1.00000  0.08447       0.91553
+       singular  15.5   0.00116   0.00207   1.00024   1.00000  0.00000       1.00000
+rich   mirror    15.5   0.00094   0.00917   0.23310   1.00000  0.09570       0.90430
+       regular   15.5   0.00094   0.00193   0.01611   1.00000  0.95166       0.04834
+       singular  15.5   0.00094   0.40551   0.80090   0.00244  0.00000       0.00244
+train  mirror    15.5   0.00124   0.03485   4.33460   0.92529  0.00000       0.92529
+       regular   15.5   0.00124   0.00214   0.08270   1.00000  0.44775       0.55225
+       singular  15.5   0.00124   0.01292   1.22483   0.93896  0.00000       0.93896
+laws
+                        seed        i        j  internal  external   active   random     best  accept
+regime    train  holds                                                                               
+ordinary  circle 0      15.5  3.16667  7.83333   0.00282   0.38098  0.43980  0.38098  1.00091     1.0
+                 1      15.5  5.00000  6.00000   0.00288   0.00000  0.00000  0.00000  0.00000     1.0
+          rich   0      15.5  3.16667  7.83333   0.37844   0.38098  1.00025  0.38098  1.00091     0.0
+                 1      15.5  5.00000  6.00000   0.00793   0.00000  0.00000  0.00000  0.00000     1.0
+symmetric circle 0      15.5  3.43750  7.56250   0.00297   0.11574  0.11690  0.11574  0.46311     1.0
+                 1      15.5  3.05556  7.94444   0.00247   0.00000  0.00000  0.00000  0.00000     1.0
+          rich   0      15.5  3.43750  7.56250   0.11406   0.11574  0.46229  0.11574  0.46311     0.0
+                 1      15.5  3.05556  7.94444   0.00300   0.00000  0.00000  0.00000  0.00000     1.0
+                  holds  accept
+regime    train                
+ordinary  circle    6.0    66.0
+          rich      6.0     6.0
+symmetric circle   18.0    66.0
+          rich     18.0    18.0
+threshold 0.01 {('ordinary', 'circle'): 0.09090909090909091, ('ordinary', 'rich'): 0.9995265151515151, ('symmetric', 'circle'): 0.2727272727272727, ('symmetric', 'rich'): 1.0}
+threshold 0.02 {('ordinary', 'circle'): 0.09090909090909091, ('ordinary', 'rich'): 1.0, ('symmetric', 'circle'): 0.2727272727272727, ('symmetric', 'rich'): 1.0}
+threshold 0.05 {('ordinary', 'circle'): 0.09090909090909091, ('ordinary', 'rich'): 1.0, ('symmetric', 'circle'): 0.2727272727272727, ('symmetric', 'rich'): 1.0}
+threshold 0.08 {('ordinary', 'circle'): 0.09090909090909091, ('ordinary', 'rich'): 1.0, ('symmetric', 'circle'): 0.2727272727272727, ('symmetric', 'rich'): 1.0}
+threshold 0.1 {('ordinary', 'circle'): 0.09090909090909091, ('ordinary', 'rich'): 1.0, ('symmetric', 'circle'): 0.2727272727272727, ('symmetric', 'rich'): 0.8939393939393939}
+repair
+budget                     0       4       16      64
+method       case                                    
+coverage     mirror    0.0840  0.3862  0.9810  1.0000
+             regular   0.9712  0.9531  0.9956  1.0000
+             singular  0.0000  0.0000  0.0000  0.0000
+disagreement mirror    0.0840  0.1045  0.3271  1.0000
+             regular   0.9712  0.8867  0.8506  1.0000
+             singular  0.0000  0.0000  0.0000  0.0000
+random       mirror    0.0840  0.1689  0.4097  0.9824
+             regular   0.9712  0.8740  0.7773  1.0000
+             singular  0.0000  0.0000  0.0000  0.0000
+                         error  false_accept
+method       case                           
+coverage     mirror    0.01800       0.01904
+             regular   0.01484       0.00439
+             singular  0.70737       0.00000
+disagreement mirror    0.11470       0.57959
+             regular   0.03250       0.14697
+             singular  0.73723       0.00000
+random       mirror    0.08034       0.48682
+             regular   0.03666       0.22266
+             singular  0.71889       0.00000
+coverage vs disagreement pp 65.380859375 [58.44604492 72.16796875]
+coverage vs random pp 57.12890625 [49.85351562 64.35546875]
+confirm
+budget                     0       4       8       16
+method       case                                    
+coverage     mirror    0.0972  0.4570  0.6313  0.9653
+             regular   0.9668  0.9746  0.9819  0.9995
+             singular  0.0000  0.0000  0.0000  0.0000
+disagreement mirror    0.0972  0.1255  0.1377  0.3101
+             regular   0.9668  0.8804  0.8247  0.7534
+             singular  0.0000  0.0000  0.0000  0.0000
+random       mirror    0.0972  0.1572  0.2334  0.3745
+             regular   0.9668  0.8384  0.7681  0.7256
+             singular  0.0000  0.0000  0.0000  0.0000
+static       mirror    0.0972  0.5684  0.7251  0.9478
+             regular   0.9668  0.9844  0.9858  0.9937
+             singular  0.0000  0.0000  0.0000  0.0000
+                         error  false_accept
+method       case                           
+coverage     mirror    0.01985       0.03467
+             regular   0.01242       0.00049
+             singular  0.70737       0.00000
+disagreement mirror    0.10591       0.65332
+             regular   0.03736       0.24316
+             singular  0.72807       0.00000
+random       mirror    0.09171       0.57031
+             regular   0.03865       0.26904
+             singular  0.72584       0.00000
+static       mirror    0.02067       0.04932
+             regular   0.01566       0.00635
+             singular  0.70846       0.00000
+coverage vs disagreement pp 65.52734375 [59.86328125 71.2890625 ]
+coverage vs random pp 59.08203125 [50.83007812 67.23632812]
+coverage vs static pp 1.7578125 [-2.39379883  6.8359375 ]

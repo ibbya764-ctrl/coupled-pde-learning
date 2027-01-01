@@ -1,0 +1,19 @@
+waves 432
+sequence 3456
+edges 6912
+confirm 10368
+adaptive 13824
+distributed 5760
+sensitivity, mass and spatial translation checks passed
+matched none minus four-step local (percentage points) 1.6657 [1.386  2.0876] wins 24
+matched central minus four-step local (percentage points) 0.4874 [0.3055 0.683 ] wins 22
+matched 0 minus four-step local (percentage points) 1.0184 [0.7361 1.3971] wins 24
+matched 32 minus four-step local (percentage points) 0.6344 [0.5359 0.7396] wins 24
+flux none minus four-step local (percentage points) 1.0808 [0.9243 1.2308] wins 24
+flux central minus four-step local (percentage points) -0.1015 [-0.2875  0.0789] wins 11
+flux 0 minus four-step local (percentage points) 0.3366 [0.0923 0.5585] wins 18
+flux 32 minus four-step local (percentage points) 0.3332 [0.1722 0.491 ] wins 18
+analytic none minus four-step local (percentage points) 0.2158 [0.0912 0.341 ] wins 17
+analytic central minus four-step local (percentage points) 0.0286 [-0.1125  0.1592] wins 14
+analytic 0 minus four-step local (percentage points) 0.7665 [0.6481 0.8865] wins 24
+analytic 32 minus four-step local (percentage points) 0.0258 [-0.1055  0.1512] wins 16

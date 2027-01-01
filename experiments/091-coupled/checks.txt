@@ -1,0 +1,12 @@
+weights 576
+operators 2592
+memory 3456
+regions 384
+refined 384
+preparation 24192
+limited 17280
+joint 17280
+regular flat minus habit, pp 40.629244798831614 [36.32262553 44.93603091] wins 24
+reversal flat minus habit, pp 12.870399089459987 [ 8.0483051  17.43532769] wins 20
+random flat minus habit, pp -18.759045240037576 [-24.18178878 -13.15334001] wins 3
+Candidate-state and delayed-update tests passed

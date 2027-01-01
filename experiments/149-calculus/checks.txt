@@ -1,0 +1,136 @@
+diffusion  averaged
+0.00       0           0.081058
+           1           0.057832
+0.16       0           0.052413
+           1           0.052230
+Name: error, dtype: float64
+                             rate  forecast
+profile band     method                    
+flat    familiar average   0.0290    0.0657
+                 central   0.2930    0.8297
+                 coupled   0.0286    0.0655
+                 isolated  0.0351    0.0802
+                 scramble  0.0286    0.0655
+                 weak      0.0289    0.0666
+        short    average   0.3435    1.5759
+                 central   0.6361    1.4998
+                 coupled   0.3427    1.5728
+                 isolated  0.3444    1.5822
+                 scramble  0.3427    1.5729
+                 weak      0.3427    1.5729
+smooth  familiar average   0.2732    0.8785
+                 central   0.2928    0.8584
+                 coupled   0.2107    0.6793
+                 isolated  0.0411    0.0815
+                 scramble  0.2698    0.8676
+                 weak      0.0678    0.1711
+        short    average   0.4323    1.3023
+                 central   0.6358    1.5666
+                 coupled   0.4206    1.2804
+                 isolated  0.3522    1.4003
+                 scramble  0.4309    1.2985
+                 weak      0.3647    1.3334
+step    familiar average   0.3726    1.2041
+                 central   0.2929    0.8703
+                 coupled   0.3025    0.9879
+                 isolated  0.0460    0.0825
+                 scramble  0.3680    1.1935
+                 weak      0.1479    0.4621
+        short    average   0.4953    1.1259
+                 central   0.6357    1.5693
+                 coupled   0.4802    1.0858
+                 isolated  0.3587    1.2962
+                 scramble  0.4945    1.1297
+                 weak      0.4010    1.1431
+                     error   matches
+diffusion method                    
+0.00      mean    0.682556  1.000000
+          sites   0.777988  0.580797
+0.16      mean    0.011523  1.000000
+          sites   0.011595  1.000000
+mean difference pp 2.865 paired 95% interval [2.518 3.231]
+mean difference pp 0.542 paired 95% interval [0.362 0.694]
+('flat', 'familiar')
+isolated minus coupled
+mean difference pp 1.466 paired 95% interval [1.441 1.491]
+average minus coupled
+mean difference pp 0.018 paired 95% interval [0.012 0.024]
+scramble minus coupled
+mean difference pp -0.001 paired 95% interval [-0.003  0.   ]
+weak minus coupled
+mean difference pp 0.108 paired 95% interval [0.102 0.114]
+('flat', 'short')
+isolated minus coupled
+mean difference pp 0.942 paired 95% interval [0.779 1.103]
+average minus coupled
+mean difference pp 0.311 paired 95% interval [0.195 0.43 ]
+scramble minus coupled
+mean difference pp 0.019 paired 95% interval [-0.015  0.054]
+weak minus coupled
+mean difference pp 0.016 paired 95% interval [-0.044  0.078]
+('smooth', 'familiar')
+isolated minus coupled
+mean difference pp -59.781 paired 95% interval [-60.265 -59.306]
+average minus coupled
+mean difference pp 19.916 paired 95% interval [19.672 20.147]
+scramble minus coupled
+mean difference pp 18.823 paired 95% interval [18.602 19.054]
+weak minus coupled
+mean difference pp -50.822 paired 95% interval [-51.225 -50.424]
+('smooth', 'short')
+isolated minus coupled
+mean difference pp 11.98 paired 95% interval [11.006 12.978]
+average minus coupled
+mean difference pp 2.19 paired 95% interval [1.672 2.725]
+scramble minus coupled
+mean difference pp 1.807 paired 95% interval [1.236 2.371]
+weak minus coupled
+mean difference pp 5.294 paired 95% interval [4.548 6.048]
+('step', 'familiar')
+isolated minus coupled
+mean difference pp -90.542 paired 95% interval [-91.051 -90.004]
+average minus coupled
+mean difference pp 21.617 paired 95% interval [21.319 21.921]
+scramble minus coupled
+mean difference pp 20.559 paired 95% interval [20.272 20.85 ]
+weak minus coupled
+mean difference pp -52.574 paired 95% interval [-53.037 -52.106]
+('step', 'short')
+isolated minus coupled
+mean difference pp 21.042 paired 95% interval [19.967 22.18 ]
+average minus coupled
+mean difference pp 4.018 paired 95% interval [3.51 4.52]
+scramble minus coupled
+mean difference pp 4.391 paired 95% interval [3.748 5.03 ]
+weak minus coupled
+mean difference pp 5.731 paired 95% interval [4.881 6.611]
+mean bridge
+mean difference pp 67.103 paired 95% interval [66.911 67.289]
+sites bridge
+mean difference pp 76.639 paired 95% interval [76.31  76.961]
+                               rate  forecast
+profile band     method                      
+flat    familiar isolated   0.03498   0.07986
+                 selective  0.02919   0.06701
+                 uniform    0.02901   0.06633
+        short    isolated   0.34376   1.58671
+                 selective  0.34288   1.58087
+                 uniform    0.34283   1.58025
+smooth  familiar isolated   0.04133   0.08149
+                 selective  0.04100   0.08681
+                 uniform    0.08799   0.24726
+        short    isolated   0.35219   1.39158
+                 selective  0.35218   1.38535
+                 uniform    0.36576   1.33263
+step    familiar isolated   0.04593   0.08231
+                 selective  0.04237   0.07059
+                 uniform    0.18504   0.59033
+        short    isolated   0.35862   1.30161
+                 selective  0.35790   1.29654
+                 uniform    0.40433   1.16078
+flat isolated minus selective
+mean difference pp 1.285 paired 95% interval [1.257 1.311]
+smooth isolated minus selective
+mean difference pp -0.532 paired 95% interval [-0.612 -0.453]
+step isolated minus selective
+mean difference pp 1.172 paired 95% interval [1.149 1.195]

@@ -1,0 +1,40 @@
+results False False 12
+single 8.08 sequential 9.25 merged 12.02 reversed 12.04 identity 9.00 inverse 7.69 cancel 7.64 left 16.77 right 16.74 associativity 1.33 meanCode 121.71 orderGap 0.78 noncommuting 0.00
+sequential minus merged [-2.777 -2.863 -2.697  0.   ]
+meanCode minus merged [109.69  108.824 110.464  12.   ]
+results False True 12
+single 7.93 sequential 9.21 merged 11.94 reversed 11.96 identity 8.86 inverse 7.55 cancel 7.58 left 16.72 right 16.69 associativity 1.33 meanCode 121.63 orderGap 0.78 noncommuting 0.00
+sequential minus merged [-2.734 -2.814 -2.657  0.   ]
+meanCode minus merged [109.688 108.841 110.394  12.   ]
+results True False 12
+single 10.36 sequential 15.28 merged 20.31 reversed 113.73 identity 11.13 inverse 8.68 cancel 10.94 left 29.19 right 29.17 associativity 4.14 meanCode 120.22 orderGap 123.80 noncommuting 0.75
+sequential minus merged [-5.031 -5.109 -4.964  0.   ]
+meanCode minus merged [ 99.909  99.174 100.609  12.   ]
+results True True 12
+single 10.25 sequential 15.25 merged 20.28 reversed 113.88 identity 11.05 inverse 8.55 cancel 10.90 left 29.18 right 29.17 associativity 4.14 meanCode 119.99 orderGap 123.97 noncommuting 0.75
+sequential minus merged [-5.025 -5.109 -4.954  0.   ]
+meanCode minus merged [ 99.71   99.131 100.217  12.   ]
+direct False False 12
+single 8.09 sequential 9.27 merged 10.12 reversed 10.12 linear 101.25 local 10.12 shuffle 132.55 left 12.61 right 12.60 associativity 0.39 meanCode 120.94 orderGap 0.18 noncommuting 0.00
+linear minus merged [91.138 90.29  91.958 12.   ]
+local minus merged [-1.0e-03 -3.3e-02  2.8e-02  7.0e+00]
+shuffle minus merged [122.434 115.444 129.111  12.   ]
+sequential minus merged [-0.842 -0.924 -0.767  0.   ]
+direct False True 12
+single 7.99 sequential 9.24 merged 10.00 reversed 10.00 linear 101.25 local 10.00 shuffle 132.45 left 12.54 right 12.53 associativity 0.39 meanCode 120.78 orderGap 0.18 noncommuting 0.00
+linear minus merged [91.245 90.365 92.105 12.   ]
+local minus merged [ 0.    -0.03   0.029  7.   ]
+shuffle minus merged [122.451 115.451 129.107  12.   ]
+sequential minus merged [-0.759 -0.835 -0.686  0.   ]
+direct True False 12
+single 10.36 sequential 15.31 merged 17.16 reversed 113.56 linear 101.91 local 17.32 shuffle 127.91 left 23.99 right 24.02 associativity 1.07 meanCode 119.69 orderGap 121.68 noncommuting 0.73
+linear minus merged [84.753 84.126 85.383 12.   ]
+local minus merged [ 0.164  0.058  0.255 11.   ]
+shuffle minus merged [110.752 105.818 114.675  12.   ]
+sequential minus merged [-1.852 -1.909 -1.795  0.   ]
+direct True True 12
+single 10.29 sequential 15.26 merged 17.07 reversed 113.71 linear 101.98 local 17.24 shuffle 127.99 left 23.97 right 24.00 associativity 1.07 meanCode 119.38 orderGap 121.83 noncommuting 0.73
+linear minus merged [84.907 84.265 85.564 12.   ]
+local minus merged [ 0.165  0.057  0.261 10.   ]
+shuffle minus merged [110.924 106.057 114.829  12.   ]
+sequential minus merged [-1.812 -1.868 -1.756  0.   ]

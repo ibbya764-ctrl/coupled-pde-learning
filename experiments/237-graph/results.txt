@@ -1,0 +1,25 @@
+returns 402
+base [28.75493 32.10608 52.95567  0.     ]
+history [28.76712 32.10807 52.9533   0.27444]
+permuted [29.16601 32.1899  52.94199  4.29686]
+ring [35.92737 34.69267 53.25509 19.62439]
+instant [28.8182  32.10341 52.91497  0.95714]
+wide [28.20551 31.90311 52.92754  4.58105]
+history_write [28.76438 32.10874 52.95719  0.29208]
+permuted_write [28.8529  32.13014 52.9298   2.16424]
+base minus history -0.0122 [-0.01909 -0.00687] 1
+base minus permuted -0.41109 [-0.53863 -0.29184] 0
+base minus ring -7.17244 [-7.69791 -6.65781] 0
+base minus instant -0.06328 [-0.08425 -0.04354] 0
+base minus wide 0.54942 [0.44245 0.6657 ] 16
+base minus history_write -0.00946 [-0.01851 -0.00336] 2
+base minus permuted_write -0.09798 [-0.13295 -0.06555] 1
+permuted minus history 0.39889 [0.28131 0.52481] 16
+permuted_write minus history_write 0.08852 [0.05712 0.12355] 15
+base [3.13862]
+history [3.13919]
+history_write [3.13905]
+wide [3.11277]
+base minus history -0.00058 [-0.00089 -0.00033] 0
+base minus history_write -0.00043 [-0.00081 -0.00018] 3
+base minus wide 0.02584 [0.0205  0.03158] 16

@@ -1,0 +1,6 @@
+0 angle by link [0.63 0.63 0.63 0.69 0.62 0.63 0.63 0.67] max 0.6982931357441231
+1 angle by link [22.34 22.84 22.26 22.99 21.97 22.64 22.33 23.09] max 23.446300164917442
+double angle by link [0.62 0.59 0.54 0.61 0.61 0.6  0.55 0.6 ] max 0.634107616399648
+point angle by link [ 3.05  2.04  2.21  2.41  2.09  1.9   3.03 12.81] max 55.88821695409013
+double edge other loop row0 squares hflips [5.699 5.664 5.748 5.725 0.    0.   ]
+point edge other loop row0 squares hflips [67.479  6.047 21.927 59.505  0.     0.   ]

@@ -1,0 +1,23 @@
+discovered word counts {'4'}
+scatter flat {'empty': [43.41, 0.0, 100.0], 'repair': [11.45, 99.63, 13.71], 'all': [8.75, 100.0, 0.0], 'random': [10.96, 99.63, 12.18], 'disagree': [11.31, 99.63, 13.24], 'coverage': [10.51, 100.0, 10.54], 'combined': [10.58, 100.0, 10.78]}
+scatter curved {'empty': [43.4, 0.0, 100.0], 'repair': [13.65, 99.63, 18.79], 'all': [8.75, 100.0, 0.0], 'random': [12.27, 99.63, 15.7], 'disagree': [13.48, 99.63, 18.4], 'coverage': [11.14, 100.0, 12.44], 'combined': [11.32, 100.0, 12.94]}
+scatter rough {'empty': [43.4, 0.0, 100.0], 'repair': [22.52, 99.63, 40.2], 'all': [8.72, 100.0, 0.0], 'random': [20.78, 100.0, 35.79], 'disagree': [21.58, 99.63, 37.88], 'coverage': [20.09, 100.0, 33.88], 'combined': [20.06, 100.0, 33.84]}
+scatter all {'empty': [43.4, 0.0, 100.0], 'repair': [15.87, 99.63, 24.23], 'all': [8.74, 100.0, 0.0], 'random': [14.67, 99.75, 21.22], 'disagree': [15.45, 99.63, 23.18], 'coverage': [13.91, 100.0, 18.95], 'combined': [13.98, 100.0, 19.19]}
+random minus empty -28.731 [-29.343 -28.045]
+random minus repair -1.203 [-1.454 -0.976]
+random minus all 5.93 [5.353 6.543]
+random minus random 0.0 [0. 0.]
+random minus disagree -0.782 [-1.032 -0.548]
+random minus coverage 0.756 [0.463 1.089]
+random minus combined 0.686 [0.387 1.02 ]
+block flat {'empty': [28.97, 0.0, 100.0], 'repair': [26.73, 16.67, 91.47], 'all': [8.75, 100.0, 0.0], 'random': [25.86, 34.55, 81.11], 'disagree': [25.86, 34.55, 81.11], 'coverage': [25.49, 39.24, 78.28], 'combined': [25.49, 39.24, 78.28]}
+block curved {'empty': [28.97, 0.0, 100.0], 'repair': [26.89, 16.67, 91.58], 'all': [8.75, 100.0, 0.0], 'random': [26.01, 35.42, 80.86], 'disagree': [26.01, 35.42, 80.86], 'coverage': [25.93, 39.15, 78.74], 'combined': [25.93, 39.15, 78.74]}
+block rough {'empty': [28.96, 0.0, 100.0], 'repair': [27.3, 16.67, 93.21], 'all': [8.72, 100.0, 0.0], 'random': [26.43, 34.46, 83.38], 'disagree': [26.43, 34.46, 83.38], 'coverage': [26.26, 38.8, 81.15], 'combined': [26.26, 38.8, 81.15]}
+block all {'empty': [28.97, 0.0, 100.0], 'repair': [26.97, 16.67, 92.08], 'all': [8.74, 100.0, 0.0], 'random': [26.1, 34.81, 81.78], 'disagree': [26.1, 34.81, 81.78], 'coverage': [25.89, 39.06, 79.39], 'combined': [25.89, 39.06, 79.39]}
+random minus empty -2.868 [-2.975 -2.747]
+random minus repair -0.877 [-1.004 -0.741]
+random minus all 17.357 [17.132 17.587]
+random minus random 0.0 [0. 0.]
+random minus disagree 0.0 [0. 0.]
+random minus coverage 0.206 [0.112 0.308]
+random minus combined 0.206 [0.11  0.313]
