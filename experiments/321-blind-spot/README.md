@@ -102,3 +102,22 @@ Two additions to the plan. In `relay` every part drifts once, a quarter at a tim
 6. In relay, compare keeps most parts near their original clocks, though every one of them has failed.
 7. Relations pass lessons with no translation as well as translated raw times do or better, and a medium that hears only relations corrects nothing.
 8. When a part does not know how its clock responds, changing freely runs away. Earning change stays stable and corrects part of the fault. When it does know, earning is slower than changing freely.
+
+## Protocol for stage 2, the sheet
+
+`sheet.py`. 256 places on a 16 x 16 torus, each with a thing of its own that returns at its own interval. A place keeps time by a trace that fades at its own rate. That rate is its clock and part of the medium. **No rule says what a fault is.** Two fields gather the same surprise. One is narrow (surprise reaches about 2 places) and one is as wide as the sheet. The clock slowly takes over whatever stays in the narrow field. This is the bank of fields from section 2 of the owner's research design, with width and slowness together.
+
+**Changes.** Nothing, one in 32 things, the whole world, or the clocks in 1, 4, 8, 12 or 16 of 16 blocks. Also the same number of places scattered singly.
+
+**Arms.** whole. no_wide, no_narrow, no_deep (clock never moves), separate (each place alone). same_width (both fields narrow). own_past adds a rule to whole: move the clock only where things are really off here, given both fields.
+
+Widths and strengths come from one scan on seeds 1601–1602 (`early/scan.csv`), where width mattered most and slowness hardly at all.
+
+**Predictions from seeds 1601–1604.**
+1. **Breadth tells self from world.** When the world slows, whole leaves its clocks nearly alone (below 0.15), while no_wide moves them by about the full amount. When a quarter of the sheet drifts, whole corrects more than half of it.
+2. Whole follows the majority. At 75% it moves healthy clocks by more than 0.4. own_past reduces that and does not correct the drifted ones much better.
+3. no_wide corrects any drift best, and cannot tell it from a slower world.
+4. Places not yet touched since the change are partly corrected already, more so the larger the drifted patch. Scattered faults gain least from their neighbours.
+5. no_deep predicts as well as whole. As in stage 1, moving the clock gives nothing to prediction by itself.
+
+Held-out seeds 2725–2748, one run, no changes to sheet.py.
