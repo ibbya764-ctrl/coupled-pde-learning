@@ -1,0 +1,72 @@
+
+===== 16 touches, 4 worlds =====
+
+error, moments 5 to 15
+                    usual  three   back   fast    new
+habit               0.572  0.571  0.640  0.596  0.672
+fresh               0.602  0.601  0.642  0.648  0.611
+bad                 0.650  0.655  0.736  0.783  0.685
+told                0.534  0.520  0.533  0.535  0.520
+trust               0.574  0.572  0.627  0.598  0.611
+half and half       0.576  0.576  0.625  0.608  0.619
+trust, bad habit    0.595  0.596  0.642  0.648  0.610
+trust, one for all  0.573  0.572  0.626  0.598  0.610
+
+error, moments 31 to 45
+                    usual  three   back   fast    new
+habit               0.563  0.566  0.563  0.567  0.559
+fresh               0.598  0.598  0.610  0.597  0.593
+bad                 0.566  0.563  0.585  0.568  0.562
+told                0.533  0.521  0.530  0.529  0.525
+trust               0.564  0.568  0.568  0.568  0.561
+half and half       0.571  0.572  0.576  0.572  0.565
+trust, bad habit    0.568  0.566  0.583  0.569  0.564
+trust, one for all  0.564  0.567  0.567  0.568  0.560
+
+habit minus trust, moments 5 to 15
+   usual  -0.002 [-0.004, 0.000] above 0 in 1 of 4
+   three  -0.002 [-0.002, -0.001] above 0 in 0 of 4
+   back    0.013 [0.000, 0.032] above 0 in 3 of 4
+   fast   -0.003 [-0.006, 0.000] above 0 in 2 of 4
+   new     0.061 [0.048, 0.080] above 0 in 4 of 4
+
+fresh minus trust, moments 5 to 15
+   usual   0.028 [0.025, 0.031] above 0 in 4 of 4
+   three   0.028 [0.019, 0.035] above 0 in 4 of 4
+   back    0.015 [0.003, 0.029] above 0 in 3 of 4
+   fast    0.050 [0.036, 0.061] above 0 in 4 of 4
+   new    -0.000 [-0.001, 0.000] above 0 in 2 of 4
+
+bad minus trust, moments 5 to 15
+   usual   0.076 [0.036, 0.125] above 0 in 4 of 4
+   three   0.083 [0.043, 0.125] above 0 in 4 of 4
+   back    0.109 [0.069, 0.163] above 0 in 4 of 4
+   fast    0.185 [0.143, 0.222] above 0 in 4 of 4
+   new     0.074 [0.041, 0.115] above 0 in 4 of 4
+
+half and half minus trust, moments 5 to 15
+   usual   0.003 [0.001, 0.005] above 0 in 4 of 4
+   three   0.004 [0.001, 0.007] above 0 in 3 of 4
+   back   -0.002 [-0.007, 0.003] above 0 in 2 of 4
+   fast    0.010 [0.003, 0.014] above 0 in 4 of 4
+   new     0.009 [0.003, 0.014] above 0 in 4 of 4
+
+trust, bad habit minus trust, moments 5 to 15
+   usual   0.022 [0.018, 0.025] above 0 in 4 of 4
+   three   0.024 [0.015, 0.033] above 0 in 4 of 4
+   back    0.015 [0.004, 0.026] above 0 in 4 of 4
+   fast    0.049 [0.035, 0.061] above 0 in 4 of 4
+   new    -0.001 [-0.002, -0.000] above 0 in 0 of 4
+
+trust, one for all minus trust, moments 5 to 15
+   usual  -0.000 [-0.001, -0.000] above 0 in 0 of 4
+   three  -0.001 [-0.001, -0.000] above 0 in 0 of 4
+   back   -0.001 [-0.001, -0.000] above 0 in 0 of 4
+   fast   -0.000 [-0.001, 0.000] above 0 in 2 of 4
+   new    -0.001 [-0.001, -0.000] above 0 in 0 of 4
+
+share of trust in the habit, moments 5 to 15
+test              usual  three  back  fast   new
+arm                                             
+trust              0.77   0.81  0.42  0.81  0.13
+trust, bad habit   0.34   0.20  0.11  0.09  0.12
