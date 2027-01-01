@@ -2,6 +2,28 @@
 
 The central question is how much structure can arise from a small set of local laws. A successful system would use the same evolving medium to perceive an event, anticipate its consequences, change its response and preserve what it learned. The test of an abstraction is whether the system can use it in a new situation.
 
+## Where this is going
+
+One sheet of simple places that only talk to their neighbours, living one life. What it learns is **laws of change**: how what is here now becomes what is here next. Those laws are its shape, so everything new passes through them.
+
+The same equations turn up in quantum physics, fluids and economies. If the sheet's lessons are laws, it could meet a law it knows inside something that looks completely different, and already know what comes next. That would be a real connection between unrelated things. This is a hope and has not been shown.
+
+- **Imagination** is running its laws with nothing coming in, including ones it has never met together.
+- **A connection** is the same law met somewhere else.
+- **A habit** is a law it has run so often that it starts there.
+- **The deepest patterns** are whatever has never changed in its life. It could not notice those, because they do the looking.
+
+We would know we are getting there when
+
+1. it learns something new faster because of something seemingly unrelated it lived through
+2. with nothing coming in, it runs a change it has never seen, gets it right, and knows when it is lost
+3. it chooses what to spend its limited time on, and choosing pays
+4. we can take away what we built for it, piece by piece, and it still manages.
+
+**The big things, in order.** A world that moves. Running changes with eyes shut. The same law somewhere else. One whole life, where stirring, quiet time, limits and choice come back. Then real pictures and sound. [ROADMAP.md](ROADMAP.md) says what each has to show.
+
+Three rules run through all of them. Every study hands back at least one job we do for the sheet, or says why it cannot (the list is below). Every study lets some sheets just live, with no task and no score, and reports what forms. And an ordinary method gets the same life.
+
 ## What we are looking for
 
 Simple local laws produce very different things depending on how matter is arranged and what flows through it. The working bet is that the interesting capacities live in a loop. Experience shapes the medium, the medium's own activity reshapes it again, and it meets the world differently next time. This is a bet, and a small simulation may never show it.
@@ -21,13 +43,30 @@ Ten ideas guide the next experiments. Each is a hypothesis. The last four came o
 
 **Test that joins them.** Learn A, then a conflicting B, then a new C that needs A's method with unfamiliar inputs, then return to A. Measure what was kept, how quickly B was learned, whether C was faster than for a matched learner without A, and the cost of returning. Begin with two separate histories, what happened and where expectation failed, and add another only when it improves held-out results. A first version of this test did not pass (E317), and neither did a second (E326). The second showed more. A method can travel to new places if it lives in how links form. A conflicting experience then blends it away. If copies are kept, the hard part is knowing that an old one applies. A lesson needs a sign that calls it back. In E327 the way an experience spreads through the sheet served as that sign, and the test passed by a small margin. In E328 it passed again with every lesson held by the places themselves, and two halves of a sheet used different old lessons at once.
 
-## The current mechanism
+## The mechanism of E297–300
 
 Each site stores a local matrix W mapping eight internal channels to sixteen sensors. Neighbours exchange activity. A local update changes W using reconstruction error and incoming activity. The later experiments freeze this initial geometry and adapt a transport copy V. Neighbouring sites interact through Cᵢⱼ = Vᵢ Vⱼᵀ.
 
 The wave state follows a second-order discrete recurrence with a local mass matrix M. Each step sums mapped neighbour activity, applies the inverse mass and subtracts the preceding wave state. A slow trace can integrate the mismatch between a local signal and its short echo. In E300 neither the geometry nor the trace can generate a wave from exact rest. That makes a silent reset a strong negative control.
 
 The current topology, channel count, update rule, numerical clock and mass stabilisation were designed. Shared coordinates and their observed response to twisted experiences are candidate emergent properties. A continuum interpretation still needs resolution and time-step tests.
+
+## What we still do for the sheet
+
+Each of these is a job that a system organising itself would do on its own. A study should cross one off, or say why it could not. This starts from the sheet of E324 to E328.
+
+| Job we do | Since | State |
+|---|---|---|
+| Say who is joined to whom (four neighbours each) | E324 | ours |
+| Say how touches settle and how neighbours even out | E324 | ours |
+| Choose what a place reads from around it | E326 | ours |
+| Choose the eleven signs that call a lesson back | E327 | to be handed back in E329 |
+| Provide a fixed number of slots for lessons | E328 | to be handed back in E329 |
+| Say when something is new enough for a new lesson | E326 | to be handed back in E329 |
+| Set how strongly habit carries over | E327 | to be handed back in E329 |
+| Say how two lessons combine | E217 | to be handed back in E330 |
+| Say where to look, and when to rest | E317 | ours since E321 |
+| Make the worlds, and decide what counts as an error | always | ours |
 
 ## Long-term aims
 
