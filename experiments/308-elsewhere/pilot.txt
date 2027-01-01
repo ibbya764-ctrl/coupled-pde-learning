@@ -1,0 +1,57 @@
+
+REST 0. First meeting, prepared/false out of 16 sites
+                           same        moved       turned     mirrored    unrelated        naive
+place_only             15.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0
+own_site               15.0/0.0      0.0/0.0      0.0/0.2      0.0/0.0      0.0/0.0      0.0/0.0
+dilute                 15.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0
+spread                 15.0/0.0      0.0/1.5      0.0/0.2      0.0/0.0      0.0/0.0      0.0/0.0
+spread_compass         14.5/0.2      0.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0
+spread_far             15.0/0.0      0.2/2.0      0.0/0.2      0.0/0.0      0.0/0.0      0.0/0.0
+spread_unanchored      14.0/1.5      0.0/2.0      0.0/0.2      0.0/0.0      0.0/0.0      0.0/0.0
+copied                 15.0/2.8     14.0/3.0     14.0/3.0      4.0/7.5      5.2/5.0      0.5/0.8
+Fourth meeting
+place_only             15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0
+own_site               15.0/0.0     15.0/0.0     15.0/0.2     15.0/0.0     15.0/0.0     15.0/0.0
+dilute                 15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0
+spread                 15.0/1.0     12.0/1.2     13.0/0.5     13.0/0.2     12.5/0.0     12.2/0.0
+spread_compass         15.0/1.0     11.0/0.2     10.0/0.2     10.0/0.0     10.8/0.8     10.0/0.0
+spread_far             14.0/5.8     15.0/1.5     15.0/0.8     15.0/0.2     15.0/0.0     15.0/0.0
+spread_unanchored     14.0/13.2     15.0/2.0     14.8/0.8     14.8/0.5     15.0/0.0     15.0/0.0
+copied                 15.0/3.2     15.0/3.8     15.0/3.2     14.8/6.2     15.0/6.2     15.0/3.8
+
+REST 6000. First meeting, prepared/false out of 16 sites
+                           same        moved       turned     mirrored    unrelated        naive
+place_only             15.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0
+own_site               15.0/0.0      0.0/0.0      0.0/0.2      0.0/0.0      0.0/0.0      0.0/0.0
+dilute                 15.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0      0.0/0.0
+spread                 15.0/3.2     14.0/4.8     14.0/3.2      3.8/7.0      5.2/4.8      0.0/0.0
+spread_compass         14.5/4.0     15.0/4.0      0.8/2.5      1.2/2.8      4.5/5.2      0.0/0.0
+spread_far            15.0/12.5    13.2/11.5    13.2/12.8     4.8/18.2     6.8/25.8      0.0/0.0
+spread_unanchored     14.0/86.5    13.2/94.0    13.2/79.0    6.5/101.5    8.5/112.8      0.0/0.0
+copied                 15.0/2.8     14.0/5.0     14.0/3.5      4.0/7.2      5.2/5.0      0.5/0.8
+Fourth meeting
+place_only             15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0
+own_site               15.0/0.0     15.0/0.0     15.0/0.2     15.0/0.0     15.0/0.0     15.0/0.0
+dilute                 15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0     15.0/0.0
+spread                 15.0/3.2     15.0/3.2     15.0/3.2     12.0/4.8     12.2/4.8     12.2/0.0
+spread_compass         15.0/3.0     15.0/3.5     10.5/5.0     12.0/3.0     11.5/5.0     10.0/0.0
+spread_far            13.8/21.5    14.8/12.5    14.8/15.0    14.8/11.8    12.2/24.0     15.0/0.0
+spread_unanchored    14.5/154.8   15.2/169.0   13.2/146.2   14.0/147.8   11.2/169.0     15.0/0.0
+copied                 15.0/3.2     15.0/3.5     15.0/3.2     14.8/6.2     15.0/6.2     15.0/3.8
+
+Net on the first meeting, paired by world, mean [95% interval]
+spread, moved minus naive                      9.25 [5.75, 11.50], above 0 in 4 of 4
+spread, moved minus mirrored                  12.50 [4.25, 18.50], above 0 in 3 of 4
+spread, moved minus unrelated                  8.75 [7.00, 10.00], above 0 in 4 of 4
+spread, turned minus mirrored                 14.00 [8.75, 18.50], above 0 in 4 of 4
+spread, moved, long rest minus none           10.75 [10.00, 11.50], above 0 in 4 of 4
+moved, spread minus place_only                 9.25 [5.75, 11.50], above 0 in 4 of 4
+moved, spread minus own_site                   9.25 [5.75, 11.50], above 0 in 4 of 4
+moved, spread minus dilute                     9.25 [5.75, 11.50], above 0 in 4 of 4
+moved, spread minus spread_compass            -1.75 [-5.50, 2.00], above 0 in 2 of 4
+moved, spread minus spread_far                 7.50 [5.00, 10.50], above 0 in 4 of 4
+moved, spread minus spread_unanchored         90.00 [60.00, 120.00], above 0 in 4 of 4
+moved, spread minus copied                     0.25 [0.00, 0.75], above 0 in 1 of 4
+turned, spread minus spread_compass           12.50 [11.25, 14.25], above 0 in 4 of 4
+spread, unrelated minus naive                  0.50 [-1.00, 2.00], above 0 in 2 of 4
+spread, moved, false on fourth minus first    -1.50 [-3.75, 0.00], above 0 in 0 of 4
