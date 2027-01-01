@@ -1,0 +1,16 @@
+two changes, shown 8 and 20, all pairs: how wrong the sheet is | quick minus sheet
+   as run                               0.526 |  0.009 [-0.007, 0.024]
+   8 touches                            0.653 |  0.020 [-0.013, 0.049]
+   32 touches                           0.448 |  0.022 [0.014, 0.029]
+   second thoughts at once (0 later)    0.544 |  0.021 [0.002, 0.042]
+   4 moments later                      0.559 | -0.004 [-0.016, 0.008]
+   no fading                            0.529 |  0.008 [-0.010, 0.025]
+   fades twice as readily               0.526 |  0.009 [-0.005, 0.023]
+   half the life                        0.515 |  0.008 [-0.007, 0.022]
+   life held pairs too                  0.524 |  0.025 [0.006, 0.043]
+   quick, other settings (.1)           0.526 |  0.046 [0.035, 0.056]
+   quick, other settings (shift .03)    0.526 |  0.032 [0.011, 0.053]
+
+three changes in a row, each shown 12 and imagined 5
+   sheet    its course 0.586  course backwards 0.881  told 0.335
+   quick    its course 0.61  course backwards 0.869  told 0.335

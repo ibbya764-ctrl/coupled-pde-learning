@@ -14,7 +14,13 @@
 
 **Done.** E329, a world that moves, met its condition: a past closed 34% of the distance on a mixture never met, where the plan asked for 25%. It slows the sheet when something truly new arrives, and it only works if life already held mixtures. The page for watching is in experiments/329-moving/window.
 
-**Next.** E330, eyes shut. Then stop and choose between several things moving at once and the same law somewhere else.
+**Done.** E330, eyes shut. The sheet relives the course its law took, on a new picture, and gets two changes in the right order with no rule for combining them. Its past helped less than predicted, and long dreams fail.
+
+**To choose now, with the owner.** In the order I would take them.
+
+1. **Several things moving at once.** Different places change in different ways, and things cross borders. One law for the whole sheet can no longer be right, so this is where a sheet of places could do something an ordinary single estimate cannot. In E329 and E330 it did not. It also asks whether places that change together come to act as one.
+2. **The same law somewhere else.** The boldest idea and the least tested. It needs its own small check first.
+3. **Letting go.** In E329 its past got in the way of a truly new kind of change for about fifteen moments. This can be taken up inside either of the others.
 
 Learning how long to trust a habit, a harder world and an independent review (proposals 2 to 4 below) stay open. The first two are taken up inside E329.
 
