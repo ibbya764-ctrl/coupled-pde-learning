@@ -1,0 +1,25 @@
+Per pass, 16 sites. net = prepared touches minus false expectations.
+miss 0.0 habit_no_release       net A,B,A  10.50   4.11   6.80 | false on last 5 of B  8.15 | passes to prepare 14: first A 4.00 return A 1.00
+miss 0.0 served_no_release      net A,B,A  10.50   4.09   6.79 | false on last 5 of B  8.21 | passes to prepare 14: first A 4.00 return A 1.00
+miss 0.0 release_first_failure  net A,B,A  10.50  11.30  11.22 | false on last 5 of B  0.00 | passes to prepare 14: first A 4.00 return A 2.00
+miss 0.0 release_repeated       net A,B,A  10.50  10.50   9.62 | false on last 5 of B  0.00 | passes to prepare 14: first A 4.00 return A 2.00
+miss 0.0 delta_0.1              net A,B,A   0.10   2.57  11.19 | false on last 5 of B  6.70 | passes to prepare 14: first A 11.00 return A 1.00
+miss 0.0 delta_0.3              net A,B,A   9.47   3.79   6.55 | false on last 5 of B  8.28 | passes to prepare 14: first A 5.00 return A 1.00
+   net after change, release_repeated minus habit_no_release       5.20 [5.08, 5.40] better in 16 of 16
+   net after change, release_repeated minus served_no_release      5.22 [5.08, 5.42] better in 16 of 16
+   net after change, release_repeated minus release_first_failure  -1.07 [-1.07, -1.07] better in 0 of 16
+   net after change, release_repeated minus delta_0.1              4.77 [4.60, 4.93] better in 16 of 16
+   net after change, release_repeated minus delta_0.3              5.50 [5.27, 5.77] better in 16 of 16
+   savings, first minus return 2.00 [2.00, 2.00]
+miss 0.25 habit_no_release       net A,B,A   7.25   1.87   6.72 | false on last 5 of B  8.03 | passes to prepare 14: first A 5.00 return A 1.31
+miss 0.25 served_no_release      net A,B,A   7.25   1.89   5.95 | false on last 5 of B  8.01 | passes to prepare 14: first A 5.00 return A 1.31
+miss 0.25 release_first_failure  net A,B,A   6.68   9.28   9.78 | false on last 5 of B  0.00 | passes to prepare 14: first A 5.25 return A 2.69
+miss 0.25 release_repeated       net A,B,A   6.99   8.63   8.78 | false on last 5 of B  0.00 | passes to prepare 14: first A 5.06 return A 2.75
+miss 0.25 delta_0.1              net A,B,A   0.10   6.46   8.49 | false on last 5 of B  0.62 | passes to prepare 14: first A 11.00 return A 4.81
+miss 0.25 delta_0.3              net A,B,A   6.74   1.21   6.45 | false on last 5 of B  8.71 | passes to prepare 14: first A 6.38 return A 1.31
+   net after change, release_repeated minus habit_no_release       5.19 [4.67, 5.67] better in 16 of 16
+   net after change, release_repeated minus served_no_release      5.43 [4.84, 5.98] better in 16 of 16
+   net after change, release_repeated minus release_first_failure  -0.77 [-1.04, -0.48] better in 2 of 16
+   net after change, release_repeated minus delta_0.1              1.54 [1.00, 2.12] better in 14 of 16
+   net after change, release_repeated minus delta_0.3              5.72 [4.96, 6.50] better in 16 of 16
+   savings, first minus return 2.31 [1.31, 3.38]

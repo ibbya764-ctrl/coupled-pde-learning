@@ -64,3 +64,6 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [289-pulse](experiments/289-pulse/README.md) | E289–292 – Waves on frozen learned frames |
 | [293-regulation](experiments/293-regulation/README.md) | E293–296 – Local feedback and the returning wave |
 | [297-online](experiments/297-online/README.md) | E297–300 – Online adaptation from ongoing activity |
+| [301-alone](experiments/301-alone/README.md) | E301–304 – A medium left alone |
+| [305-practice](experiments/305-practice/README.md) | E305 – Practice and habit while alone |
+| [306-serve](experiments/306-serve/README.md) | E306 – Keeping or releasing a habit |

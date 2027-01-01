@@ -19,3 +19,23 @@
 4. Tolerance helps little. I do not expect a clear gain over release_first_failure in the reliable world, and only a small one in the unreliable world.
 
 One held-out run, no changes to medium.py or serve.py. The world is the unit. Seeds 1801–1804 repeat at half the time step.
+
+## Results, seeds 1801–1816
+
+`python serve.py results.csv 1801 1816` took 66 s. Full output in summary.txt.
+
+| Arm | Net after the change, B then A, reliable | Same, unreliable | False per pass, last 5 of B (reliable) |
+|---|---|---|---:|
+| Habit, no release | 4.11, 6.80 | 1.87, 6.72 | 8.15 |
+| Single rate 0.3 | 3.79, 6.55 | 1.21, 6.45 | 8.28 |
+| Single rate 0.1 | 2.57, 11.19 | 6.46, 8.49 | 6.70 |
+| Release after repeated failure | 10.50, 9.62 | 8.63, 8.78 | 0.00 |
+| Release from the first failure | 11.30, 11.22 | 9.28, 9.78 | 0.00 |
+
+- **Predictions 1 and 2 held.** Release beat every arm without it on net after the change. The narrowest margin was over single rate 0.1 in the unreliable world, 1.54 [1.00, 2.12], better in 14 of 16 worlds.
+- **Prediction 3 held.** In the reliable world preparing 14 of 16 sites took 4 passes at first and 2 on return. Release acts on sites that fire in vain. Once the first links on the abandoned branch weaken, activity stops reaching the rest, which is left partly intact. In the unreliable world savings were 2.31 [1.31, 3.38] passes, but that count also depends on which passes stopped early and is capped by the 5-pass phase. Half-step savings there were 0.50 [-1.50, 2.50], so it is unsettled.
+- **Prediction 4 was wrong in direction.** Tolerance did not help a little in the unreliable world. It cost 0.77 [0.48, 1.04] net per pass there and 1.07 in the reliable world. Each release moves links only halfway, so acting on every failure is already gradual, and waiting only delays it.
+
+Half-step results on 1801–1804 (half_step.txt) agree on every ordering of release_repeated against the other arms.
+
+**Limits.** The sites are told which firings are touches. The timer, the failure memory, the release rule and equal weighting of hits and misses are supplied. Serving is counted, and no downstream benefit or energy cost of preparing has been measured. Unpredictable input that never settles has not been tested. Not independently reviewed.
