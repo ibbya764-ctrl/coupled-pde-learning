@@ -55,4 +55,4 @@ Predictions 1 to 4 and 6 held. Prediction 5 held only in part. Earned beat `all`
 
 **Limits.** The four ways of telling are still mine, and so is the competition. The medium chose among them and did not invent one. Domains are bare sequences with a size and a starting level, so calling them rhythm or loudness is only an illustration. Nothing here runs in the sheet yet. Not independently reviewed.
 
-**Settings.** After the held-out run, `robust.py` varied the competition on eight held-out worlds. Errors moved by 0.10 or less. Sharper competition was worst where nothing was shared (1.06 against 0.95), because it believes early coincidences.
+**Settings.** After the held-out run, `robust.py` varied the competition on eight held-out worlds. Errors moved by 0.11 or less. Sharper competition was worst where nothing was shared (1.06 against 0.95), because it believes early coincidences.
