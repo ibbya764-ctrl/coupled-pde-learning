@@ -20,3 +20,28 @@
 4. Told stays far ahead of everything.
 
 Held-out run in two halves, no changes to seasons.py or core.py. Seeds 2301–2304 repeat at half the time step.
+
+## Results, seeds 2301–2324
+
+`python seasons.py results_a.csv 2301 2312` and `results_b.csv 2313 2324` took 507 s and 438 s. Full tables in summary.txt. Understanding, averaged over rich, poor and swinging lives, all predictions held:
+
+| | Free room | Room 32 |
+|---|---:|---:|
+| random | 0.35 | 0.02 |
+| old_formula | 0.45 | 0.10 |
+| **mood (learned hope)** | 0.51 | 0.14 |
+| fixed hope 0.03 | 0.41 | 0.24 |
+| fixed hope 0.06 | 0.48 | 0.21 |
+| fixed hope 0.10 | 0.51 | 0.16 |
+| fixed hope 0.15 | 0.51 | 0.17 |
+| fixed hope 0.30 | 0.47 | 0.19 |
+| told (ceiling) | 0.86 | 0.64 |
+
+1. **With room to spare, a medium can learn what its time is worth.** Learned hope matched the best fixed setting (0.00 [-0.02, 0.01] against 0.10) and beat settings that were too low or too high by 0.03 to 0.10, with nothing set for the world. It did not beat a well-chosen fixed setting, even in lives that swung between rich and poor.
+2. **With little room, hoping for less is better.** The lowest hope won in every kind of life. It sends the medium back to what it already has, which keeps it. Learned hope was 0.10 [0.09, 0.11] worse, because it prices time and not the room that each new thing takes from the old ones.
+3. **So comparing alternatives earns a modest place.** It spares someone from having to set the right level by hand. It is not shown to do better than a level set well.
+4. Half of life still went to noise in poor lives (47% free, 57% limited). Telling noise from something hard needs more than two looks.
+
+Half-step results on 2301–2304 (half_step.txt) keep every sign that matters. Comparisons near zero vary.
+
+**Limits.** This is the fourth design (see above). The three seasons are a narrow kind of change. Not independently reviewed.
