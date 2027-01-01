@@ -77,3 +77,4 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [318-room](experiments/318-room/README.md) | E318 – What should keep its space? (pilot, parked) |
 | [319-fading](experiments/319-fading/README.md) | E319 – What makes a lesson fade |
 | [320-revisit](experiments/320-revisit/README.md) | E320 – Going back in quiet time (pilot, parked) |
+| [321-blind-spot](experiments/321-blind-spot/README.md) | E321 – Can a medium find a fault in itself? |

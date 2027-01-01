@@ -25,6 +25,7 @@ These are selected historical results. The protocols differ in grid, task, clock
 | [E316](experiments/316-language/) | Sites born with private ideas of left and right agreed on one by describing shared waves. A pattern then worked in new places (0.78 against -0.04). | The learning rules, message and waves were supplied. |
 | [E317](experiments/317-whole/) | In one life together, removing release, choice, language or dreams each hurt. | **Central test failed.** Living with A did not help C over its season. A medium with place memory only did better unless meetings left faint marks. |
 | [E319](experiments/319-fading/) | A's lesson faded under new experience and survived a season of dreams alone. A rival sharing A's beginning protected it. | Dreaming during a busy season did not protect it. |
+| [E321](experiments/321-blind-spot/) | A sheet with a narrow and a wide field of surprise corrected two thirds of a local clock fault, and left its clocks alone when the world was what changed (0.07 against 0.96 without the wide field). | Fields and widths were supplied. A fault shared by all stays invisible. Correct blame gave no better predictions. |
 
 E318 and E320 are parked pilots without support for their idea. None of E301–320 has been independently reviewed.
 

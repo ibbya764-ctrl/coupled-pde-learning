@@ -1,0 +1,7 @@
+import pandas as pd,numpy as np,sys
+d=pd.read_csv(sys.argv[1]);d['case']=d.change+d.blocks.map(lambda b:f' {b/16:.0%}' if b else '')+d['shape'].map({'block':'','scattered':' scattered'});pd.set_option('display.width',220)
+def ci(v):
+    v=np.asarray(v,float);i=np.random.default_rng(322).integers(len(v),size=(5000,len(v)));return f'{v.mean():6.2f} [{np.percentile(v[i].mean(1),2.5):.2f}, {np.percentile(v[i].mean(1),97.5):.2f}] above 0 in {(v>1e-9).sum()} of {len(v)}'
+for c,n in dict(hit='Clock still wrong where it drifted (1 = nothing corrected)',healthy='Clock moved where nothing was wrong with it',first='Surprise at places not touched until 100 events after the change',early='Surprise over the first 600 events',late='Surprise at the end').items():print('\n'+n);print(d.pivot_table(index='arm',columns='case',values=c,sort=False).round(2).to_string())
+V=lambda case,a,c:d[(d.case==case)&(d.arm==a)].sort_values('seed')[c].to_numpy();print('\nPaired by world, mean [95% interval]')
+for case,a,b,c in[('world','no_wide','whole','healthy'),('world','same_width','whole','healthy'),('drift 25%','no_deep','whole','hit'),('drift 25%','whole','no_wide','hit'),('drift 25%','same_width','whole','hit'),('drift 75%','whole','own_past','healthy'),('drift 75%','whole','own_past','hit'),('drift 25%','separate','whole','first'),('drift 25%','no_narrow','whole','first'),('drift 25%','no_deep','whole','first'),('world','separate','whole','first')]:print(f'{case}, {c}: {a} minus {b}'.ljust(50),ci(V(case,a,c)-V(case,b,c)))

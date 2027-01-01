@@ -1,3 +1,16 @@
+# Roadmap after the conversation on depth
+
+**Direction from the owner.** The medium should learn about its own way of learning. Lessons should be part of it. Slow patterns may hold what is deep, and the deepest may escape its notice because they do the observing. Lessons may pass between parts as mathematical relationships, which could also allow catches across domains. See ideas 7 to 10 in VISION.md.
+
+1. **E321, can a medium find a fault in itself?** [Plan](experiments/321-blind-spot/README.md), waiting for the owner. Parts with their own clocks, a hidden drift, and a control where the world is what changed.
+2. **E322, lessons as relations across domains.** Learn a relation in one domain, such as rhythm, and meet it in another, such as loudness or movement across the sheet. Compare with a new domain that has a different relation, and with a matched learner that has no such history. Count false connections as well as true ones. Begin with a few supplied comparisons (same, reverse, twice, back to the start), then remove them and ask whether the medium forms its own.
+3. **E323, learning how to learn.** A long run of small problems with different answers. Is the tenth learned faster than the first? Let how fast a place learns follow whether its last corrections kept the same direction or kept reversing. Compare with the best fixed speed, in steady and in changeable worlds.
+4. **Join the two halves of the project.** In E265–300 a lesson changes how a place passes signals on, and the medium cannot stir by itself. From E301 it is active alone and keeps general lessons in a table.
+
+The proposals below stay open. The first of them, lessons that shape learning, is now part of 3 and 4.
+
+---
+
 # Roadmap after E320
 
 **Where things stand.** Each part of the loop now works alone, and they cooperate in one life. The joining test does not pass. A lesson from A exists soon after A, and is gone by the time C needs it (E317). New experience wears it away (E319), and sending dreams back to old things cost more than it saved (E320).
