@@ -71,3 +71,4 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [312-its-own-time](experiments/312-its-own-time/README.md) | E312 – What is worth its time? |
 | [313-own-choice](experiments/313-own-choice/README.md) | E313 – The medium chooses what to attend |
 | [314-connections](experiments/314-connections/README.md) | E314 – Finding what experiences have in common |
+| [315-seasons](experiments/315-seasons/README.md) | E315 – When comparing alternatives is worth it |
