@@ -1,14 +1,14 @@
 # Current handoff
 
-**Branches, stacked in this order, all draft.** claude/e301-inner-life, claude/e305-practice, claude/e306-serve, claude/e308-elsewhere (pilot only), claude/e312-its-own-time.
+**Branches, stacked in this order, all draft.** claude/e301-inner-life, claude/e305-practice, claude/e306-serve, claude/e308-elsewhere (pilot only), claude/e312-its-own-time, claude/e313-own-choice.
 
 **Direction agreed with the owner.** Limited room and the medium's own time, in the sense of opportunity cost. See the top of ROADMAP.md.
 
-**Last completed study.** E312. Run `python life.py results.csv 2001 2024` then `python report.py results.csv` in experiments/312-its-own-time.
+**Last completed study.** E313. Run `python choice.py results.csv 2101 2124` then `python report.py results.csv` in experiments/313-own-choice.
 
-**Open objections.** The choice of what to attend is a rule outside the sheet. Nobody has independently checked E301–312.
+**Open objections.** The formula for what a moment is worth is still supplied. A fixed price did as well as comparing alternatives. Nobody has independently checked E301–313.
 
-**Next concrete test.** Move that choice into the sheet, as described in ROADMAP.md. Held-out seeds used so far: 1501–1524, 1701–1716, 1801–1816, 2001–2024. Calibration seeds: 1601–1604.
+**Next concrete test.** E314, whether limited room and spare time lead to shared patterns. See ROADMAP.md. Held-out seeds used so far: 1501–1524, 1701–1716, 1801–1816, 2001–2024, 2101–2124. Calibration seeds: 1601–1604.
 
 ---
 

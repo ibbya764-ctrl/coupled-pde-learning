@@ -69,3 +69,4 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [306-serve](experiments/306-serve/README.md) | E306 – Keeping or releasing a habit |
 | [308-elsewhere](experiments/308-elsewhere/README.md) | E308 – The same pattern in a new place (pilot, parked) |
 | [312-its-own-time](experiments/312-its-own-time/README.md) | E312 – What is worth its time? |
+| [313-own-choice](experiments/313-own-choice/README.md) | E313 – The medium chooses what to attend |

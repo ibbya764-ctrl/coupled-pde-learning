@@ -1,0 +1,61 @@
+Understanding of the six real things, (prepared - false)/7, mean over worlds. 1 is perfect. Then shares of life.
+
+ROOM free
+moment                12    24    36    48    72  whole life   new   old  noise  lost
+arm                                                                                  
+turns               0.62  1.00  1.00  0.69  1.00        0.86  0.33  0.33   0.33  0.00
+random              0.75  0.83  0.92  0.64  0.95        0.82  0.35  0.31   0.34  0.00
+outside_rule        0.50  1.00  1.00  0.99  1.00        0.90  0.44  0.37   0.19  0.00
+weighs              0.50  1.00  1.00  0.99  1.00        0.90  0.45  0.35   0.19  0.00
+weighs_next_step    0.50  1.00  1.00  0.91  1.00        0.88  0.39  0.33   0.28  0.00
+weighs_no_handback  0.67  1.00  1.00  0.78  1.00        0.89  0.34  0.33   0.32  0.01
+weighs_or_waits     0.50  1.00  1.00  0.86  1.00        0.87  0.32  0.25   0.13  0.30
+fixed_price_0.08    0.75  0.83  1.00  0.87  1.00        0.89  0.42  0.35   0.21  0.02
+fixed_price_0.20    0.75  1.00  1.00  0.65  0.99        0.88  0.30  0.22   0.11  0.37
+one_law             0.58  0.62  0.67  0.24  0.24        0.47  0.15  0.08   0.76  0.00
+told                1.00  1.00  1.00  1.00  1.00        1.00  0.58  0.42   0.00  0.00
+
+ROOM limited
+moment                12    24    36    48    72  whole life   new   old  noise  lost
+arm                                                                                  
+turns               0.58  0.63  0.63  0.41  0.51        0.55  0.33  0.33   0.33  0.00
+random              0.62  0.67  0.64  0.41  0.49        0.57  0.35  0.31   0.34  0.00
+outside_rule        0.50  0.79  0.86  0.67  0.74        0.71  0.48  0.32   0.20  0.00
+weighs              0.50  0.77  0.80  0.55  0.76        0.68  0.44  0.35   0.21  0.00
+weighs_next_step    0.50  0.82  0.82  0.60  0.66        0.68  0.42  0.32   0.26  0.00
+weighs_no_handback  0.61  0.60  0.70  0.52  0.51        0.59  0.34  0.33   0.32  0.01
+weighs_or_waits     0.50  0.83  0.86  0.71  0.69        0.72  0.27  0.21   0.13  0.39
+fixed_price_0.08    0.62  0.76  0.70  0.64  0.82        0.71  0.38  0.28   0.17  0.17
+fixed_price_0.20    0.64  0.81  0.83  0.55  0.64        0.70  0.23  0.18   0.11  0.48
+one_law             0.58  0.62  0.51  0.21  0.23        0.43  0.15  0.15   0.70  0.00
+told                1.00  0.98  0.98  0.98  0.98        0.98  0.58  0.42   0.00  0.00
+
+Whole-life difference, paired by world, mean [95% interval]
+free     weighs minus turns                   0.04 [0.01, 0.06] above 0 in 4 of 4
+free     weighs minus random                  0.08 [0.03, 0.13] above 0 in 4 of 4
+free     weighs minus outside_rule            0.00 [0.00, 0.00] above 0 in 0 of 4
+free     weighs minus weighs_next_step        0.02 [0.00, 0.05] above 0 in 1 of 4
+free     weighs minus weighs_no_handback      0.01 [-0.02, 0.03] above 0 in 3 of 4
+free     weighs minus weighs_or_waits         0.03 [0.00, 0.05] above 0 in 2 of 4
+free     weighs minus fixed_price_0.08        0.01 [-0.02, 0.05] above 0 in 2 of 4
+free     weighs minus fixed_price_0.20        0.02 [-0.04, 0.07] above 0 in 3 of 4
+free     weighs minus one_law                 0.43 [0.31, 0.54] above 0 in 4 of 4
+free     weighs minus told                   -0.10 [-0.10, -0.10] above 0 in 0 of 4
+free     weighs_or_waits minus outside_rule  -0.03 [-0.05, 0.00] above 0 in 0 of 4
+free     weighs_or_waits minus fixed_price_0.20  -0.01 [-0.05, 0.04] above 0 in 2 of 4
+free     one_law minus random                -0.35 [-0.43, -0.26] above 0 in 0 of 4
+free     one_law minus turns                 -0.39 [-0.52, -0.26] above 0 in 0 of 4
+limited  weighs minus turns                   0.12 [0.04, 0.21] above 0 in 3 of 4
+limited  weighs minus random                  0.11 [0.10, 0.12] above 0 in 4 of 4
+limited  weighs minus outside_rule           -0.03 [-0.12, 0.05] above 0 in 2 of 4
+limited  weighs minus weighs_next_step       -0.00 [-0.04, 0.04] above 0 in 1 of 4
+limited  weighs minus weighs_no_handback      0.09 [0.02, 0.16] above 0 in 3 of 4
+limited  weighs minus weighs_or_waits        -0.04 [-0.10, 0.02] above 0 in 1 of 4
+limited  weighs minus fixed_price_0.08       -0.03 [-0.08, 0.05] above 0 in 1 of 4
+limited  weighs minus fixed_price_0.20       -0.02 [-0.13, 0.08] above 0 in 2 of 4
+limited  weighs minus one_law                 0.25 [0.06, 0.43] above 0 in 4 of 4
+limited  weighs minus told                   -0.31 [-0.37, -0.23] above 0 in 0 of 4
+limited  weighs_or_waits minus outside_rule   0.01 [-0.04, 0.05] above 0 in 2 of 4
+limited  weighs_or_waits minus fixed_price_0.20   0.02 [-0.07, 0.08] above 0 in 3 of 4
+limited  one_law minus random                -0.14 [-0.33, 0.05] above 0 in 2 of 4
+limited  one_law minus turns                 -0.12 [-0.29, 0.05] above 0 in 1 of 4
