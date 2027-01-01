@@ -1,0 +1,60 @@
+
+score
+arm            random  told  old_formula  mood  0.03  0.06   0.1  0.15   0.2   0.3
+room life                                                                         
+32.0 poor        0.00  0.87         0.07  0.14  0.24  0.20  0.12  0.18  0.22  0.22
+     rich        0.04  0.45         0.13  0.14  0.24  0.22  0.19  0.16  0.16  0.17
+     swinging    0.03  0.61         0.10  0.14  0.24  0.21  0.17  0.16  0.17  0.19
+inf  poor        0.26  0.94         0.44  0.54  0.50  0.54  0.54  0.52  0.44  0.44
+     rich        0.42  0.80         0.47  0.48  0.34  0.42  0.49  0.50  0.48  0.49
+     swinging    0.38  0.84         0.45  0.51  0.39  0.47  0.51  0.51  0.48  0.49
+
+noise
+arm            random  told  old_formula  mood  0.03  0.06   0.1  0.15   0.2   0.3
+room life                                                                         
+32.0 poor        0.78   0.0         0.64  0.57  0.45  0.52  0.59  0.52  0.48  0.48
+     rich        0.55   0.0         0.39  0.35  0.25  0.26  0.31  0.33  0.32  0.32
+     swinging    0.63   0.0         0.48  0.43  0.31  0.36  0.41  0.40  0.38  0.38
+inf  poor        0.78   0.0         0.59  0.47  0.41  0.46  0.47  0.48  0.47  0.47
+     rich        0.55   0.0         0.36  0.30  0.23  0.27  0.29  0.30  0.30  0.31
+     swinging    0.63   0.0         0.44  0.36  0.31  0.34  0.35  0.36  0.36  0.37
+
+hard
+arm            random  told  old_formula  mood  0.03  0.06   0.1  0.15   0.2   0.3
+room life                                                                         
+32.0 poor        0.22  1.00         0.36  0.43  0.55  0.48  0.41  0.48  0.52  0.52
+     rich        0.23  0.58         0.23  0.33  0.40  0.38  0.34  0.36  0.41  0.38
+     swinging    0.23  0.72         0.29  0.35  0.44  0.39  0.35  0.39  0.43  0.43
+inf  poor        0.22  1.00         0.41  0.53  0.59  0.54  0.53  0.52  0.53  0.53
+     rich        0.23  0.59         0.28  0.32  0.41  0.35  0.32  0.32  0.32  0.32
+     swinging    0.23  0.73         0.32  0.39  0.46  0.40  0.38  0.38  0.38  0.37
+
+mood
+arm            random  told  old_formula  mood  0.03  0.06   0.1  0.15   0.2   0.3
+room life                                                                         
+32.0 poor        0.04  0.15         0.03  0.06  0.07  0.06  0.06  0.06  0.06  0.06
+     rich        0.06  0.17         0.06  0.13  0.13  0.13  0.13  0.13  0.12  0.13
+     swinging    0.06  0.17         0.05  0.12  0.13  0.13  0.12  0.13  0.13  0.13
+inf  poor        0.05  0.15         0.05  0.05  0.06  0.05  0.05  0.05  0.05  0.05
+     rich        0.08  0.15         0.09  0.09  0.11  0.10  0.08  0.08  0.09  0.08
+     swinging    0.08  0.16         0.08  0.09  0.09  0.09  0.08  0.09  0.08  0.08
+
+Mean over the three kinds of life, paired by world, mean [95% interval]
+room 32.0: mood minus random           0.12 [0.11, 0.13] above 0 in 24 of 24
+room 32.0: mood minus old_formula      0.04 [0.04, 0.05] above 0 in 24 of 24
+room 32.0: mood minus told            -0.50 [-0.51, -0.49] above 0 in 0 of 24
+room 32.0: mood minus 0.03            -0.10 [-0.11, -0.09] above 0 in 0 of 24
+room 32.0: mood minus 0.06            -0.07 [-0.08, -0.06] above 0 in 0 of 24
+room 32.0: mood minus 0.1             -0.02 [-0.02, -0.01] above 0 in 3 of 24
+room 32.0: mood minus 0.15            -0.02 [-0.03, -0.01] above 0 in 6 of 24
+room 32.0: mood minus 0.2             -0.04 [-0.05, -0.03] above 0 in 1 of 24
+room 32.0: mood minus 0.3             -0.05 [-0.06, -0.04] above 0 in 0 of 24
+room inf: mood minus random            0.16 [0.13, 0.18] above 0 in 24 of 24
+room inf: mood minus old_formula       0.06 [0.04, 0.07] above 0 in 21 of 24
+room inf: mood minus told             -0.35 [-0.36, -0.33] above 0 in 0 of 24
+room inf: mood minus 0.03              0.10 [0.08, 0.11] above 0 in 24 of 24
+room inf: mood minus 0.06              0.03 [0.02, 0.05] above 0 in 19 of 24
+room inf: mood minus 0.1              -0.00 [-0.02, 0.01] above 0 in 8 of 24
+room inf: mood minus 0.15              0.00 [-0.01, 0.01] above 0 in 12 of 24
+room inf: mood minus 0.2               0.04 [0.03, 0.05] above 0 in 23 of 24
+room inf: mood minus 0.3               0.04 [0.03, 0.05] above 0 in 21 of 24
