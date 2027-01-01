@@ -28,3 +28,28 @@
 6. The twisted sheet never reaches full agreement. Some plain sheets do.
 
 One held-out run with no changes to core.py, kin.py, language.py or run.py. Seeds 2401–2404 repeat at half the time step (the life, not the early waves).
+
+## Results, seeds 2401–2424
+
+`python run.py results.csv 2401 2424` took 60 s. Full tables in summary.txt. An earlier attempt stopped before writing any output, because the folder was moved while it ran.
+
+| Before life began | Knows what it practised | New relative | Neighbours agree |
+|---|---:|---:|---:|
+| Given a shared left and right | 1.00 | 0.84 | 1.00 |
+| No waves | 0.84 | -0.04 | 0.51 |
+| 300 waves, opposites only | 0.76 | 0.15 | 0.51 |
+| 300 waves, talk with no shared event | 0.76 | 0.15 | 0.50 |
+| 30 waves, talk | 0.79 | 0.12 | 0.80 |
+| 100 waves, talk | 0.77 | 0.31 | 0.88 |
+| 300 waves, talk | 0.88 | 0.55 | 0.95 |
+| 1000 waves, talk | 0.97 | 0.78 | 0.99 |
+
+1. **A shared language can come from shared events.** Nobody is told a true left. Sites that describe the same passing wave to each other end up meaning the same thing by it, and only then does a pattern learned in one place work in another (1000 waves against none: 0.82 [0.74, 0.89], 24 of 24 worlds).
+2. **It takes something in common to talk about.** The same amount of talk about different events taught nothing useful.
+3. **Agreement must be nearly complete.** At 80% of neighbours agreeing, transfer was 0.12. A journey of eight sites breaks at the first misunderstanding.
+4. **Dialects form.** Regions first settle on opposite conventions. A new relative scored 0.76 in the main dialect and 0.27 when it crossed a border. In the few places speaking the other dialect, a mirror image was understood better (0.34, 15 cases) than a relative (0.01, 13 cases).
+5. **Some worlds cannot agree.** On the twisted sheet no run passed 0.961, under the limit of 0.969 that its shape sets. On the plain sheet 9 of 24 reached full agreement.
+
+Prediction 4 held only weakly. After 1000 waves the learned language was behind the given one by 0.06 [0.00, 0.14]. The others held. Half-step results on 2401–2404 agree.
+
+**Limits.** The two learning rules are supplied, and so is the message. The waves come from outside. The reader may recognise domains and walls from physics, where neighbours aligning is a familiar process. What is new here is only its use, as a condition for abstraction in this medium. E285 studied a twist of this kind in an earlier medium. Not independently reviewed.
