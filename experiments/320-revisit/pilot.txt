@@ -1,0 +1,176 @@
+                             whole life  learns A  learns B  C after season 1  C, first meeting  C, over season 3  A, on return  A, over season 4
+arm                                                                                                                                              
+whole                              0.79      0.84      0.73              0.40              0.13              0.91          0.71              0.88
+old                                0.77      0.79      0.66              0.38              0.18              0.86          0.66              0.83
+renew                              0.68      0.66      0.23              0.28              0.20              0.85          0.71              0.70
+old_renew                          0.64      0.36      0.34              0.16              0.13              0.78          0.66              0.58
+old_renew_never_met_A              0.77      0.71      0.73             -0.07              0.02              0.83          0.46              0.76
+never_met_A                        0.79      0.62      0.79             -0.15              0.03              0.85          0.66              0.86
+places                             0.83      1.00      0.86              0.00              0.00              0.97          0.00              0.19
+places_old_renew                   0.79      1.00      0.86              0.00              0.00              0.93          0.00              0.17
+places_renew                       0.83      1.00      0.86              0.00              0.00              0.97          0.00              0.19
+faint_whole                        0.65      0.86      0.04              0.35              0.32              0.67          0.66              0.72
+faint_old                          0.62      0.95      0.16              0.49              0.20              0.63          0.64              0.66
+faint_renew                        0.57      0.57      0.30              0.38              0.28              0.64          0.71              0.69
+faint_old_renew                    0.54      0.45      0.23              0.36              0.12              0.61          0.59              0.59
+faint_old_renew_never_met_A        0.59      0.45      0.45             -0.15             -0.04              0.61          0.62              0.60
+faint_never_met_A                  0.67      0.82      0.48             -0.20             -0.01              0.69          0.62              0.67
+faint_places                       0.27      0.57      0.43              0.00              0.00              0.03          0.34              0.37
+faint_places_old_renew             0.26      0.50      0.43              0.00              0.00              0.03          0.30              0.37
+faint_places_renew                 0.27      0.57      0.43              0.00              0.00              0.03          0.34              0.37
+
+Time spent
+                             real  noise  quiet
+arm                                            
+whole                        0.21   0.10   0.69
+old                          0.20   0.10   0.70
+renew                        0.20   0.10   0.70
+old_renew                    0.20   0.10   0.69
+old_renew_never_met_A        0.24   0.10   0.66
+never_met_A                  0.24   0.10   0.66
+places                       0.18   0.10   0.72
+places_old_renew             0.18   0.11   0.71
+places_renew                 0.18   0.10   0.72
+faint_whole                  0.18   0.10   0.72
+faint_old                    0.18   0.10   0.72
+faint_renew                  0.18   0.10   0.72
+faint_old_renew              0.18   0.10   0.72
+faint_old_renew_never_met_A  0.20   0.10   0.70
+faint_never_met_A            0.21   0.10   0.69
+faint_places                 0.13   0.10   0.77
+faint_places_old_renew       0.13   0.10   0.77
+faint_places_renew           0.13   0.10   0.77
+
+Paired by world, mean [95% interval]
+
+full marks: whole life
+   old minus whole                             -0.02 [-0.04, -0.00] above 0 in 1 of 8
+   renew minus whole                           -0.11 [-0.15, -0.08] above 0 in 0 of 8
+   old_renew minus whole                       -0.15 [-0.20, -0.09] above 0 in 0 of 8
+   old_renew minus renew                       -0.04 [-0.11, 0.04] above 0 in 3 of 8
+   old_renew minus old_renew_never_met_A       -0.13 [-0.18, -0.07] above 0 in 1 of 8
+   whole minus never_met_A                      0.00 [-0.02, 0.02] above 0 in 4 of 8
+   old_renew minus places                      -0.19 [-0.26, -0.12] above 0 in 0 of 8
+   old_renew minus places_old_renew            -0.15 [-0.22, -0.09] above 0 in 0 of 8
+   places_old_renew minus places               -0.04 [-0.06, -0.01] above 0 in 1 of 8
+
+full marks: C after season 1
+   old minus whole                             -0.02 [-0.12, 0.07] above 0 in 3 of 8
+   renew minus whole                           -0.12 [-0.29, 0.07] above 0 in 2 of 8
+   old_renew minus whole                       -0.24 [-0.35, -0.15] above 0 in 0 of 8
+   old_renew minus renew                       -0.12 [-0.27, 0.00] above 0 in 1 of 8
+   old_renew minus old_renew_never_met_A        0.23 [0.06, 0.41] above 0 in 6 of 8
+   whole minus never_met_A                      0.55 [0.38, 0.72] above 0 in 8 of 8
+   old_renew minus places                       0.16 [0.02, 0.32] above 0 in 5 of 8
+   old_renew minus places_old_renew             0.16 [0.02, 0.32] above 0 in 5 of 8
+   places_old_renew minus places                0.00 [0.00, 0.00] above 0 in 0 of 8
+
+full marks: C, first meeting
+   old minus whole                              0.04 [-0.07, 0.18] above 0 in 3 of 8
+   renew minus whole                            0.06 [-0.11, 0.22] above 0 in 4 of 8
+   old_renew minus whole                        0.00 [-0.14, 0.20] above 0 in 1 of 8
+   old_renew minus renew                       -0.06 [-0.25, 0.12] above 0 in 2 of 8
+   old_renew minus old_renew_never_met_A        0.12 [-0.05, 0.29] above 0 in 4 of 8
+   whole minus never_met_A                      0.11 [-0.02, 0.25] above 0 in 4 of 8
+   old_renew minus places                       0.13 [0.00, 0.29] above 0 in 5 of 8
+   old_renew minus places_old_renew             0.13 [0.00, 0.29] above 0 in 5 of 8
+   places_old_renew minus places                0.00 [0.00, 0.00] above 0 in 0 of 8
+
+full marks: C, over season 3
+   old minus whole                             -0.05 [-0.07, -0.03] above 0 in 0 of 8
+   renew minus whole                           -0.05 [-0.13, 0.00] above 0 in 2 of 8
+   old_renew minus whole                       -0.12 [-0.19, -0.06] above 0 in 1 of 8
+   old_renew minus renew                       -0.07 [-0.16, 0.01] above 0 in 2 of 8
+   old_renew minus old_renew_never_met_A       -0.05 [-0.13, 0.03] above 0 in 4 of 8
+   whole minus never_met_A                      0.06 [0.01, 0.10] above 0 in 6 of 8
+   old_renew minus places                      -0.19 [-0.24, -0.13] above 0 in 0 of 8
+   old_renew minus places_old_renew            -0.15 [-0.22, -0.09] above 0 in 1 of 8
+   places_old_renew minus places               -0.03 [-0.07, 0.01] above 0 in 3 of 8
+
+full marks: A, on return
+   old minus whole                             -0.05 [-0.12, 0.00] above 0 in 0 of 8
+   renew minus whole                            0.00 [0.00, 0.00] above 0 in 0 of 8
+   old_renew minus whole                       -0.05 [-0.11, -0.02] above 0 in 0 of 8
+   old_renew minus renew                       -0.05 [-0.11, -0.02] above 0 in 0 of 8
+   old_renew minus old_renew_never_met_A        0.20 [0.00, 0.55] above 0 in 2 of 8
+   whole minus never_met_A                      0.05 [0.02, 0.11] above 0 in 3 of 8
+   old_renew minus places                       0.66 [0.45, 0.82] above 0 in 8 of 8
+   old_renew minus places_old_renew             0.66 [0.45, 0.82] above 0 in 8 of 8
+   places_old_renew minus places                0.00 [0.00, 0.00] above 0 in 0 of 8
+
+full marks: A, over season 4
+   old minus whole                             -0.05 [-0.10, -0.01] above 0 in 1 of 8
+   renew minus whole                           -0.18 [-0.26, -0.10] above 0 in 0 of 8
+   old_renew minus whole                       -0.30 [-0.38, -0.23] above 0 in 0 of 8
+   old_renew minus renew                       -0.12 [-0.26, 0.00] above 0 in 1 of 8
+   old_renew minus old_renew_never_met_A       -0.18 [-0.29, -0.09] above 0 in 0 of 8
+   whole minus never_met_A                      0.02 [-0.01, 0.05] above 0 in 5 of 8
+   old_renew minus places                       0.38 [0.16, 0.57] above 0 in 7 of 8
+   old_renew minus places_old_renew             0.41 [0.25, 0.55] above 0 in 8 of 8
+   places_old_renew minus places               -0.02 [-0.13, 0.07] above 0 in 5 of 8
+
+faint marks: whole life
+   old minus whole                             -0.03 [-0.07, 0.00] above 0 in 1 of 8
+   renew minus whole                           -0.08 [-0.13, -0.03] above 0 in 1 of 8
+   old_renew minus whole                       -0.11 [-0.14, -0.07] above 0 in 0 of 8
+   old_renew minus renew                       -0.03 [-0.09, 0.01] above 0 in 3 of 8
+   old_renew minus old_renew_never_met_A       -0.05 [-0.09, -0.00] above 0 in 1 of 8
+   whole minus never_met_A                     -0.02 [-0.04, -0.00] above 0 in 2 of 8
+   old_renew minus places                       0.27 [0.20, 0.34] above 0 in 8 of 8
+   old_renew minus places_old_renew             0.28 [0.22, 0.34] above 0 in 8 of 8
+   places_old_renew minus places               -0.00 [-0.02, 0.01] above 0 in 3 of 8
+
+faint marks: C after season 1
+   old minus whole                              0.14 [-0.05, 0.34] above 0 in 4 of 8
+   renew minus whole                            0.03 [-0.14, 0.22] above 0 in 3 of 8
+   old_renew minus whole                        0.01 [-0.21, 0.21] above 0 in 4 of 8
+   old_renew minus renew                       -0.02 [-0.14, 0.12] above 0 in 3 of 8
+   old_renew minus old_renew_never_met_A        0.51 [0.29, 0.71] above 0 in 7 of 8
+   whole minus never_met_A                      0.54 [0.37, 0.71] above 0 in 8 of 8
+   old_renew minus places                       0.36 [0.14, 0.52] above 0 in 6 of 8
+   old_renew minus places_old_renew             0.36 [0.14, 0.52] above 0 in 6 of 8
+   places_old_renew minus places                0.00 [0.00, 0.00] above 0 in 0 of 8
+
+faint marks: C, first meeting
+   old minus whole                             -0.12 [-0.32, 0.04] above 0 in 1 of 8
+   renew minus whole                           -0.04 [-0.23, 0.14] above 0 in 4 of 8
+   old_renew minus whole                       -0.20 [-0.36, -0.04] above 0 in 1 of 8
+   old_renew minus renew                       -0.15 [-0.34, 0.02] above 0 in 2 of 8
+   old_renew minus old_renew_never_met_A        0.16 [-0.04, 0.41] above 0 in 4 of 8
+   whole minus never_met_A                      0.33 [0.12, 0.52] above 0 in 6 of 8
+   old_renew minus places                       0.12 [-0.02, 0.25] above 0 in 5 of 8
+   old_renew minus places_old_renew             0.12 [-0.02, 0.25] above 0 in 5 of 8
+   places_old_renew minus places                0.00 [0.00, 0.00] above 0 in 0 of 8
+
+faint marks: C, over season 3
+   old minus whole                             -0.04 [-0.14, 0.04] above 0 in 4 of 8
+   renew minus whole                           -0.04 [-0.13, 0.07] above 0 in 2 of 8
+   old_renew minus whole                       -0.06 [-0.16, 0.03] above 0 in 3 of 8
+   old_renew minus renew                       -0.03 [-0.13, 0.08] above 0 in 4 of 8
+   old_renew minus old_renew_never_met_A       -0.00 [-0.07, 0.08] above 0 in 3 of 8
+   whole minus never_met_A                     -0.02 [-0.10, 0.06] above 0 in 4 of 8
+   old_renew minus places                       0.58 [0.49, 0.67] above 0 in 8 of 8
+   old_renew minus places_old_renew             0.58 [0.49, 0.67] above 0 in 8 of 8
+   places_old_renew minus places               -0.00 [-0.02, 0.01] above 0 in 4 of 8
+
+faint marks: A, on return
+   old minus whole                             -0.02 [-0.12, 0.11] above 0 in 2 of 8
+   renew minus whole                            0.05 [-0.07, 0.18] above 0 in 4 of 8
+   old_renew minus whole                       -0.07 [-0.27, 0.07] above 0 in 2 of 8
+   old_renew minus renew                       -0.12 [-0.25, -0.02] above 0 in 1 of 8
+   old_renew minus old_renew_never_met_A       -0.04 [-0.21, 0.11] above 0 in 2 of 8
+   whole minus never_met_A                      0.04 [-0.09, 0.16] above 0 in 3 of 8
+   old_renew minus places                       0.25 [0.11, 0.38] above 0 in 7 of 8
+   old_renew minus places_old_renew             0.29 [0.11, 0.46] above 0 in 6 of 8
+   places_old_renew minus places               -0.04 [-0.09, 0.04] above 0 in 1 of 8
+
+faint marks: A, over season 4
+   old minus whole                             -0.06 [-0.14, 0.01] above 0 in 3 of 8
+   renew minus whole                           -0.03 [-0.13, 0.07] above 0 in 5 of 8
+   old_renew minus whole                       -0.13 [-0.20, -0.05] above 0 in 1 of 8
+   old_renew minus renew                       -0.10 [-0.19, -0.02] above 0 in 2 of 8
+   old_renew minus old_renew_never_met_A       -0.01 [-0.10, 0.08] above 0 in 4 of 8
+   whole minus never_met_A                      0.05 [-0.05, 0.13] above 0 in 5 of 8
+   old_renew minus places                       0.22 [0.12, 0.32] above 0 in 8 of 8
+   old_renew minus places_old_renew             0.22 [0.12, 0.31] above 0 in 7 of 8
+   places_old_renew minus places               -0.00 [-0.04, 0.04] above 0 in 2 of 8

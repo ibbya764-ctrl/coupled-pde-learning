@@ -20,7 +20,12 @@ These are selected historical results. The protocols differ in grid, task, clock
 | [E306](experiments/306-serve/) | Releasing failed expectations removed about 8 false ones per pass and kept part of the old route. | Touch signal, timers and release rule were supplied. Without release, the old route returned sooner. |
 | [E312](experiments/312-its-own-time/) | Weighing what a moment is worth raised understanding from 0.50 to 0.63 when room was limited, and made no lasting difference when room was free. | The weighing is a supplied rule outside the sheet. |
 | [E313](experiments/313-own-choice/) | Sites competing for one pool of attention, using only their own records, matched the outside rule (0.69 against 0.68). Attention driven by habit alone fixed on noise. | The formula for pull was supplied. A well-chosen fixed price did as well as comparing alternatives. |
+| [E314](experiments/314-connections/) | One journey repeated 24 times gave no understanding of a relative (0.00). Six varied relatives gave 0.81, and one journey with quiet replay gave 0.82. | Depends on patterns being learned slowly. Replay of unrelated journeys invented connections. Limited room did not create connections. |
+| [E315](experiments/315-seasons/) | Hope learned from experience matched the best fixed setting when room was free (0.51). | It never beat it, and was worse when room was limited (0.14 against 0.24). Fourth design. |
+| [E316](experiments/316-language/) | Sites born with private ideas of left and right agreed on one by describing shared waves. A pattern then worked in new places (0.78 against -0.04). | The learning rules, message and waves were supplied. |
+| [E317](experiments/317-whole/) | In one life together, removing release, choice, language or dreams each hurt. | **Central test failed.** Living with A did not help C over its season. A medium with place memory only did better unless meetings left faint marks. |
+| [E319](experiments/319-fading/) | A's lesson faded under new experience and survived a season of dreams alone. A rival sharing A's beginning protected it. | Dreaming during a busy season did not protect it. |
 
-None of E301–313 has been independently reviewed.
+E318 and E320 are parked pilots without support for their idea. None of E301–320 has been independently reviewed.
 
 For E297–300 the raw [circuits](experiments/297-online/returns.csv), [new probes](experiments/297-online/fresh.csv), [reset controls](experiments/297-online/diversity.csv) and [paired comparisons](experiments/297-online/comparisons.txt) are included. Relative error of 100% is the error of a zero prediction. The paired seed is the unit of replication.
