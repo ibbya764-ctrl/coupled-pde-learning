@@ -1,0 +1,49 @@
+                              lesson  ready  false  stranger_false     A  patterns  places
+language way                                                                              
+learned  after season 1         0.28   3.50   1.56            2.38  0.70     10.84   13.16
+         as_E317                0.11   3.06   2.31            2.50  0.43     12.71   11.05
+         no_conflict            0.03   2.25   2.06            2.12  0.16     11.97   12.03
+         no_dreams             -0.05   0.25   0.62            0.62  0.34      7.63   16.37
+         no_squeeze            -0.05   4.62   5.00            4.00  0.11     27.30   23.56
+         no_noise               0.27   4.81   2.94            3.38  0.62     14.67    9.23
+         no_pattern_loss        0.18   4.06   2.81            3.12  0.43     13.94   10.06
+         patterns_held_still    0.12   1.00   0.12            0.62  0.30      6.51   17.49
+         dreams_only            0.36   4.81   2.31            3.38  0.46     14.01    9.99
+given    after season 1         0.38   4.88   2.19            3.25  0.64     11.20   12.72
+         as_E317                0.29   4.38   2.38            2.88  0.46     12.75   11.18
+         no_conflict            0.04   2.38   2.06            2.25  0.05     12.16   11.83
+         no_dreams              0.07   0.88   0.38            0.62  0.32      7.70   16.29
+         no_squeeze             0.12   5.38   4.50            4.38  0.34     24.25   24.24
+         no_noise               0.32   5.50   3.25            3.62  0.59     14.82    8.73
+         no_pattern_loss        0.29   5.12   3.12            3.50  0.41     14.30    9.70
+         patterns_held_still    0.17   1.38   0.19            0.50  0.21      6.56   17.44
+         dreams_only            0.46   6.00   2.75            3.75  0.50     14.23    9.77
+
+Both languages averaged within a world, then paired by world, mean [95% interval]
+lesson
+   as_E317 minus after season 1         -0.13 [-0.33, 0.08] above 0 in 2 of 8
+   no_conflict minus as_E317            -0.16 [-0.32, 0.00] above 0 in 1 of 8
+   no_dreams minus as_E317              -0.19 [-0.33, -0.05] above 0 in 1 of 8
+   no_squeeze minus as_E317             -0.16 [-0.29, 0.00] above 0 in 1 of 8
+   no_noise minus as_E317                0.10 [-0.08, 0.28] above 0 in 4 of 8
+   no_pattern_loss minus as_E317         0.04 [-0.09, 0.21] above 0 in 3 of 8
+   patterns_held_still minus as_E317    -0.05 [-0.13, 0.03] above 0 in 1 of 8
+   dreams_only minus as_E317             0.21 [0.03, 0.40] above 0 in 6 of 8
+A
+   as_E317 minus after season 1         -0.22 [-0.43, -0.00] above 0 in 1 of 8
+   no_conflict minus as_E317            -0.34 [-0.47, -0.22] above 0 in 0 of 8
+   no_dreams minus as_E317              -0.12 [-0.25, 0.02] above 0 in 2 of 8
+   no_squeeze minus as_E317             -0.22 [-0.38, -0.09] above 0 in 0 of 8
+   no_noise minus as_E317                0.16 [0.00, 0.32] above 0 in 6 of 8
+   no_pattern_loss minus as_E317        -0.03 [-0.12, 0.05] above 0 in 3 of 8
+   patterns_held_still minus as_E317    -0.19 [-0.35, -0.02] above 0 in 2 of 8
+   dreams_only minus as_E317             0.04 [-0.18, 0.22] above 0 in 5 of 8
+false
+   as_E317 minus after season 1          0.47 [-0.22, 1.06] above 0 in 5 of 8
+   no_conflict minus as_E317            -0.28 [-0.81, 0.25] above 0 in 2 of 8
+   no_dreams minus as_E317              -1.84 [-2.16, -1.50] above 0 in 0 of 8
+   no_squeeze minus as_E317              2.41 [0.84, 4.03] above 0 in 6 of 8
+   no_noise minus as_E317                0.75 [0.31, 1.19] above 0 in 5 of 8
+   no_pattern_loss minus as_E317         0.62 [0.25, 1.00] above 0 in 5 of 8
+   patterns_held_still minus as_E317    -2.19 [-2.44, -2.03] above 0 in 0 of 8
+   dreams_only minus as_E317             0.19 [-0.31, 0.81] above 0 in 3 of 8
