@@ -18,6 +18,8 @@ This copies the E301 sheet and adds two optional laws to medium.py.
 
 **Reading it.** At rates 0.5 and 1 the memory strengthened while the medium was alone, where the E301 law at rate 1 erased it. At rate 2 eight passes weakened from 0.99 to 0.84. Well-practised media hardly changed when the journey reversed, so this law also entrenches. Rate 4 diverged to NaN, and couplings left their allowed range (lean above 1). An unlived medium may strengthen arbitrary patterns in the same way, which has not been tested.
 
+**Known flaw.** This pilot inherits the E301 rule that also learns from sub-threshold jitter, which made forgetting depend on the time step (see the correction in ../301-alone/README.md). The changes while alone may be affected and must be repeated with firing-only learning.
+
 **Run.** `python pilot.py 0` to `3`, one habit rate each, output in pilot_habit.txt. Slow-layer settings were tried earlier and their output was not kept here.
 
 **Next.** Bound the update, add the missing controls, then add release through repeated local failure and compare with a single learning rate.
