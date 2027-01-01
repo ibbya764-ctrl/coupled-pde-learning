@@ -81,3 +81,4 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [322-relations](experiments/322-relations/README.md) | E322 – Lessons as relations |
 | [323-paths](experiments/323-paths/README.md) | E323 – Learning how to learn |
 | [324-links](experiments/324-links/README.md) | E324 – A lesson in the links, kept by the sheet's own stirring |
+| [325-openness](experiments/325-openness/README.md) | E325 – How much inner life can a learner afford? |

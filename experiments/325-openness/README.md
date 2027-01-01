@@ -27,3 +27,25 @@
 5. Listening makes the change cheaper without losing the gain. In problems 61–80, listens 1 beats waves_own 1 by a small margin (0.005 to 0.03).
 
 One held-out run, no changes to life.py or run.py.
+
+## Results, seeds 3101–3132
+
+`python run.py results.csv 3101 3132` took 41 s (stored compressed, `python report.py results.csv.gz`). Full tables in summary.txt. All five predictions held. Error on each new problem, links fading 0.5% a step:
+
+| Waves per problem | Settled, problems 41–60 | Just after the change, 61–70 | 71–80 | 101–120 |
+|---|---:|---:|---:|---:|
+| 0 | 0.622 | 0.906 | 0.732 | 0.623 |
+| 0.5 | 0.585 | 0.921 | 0.744 | 0.603 |
+| 1 | **0.583** | 0.927 | 0.759 | 0.621 |
+| 2 | 0.617 | 0.936 | 0.792 | 0.682 |
+| 4 | 0.685 | 0.954 | 0.847 | 0.763 |
+| 1, and it listens | **0.581** | 0.921 | 0.742 | 0.604 |
+
+1. **Some inner life helps, too much closes the sheet.** About one wave per real problem was best, and four did worse than none even in a world that never changed. The sheet then learns mostly from itself, so its early guesses count as evidence.
+2. **Inner life always made change harder.** Every amount was behind having none in the twenty problems after the walls moved. With four waves per problem the sheet was still well behind forty problems later.
+3. **Listening to its own surprise made change cheaper.** Going quiet inside while more surprised than usual gave back about half of that cost (0.011 of 0.024, and 0.013 of 0.023 with faster fading), and lost little or nothing when settled. The effect is small. It was larger for sheets that were too busy inside (0.026), though it did not rescue them.
+4. **Travelling matters, and most of the gain is strength.** Waves beat links that judge themselves by 0.070 [0.065, 0.074]. Links simply turned up equally came within 0.01 of waves. As in E324, inner activity mostly lets the sheet use what it has more firmly.
+
+With faster fading the best settled amount was still one wave, and two did nearly as well. What fades faster needs more upkeep.
+
+**Limits.** One wave changes links as much as one real problem, so "one per problem" depends on that choice of weight. The gains are a few hundredths on a scale where knowing nothing is 1. The listening rule and its 5% are supplied. The walls moved all at once, which is the easiest kind of change to notice. Not independently reviewed.
