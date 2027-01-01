@@ -1,5 +1,5 @@
 import pandas as pd,numpy as np,sys
-d=pd.read_csv(sys.argv[1]);O=list(d.arm.unique());B='whole' if 'whole' in O else O[0]
+d=pd.concat([pd.read_csv(f) for f in sys.argv[1:]]);O=list(d.arm.unique());B='whole' if 'whole' in O else O[0]
 def ci(v):
     v=np.asarray(v,float);i=np.random.default_rng(317).integers(len(v),size=(5000,len(v)))
     return f'{v.mean():6.2f} [{np.percentile(v[i].mean(1),2.5):.2f}, {np.percentile(v[i].mean(1),97.5):.2f}] above 0 in {(v>1e-9).sum()} of {len(v)}'
@@ -19,5 +19,6 @@ def block(base,others,cols):
     for c in cols:
         print(c)
         for a in others:print('   minus',a.ljust(22),ci(M[c][base]-M[c][a]))
+if 'whole' not in O:sys.exit()
 COLS=['whole life','C after season 1','C, first meeting','C, over season 3','A, over season 4']
 block('whole',[a for a in O if a!='whole' and not a.startswith('faint')],COLS);block('faint_whole',[a for a in O if a.startswith('faint') and a!='faint_whole'],COLS)
