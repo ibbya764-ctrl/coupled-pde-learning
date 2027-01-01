@@ -1,0 +1,21 @@
+import pandas as pd,numpy as np,sys
+d=pd.read_csv(sys.argv[1]);pd.set_option('display.width',200);A=list(d.arm.unique())
+def ci(v):
+    v=np.asarray(v,float);i=np.random.default_rng(326).integers(len(v),size=(5000,len(v)));return f'{v.mean():6.3f} [{np.percentile(v[i].mean(1),2.5):.3f}, {np.percentile(v[i].mean(1),97.5):.3f}] above 0 in {(v>0).sum()} of {len(v)}'
+def V(a,h,s,lo,hi):return d[(d.arm==a)&(d.history==h)&(d.season==s)&d.k.between(lo,hi)].groupby('seed').e.mean().sort_index().to_numpy()
+print('Error on a new problem after 32 touches on 256 places')
+c=d[d.season==3].assign(stage=lambda x:pd.cut(x.k,[0,1,5,10,20,40],labels=['1','2-5','6-10','11-20','21-40']));print('\nSeason 3, C');print(c.groupby(['arm','history','stage'],observed=True,sort=False).e.mean().unstack().round(3).to_string())
+print('\nWhole seasons');print(d.groupby(['arm','history','season'],sort=False).e.mean().unstack().round(3).to_string())
+print('\nPaired by world, mean [95% interval]\n\nDid living with A help with C? First ten problems of C. Never met A (O, B, C) minus met A (A, B, C)')
+for a in A:print('  ',a.ljust(10),ci(V(a,'OBCA',3,1,10)-V(a,'ABCA',3,1,10)))
+print('\nThe same with no conflict in between. O, B, C minus A, A, C')
+for a in A:print('  ',a.ljust(10),ci(V(a,'OBCA',3,1,10)-V(a,'AACA',3,1,10)))
+print('\nAfter A, B: first ten problems of C, each minus kept_A')
+for a in A[:-1]:print('  ',a.ljust(10),ci(V(a,'ABCA',3,1,10)-V('kept_A','ABCA',3,1,10)))
+print('\nAfter A, B: first ten problems of C, law minus each')
+for a in('links','recent','laws','album','recalled'):print('  ',a.ljust(10),ci(V('law','ABCA',3,1,10)-V(a,'ABCA',3,1,10)))
+print('\nSeason 1, links minus law'.ljust(14),ci(V('links','ABCA',1,1,40)-V('law','ABCA',1,1,40)))
+print('A again, first ten problems. Never met A minus met A')
+for a in A:print('  ',a.ljust(10),ci(V(a,'OBCA',4,1,10)-V(a,'ABCA',4,1,10)))
+print('\nNo conflict: how much of the gain is a lesson, and not merely fewer leftover links? The gain of each minus the gain of links')
+for a in A[1:]:print('  ',a.ljust(10),ci(V(a,'OBCA',3,1,10)-V(a,'AACA',3,1,10)-V('links','OBCA',3,1,10)+V('links','AACA',3,1,10)))

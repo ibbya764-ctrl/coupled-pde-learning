@@ -1,18 +1,18 @@
 # Current handoff
 
-**Branches, stacked in this order, all draft.** claude/e301-inner-life, e305-practice, e306-serve, e308-elsewhere (pilot only), e312-its-own-time, e313-own-choice, e314-connections, e315-seasons, e316-language, e317-whole, e319-fading (with the E318 pilot), e320-revisit (pilot), e321-blind-spot, e322-relations, e323-paths, e324-links, e325-openness (with these records).
+**Branches, stacked in this order, all draft.** claude/e301-inner-life, e305-practice, e306-serve, e308-elsewhere (pilot only), e312-its-own-time, e313-own-choice, e314-connections, e315-seasons, e316-language, e317-whole, e319-fading (with the E318 pilot), e320-revisit (pilot), e321-blind-spot, e322-relations, e323-paths, e324-links, e325-openness, e326-method (with these records).
 
 **Direction agreed with the owner.** Lessons that are part of the medium, learning how it learns, depth as slowness, and lessons passed as relations (ideas 7 to 10 in VISION.md).
 
-**Last completed study.** E325. Run `python run.py out.csv 3101 3132`, then `python report.py out.csv` in experiments/325-openness. E314 to E320 and E324 to E325 need numba.
+**Last completed study.** E326. Run `python run.py out.csv 3201 3232`, then `python report.py out.csv` in experiments/326-method. E314 to E320 and E324 to E326 need numba.
 
-**Checked.** Parts of E314 to E317, E319 and E321 to E325 were rerun from committed code and matched exactly.
+**Checked.** Parts of E314 to E317, E319 and E321 to E326 were rerun from committed code and matched exactly.
 
-**Open objections.** The joining test still fails as of E317 and has not been repeated with the lesson in the links. E321 to E325 are separate small models, and nothing in them acts or chooses. In E324 and E325 most of the gain from inner activity comes from stronger links. Learning rules, fields, wave types and ways of telling are supplied. Nobody has independently checked E301–325.
+**Open objections.** The joining test failed in E317 and again in E326, where a conflict blends the lesson away and a stored copy is not found in time. E321 to E326 are separate small models, and nothing in them acts or chooses. In E324 and E325 most of the gain from inner activity comes from stronger links. Learning rules, fields, wave types and ways of telling are supplied. Nobody has independently checked E301–326.
 
 **Next concrete test.** Proposal 1 at the top of ROADMAP.md, after the owner has read it. Nothing has been built for it.
 
-**Seeds.** Held-out used: 1501–1524, 1701–1716, 1801–1816, 2001–2024, 2101–2124, 2201–2232, 2301–2324, 2401–2424, 2501–2524, 2601–2632, 2701–2748, 2801–2832, 2901–2924, 3001–3024, 3101–3132. Calibration: 1601–1612.
+**Seeds.** Held-out used: 1501–1524, 1701–1716, 1801–1816, 2001–2024, 2101–2124, 2201–2232, 2301–2324, 2401–2424, 2501–2524, 2601–2632, 2701–2748, 2801–2832, 2901–2924, 3001–3024, 3101–3132, 3201–3232. Calibration: 1601–1612.
 
 ---
 

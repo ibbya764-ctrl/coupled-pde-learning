@@ -1,0 +1,104 @@
+Error on a new problem after 32 touches on 256 places
+
+Season 3, C
+stage                 1    2-5   6-10  11-20  21-40
+arm      history                                   
+links    ABCA     0.755  0.779  0.738  0.746  0.730
+         OBCA     0.762  0.786  0.745  0.752  0.735
+         AACA     0.744  0.757  0.717  0.730  0.716
+law      ABCA     0.770  0.785  0.737  0.737  0.718
+         OBCA     0.767  0.785  0.739  0.737  0.717
+         AACA     0.715  0.727  0.695  0.712  0.705
+recent   ABCA     0.770  0.782  0.727  0.725  0.709
+         OBCA     0.770  0.781  0.727  0.725  0.709
+         AACA     0.715  0.726  0.695  0.713  0.705
+laws     ABCA     0.770  0.783  0.731  0.730  0.714
+         OBCA     0.768  0.783  0.733  0.729  0.714
+         AACA     0.716  0.727  0.695  0.713  0.705
+album    ABCA     0.772  0.777  0.726  0.728  0.713
+         OBCA     0.769  0.782  0.733  0.731  0.713
+         AACA     0.715  0.727  0.697  0.713  0.705
+recalled ABCA     0.772  0.778  0.727  0.734  0.716
+         OBCA     0.771  0.784  0.739  0.738  0.717
+         AACA     0.712  0.723  0.692  0.708  0.699
+kept_A   ABCA     0.726  0.739  0.705  0.715  0.705
+         OBCA     0.746  0.769  0.735  0.746  0.736
+         AACA     0.720  0.725  0.694  0.706  0.698
+
+Whole seasons
+season                1      2      3      4
+arm      history                            
+links    ABCA     0.826  0.773  0.741  0.723
+         OBCA     0.822  0.763  0.746  0.730
+         AACA     0.826  0.751  0.724  0.704
+law      ABCA     0.717  0.732  0.733  0.719
+         OBCA     0.729  0.723  0.733  0.716
+         AACA     0.717  0.711  0.708  0.711
+recent   ABCA     0.718  0.728  0.724  0.710
+         OBCA     0.730  0.721  0.724  0.711
+         AACA     0.718  0.709  0.708  0.707
+laws     ABCA     0.717  0.730  0.728  0.716
+         OBCA     0.729  0.723  0.729  0.715
+         AACA     0.717  0.711  0.708  0.710
+album    ABCA     0.718  0.733  0.726  0.712
+         OBCA     0.730  0.727  0.728  0.713
+         AACA     0.718  0.709  0.708  0.706
+recalled ABCA     0.718  0.730  0.730  0.712
+         OBCA     0.730  0.725  0.733  0.713
+         AACA     0.718  0.704  0.703  0.698
+kept_A   ABCA     0.717  0.732  0.712  0.706
+         OBCA     0.729  0.723  0.742  0.741
+         AACA     0.717  0.709  0.703  0.699
+
+Paired by world, mean [95% interval]
+
+Did living with A help with C? First ten problems of C. Never met A (O, B, C) minus met A (A, B, C)
+   links       0.007 [0.005, 0.009] above 0 in 29 of 32
+   law         0.001 [-0.000, 0.002] above 0 in 14 of 32
+   recent     -0.001 [-0.001, 0.000] above 0 in 10 of 32
+   laws        0.001 [-0.000, 0.002] above 0 in 16 of 32
+   album       0.006 [0.003, 0.009] above 0 in 23 of 32
+   recalled    0.008 [0.005, 0.011] above 0 in 26 of 32
+   kept_A      0.029 [0.025, 0.034] above 0 in 32 of 32
+
+The same with no conflict in between. O, B, C minus A, A, C
+   links       0.027 [0.023, 0.032] above 0 in 31 of 32
+   law         0.050 [0.044, 0.057] above 0 in 32 of 32
+   recent      0.043 [0.037, 0.050] above 0 in 32 of 32
+   laws        0.046 [0.040, 0.052] above 0 in 32 of 32
+   album       0.046 [0.040, 0.052] above 0 in 32 of 32
+   recalled    0.054 [0.047, 0.060] above 0 in 32 of 32
+   kept_A      0.041 [0.035, 0.047] above 0 in 32 of 32
+
+After A, B: first ten problems of C, each minus kept_A
+   links       0.035 [0.031, 0.040] above 0 in 32 of 32
+   law         0.039 [0.034, 0.044] above 0 in 32 of 32
+   recent      0.032 [0.027, 0.037] above 0 in 32 of 32
+   laws        0.035 [0.029, 0.040] above 0 in 32 of 32
+   album       0.030 [0.025, 0.034] above 0 in 32 of 32
+   recalled    0.031 [0.027, 0.035] above 0 in 32 of 32
+
+After A, B: first ten problems of C, law minus each
+   links       0.003 [0.001, 0.006] above 0 in 20 of 32
+   recent      0.006 [0.004, 0.008] above 0 in 30 of 32
+   laws        0.004 [0.002, 0.006] above 0 in 27 of 32
+   album       0.009 [0.006, 0.011] above 0 in 27 of 32
+   recalled    0.008 [0.004, 0.011] above 0 in 28 of 32
+
+Season 1, links minus law  0.108 [0.104, 0.113] above 0 in 32 of 32
+A again, first ten problems. Never met A minus met A
+   links       0.008 [0.007, 0.009] above 0 in 32 of 32
+   law        -0.003 [-0.004, -0.002] above 0 in 4 of 32
+   recent      0.001 [0.000, 0.001] above 0 in 25 of 32
+   laws       -0.001 [-0.001, 0.000] above 0 in 11 of 32
+   album       0.001 [-0.000, 0.002] above 0 in 17 of 32
+   recalled    0.001 [-0.001, 0.003] above 0 in 17 of 32
+   kept_A      0.034 [0.028, 0.041] above 0 in 31 of 32
+
+No conflict: how much of the gain is a lesson, and not merely fewer leftover links? The gain of each minus the gain of links
+   law         0.023 [0.018, 0.028] above 0 in 31 of 32
+   recent      0.016 [0.012, 0.021] above 0 in 30 of 32
+   laws        0.019 [0.014, 0.024] above 0 in 30 of 32
+   album       0.018 [0.014, 0.023] above 0 in 31 of 32
+   recalled    0.026 [0.022, 0.031] above 0 in 32 of 32
+   kept_A      0.014 [0.009, 0.019] above 0 in 26 of 32

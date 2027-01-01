@@ -1,0 +1,20 @@
+First ten problems of C. Gain from having met A (never met A minus met A), and error after meeting A
+   as run               law          0.001 [-0.001, 0.002]  error 0.753
+   as run               album        0.005 [0.001, 0.008]  error 0.744
+   as run               recalled     0.008 [0.004, 0.012]  error 0.745
+   as run               album_told   0.025 [0.017, 0.033]  error 0.723
+   as run               kept_A       0.029 [0.022, 0.035]  error 0.714
+   all places touched   law          0.008 [0.004, 0.013]  error 0.699
+   all places touched   recalled     0.010 [0.004, 0.017]  error 0.7
+   all places touched   kept_A       0.021 [0.012, 0.031]  error 0.68
+   milder style (2.5)   law         -0.000 [-0.002, 0.002]  error 0.742
+   milder style (2.5)   recalled     0.003 [-0.000, 0.007]  error 0.74
+   milder style (2.5)   kept_A       0.014 [0.009, 0.020]  error 0.723
+   one layout a season  law          0.000 [-0.002, 0.002]  error 0.757
+   one layout a season  recalled     0.011 [0.006, 0.017]  error 0.751
+   one layout a season  kept_A       0.018 [0.011, 0.025]  error 0.732
+   copies every 10      law          0.001 [-0.001, 0.002]  error 0.753
+   copies every 10      recalled     0.009 [0.003, 0.015]  error 0.744
+   copies every 10      kept_A       0.029 [0.022, 0.035]  error 0.714
+after A, B: recalled minus album_told  0.022 [0.015, 0.028]
+after A, B: album_told minus kept_A     0.009 [0.004, 0.015]
