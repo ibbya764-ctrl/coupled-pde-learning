@@ -1,0 +1,37 @@
+Scores are (prepared - false)/7.
+what             known  relative  mirrored  pairs right  neighbours agree
+arm                                                                      
+given             1.00      0.83     -0.11         1.00              1.00
+private           0.83     -0.04     -0.02         0.34              0.51
+pairs_only        0.71      0.14      0.10         1.00              0.51
+no_shared_event   0.76      0.18      0.14         1.00              0.50
+waves_10          0.84      0.04      0.07         0.79              0.67
+waves_30          0.73      0.16      0.15         0.96              0.79
+waves_100         0.73      0.27      0.11         0.99              0.87
+waves_300         0.81      0.46     -0.02         1.00              0.93
+waves_1000        0.99      0.83     -0.11         1.00              0.99
+
+Paired by world, mean [95% interval]
+new relative: waves_1000 minus private             0.86 [0.84, 0.89] above 0 in 4 of 4
+new relative: waves_1000 minus pairs_only          0.68 [0.54, 0.88] above 0 in 4 of 4
+new relative: waves_1000 minus no_shared_event     0.65 [0.51, 0.78] above 0 in 4 of 4
+new relative: waves_1000 minus waves_30            0.67 [0.61, 0.71] above 0 in 4 of 4
+new relative: waves_1000 minus given               0.00 [0.00, 0.00] above 0 in 0 of 4
+
+New journeys after 300 or 1000 waves, by dialect of the place
+                                        mean  size
+what     where                                    
+mirrored across a border                0.04    15
+         other dialect                  0.57     1
+         same dialect as most practice -0.09    80
+relative across a border                0.14    21
+         other dialect                  0.00     1
+         same dialect as most practice  0.80    74
+
+Neighbours that agree, by sheet. A twist leaves at least one border of 16 links, so at most 0.969
+                 mean    max  share of worlds fully agreed
+arm     waves                                             
+plain   100.0   0.867  0.891                           0.0
+        1000.0  0.994  1.000                           0.5
+twisted 100.0   0.871  0.910                           0.0
+        1000.0  0.946  0.953                           0.0
