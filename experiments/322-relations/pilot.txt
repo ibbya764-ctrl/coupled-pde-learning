@@ -1,0 +1,94 @@
+Forecast error in domains 9 to 16. Rows are worlds, by what their domains share.
+
+First meeting with a domain
+arm          scratch  values  steps  proportions  rule   all  earned  told
+kind                                                                      
+values          0.89    0.36   0.50         0.61  0.89  0.37    0.35  0.31
+steps           1.01    0.86   0.56         0.65  0.97  0.60    0.55  0.52
+proportions     1.08    1.07   0.71         0.70  1.08  0.68    0.65  0.64
+rule            1.37    1.46   1.27         1.08  0.89  1.02    0.97  0.89
+nothing         0.97    1.19   1.05         1.05  1.00  1.12    1.03   NaN
+mixed           1.08    0.97   0.77         0.76  0.75  0.72    0.70  0.63
+bent            0.94    1.00   0.63         0.71  0.97  0.69    0.65   NaN
+
+All four meetings
+arm          scratch  values  steps  proportions  rule   all  earned  told
+kind                                                                      
+values          0.36    0.18   0.25         0.28  0.36  0.19    0.18  0.17
+steps           0.39    0.37   0.26         0.29  0.39  0.28    0.26  0.25
+proportions     0.41    0.44   0.31         0.31  0.43  0.32    0.30  0.29
+rule            0.49    0.56   0.49         0.42  0.36  0.41    0.38  0.35
+nothing         0.38    0.48   0.44         0.43  0.41  0.48    0.42   NaN
+mixed           0.41    0.40   0.33         0.33  0.31  0.32    0.30  0.28
+bent            0.38    0.43   0.30         0.33  0.41  0.32    0.31   NaN
+
+Earned trust in each kind of lesson
+             trust_values  trust_steps  trust_proportions  trust_rule
+kind                                                                 
+values                2.9         -0.5               -1.9        -4.0
+steps                -2.8          0.8               -1.3        -4.0
+proportions          -3.8         -1.3               -0.6        -3.9
+rule                 -3.9         -3.7               -2.6        -1.1
+nothing              -4.0         -4.0               -4.0        -4.0
+mixed                -2.7         -1.8               -1.8        -1.3
+bent                 -3.3         -0.4               -2.5        -3.9
+
+First meeting, paired by world, mean [95% interval]. Above 0 means earned is better.
+   values: scratch minus earned            0.54 [0.44, 0.65] above 0 in 8 of 8
+   values: values minus earned             0.01 [-0.00, 0.03] above 0 in 5 of 8
+   values: steps minus earned              0.15 [0.10, 0.21] above 0 in 8 of 8
+   values: proportions minus earned        0.25 [0.19, 0.33] above 0 in 8 of 8
+   values: rule minus earned               0.53 [0.44, 0.65] above 0 in 8 of 8
+   values: all minus earned                0.02 [0.00, 0.04] above 0 in 7 of 8
+   values: told minus earned              -0.04 [-0.08, 0.02] above 0 in 1 of 8
+   steps: scratch minus earned             0.47 [0.34, 0.58] above 0 in 8 of 8
+   steps: values minus earned              0.31 [0.23, 0.40] above 0 in 8 of 8
+   steps: steps minus earned               0.02 [0.01, 0.03] above 0 in 7 of 8
+   steps: proportions minus earned         0.10 [0.08, 0.13] above 0 in 8 of 8
+   steps: rule minus earned                0.42 [0.32, 0.52] above 0 in 8 of 8
+   steps: all minus earned                 0.05 [0.02, 0.09] above 0 in 8 of 8
+   steps: told minus earned               -0.03 [-0.04, -0.01] above 0 in 1 of 8
+   proportions: scratch minus earned       0.43 [0.37, 0.50] above 0 in 8 of 8
+   proportions: values minus earned        0.42 [0.33, 0.51] above 0 in 8 of 8
+   proportions: steps minus earned         0.06 [0.02, 0.10] above 0 in 6 of 8
+   proportions: proportions minus earned   0.05 [0.01, 0.09] above 0 in 6 of 8
+   proportions: rule minus earned          0.43 [0.35, 0.52] above 0 in 8 of 8
+   proportions: all minus earned           0.03 [0.00, 0.06] above 0 in 6 of 8
+   proportions: told minus earned         -0.01 [-0.04, 0.01] above 0 in 2 of 8
+   rule: scratch minus earned              0.41 [0.31, 0.50] above 0 in 8 of 8
+   rule: values minus earned               0.49 [0.37, 0.64] above 0 in 8 of 8
+   rule: steps minus earned                0.30 [0.19, 0.41] above 0 in 8 of 8
+   rule: proportions minus earned          0.11 [0.03, 0.19] above 0 in 7 of 8
+   rule: rule minus earned                -0.07 [-0.15, -0.00] above 0 in 3 of 8
+   rule: all minus earned                  0.05 [-0.01, 0.11] above 0 in 6 of 8
+   rule: told minus earned                -0.08 [-0.15, -0.01] above 0 in 1 of 8
+   nothing: scratch minus earned          -0.07 [-0.09, -0.04] above 0 in 0 of 8
+   nothing: values minus earned            0.15 [0.10, 0.21] above 0 in 8 of 8
+   nothing: steps minus earned             0.02 [-0.00, 0.04] above 0 in 7 of 8
+   nothing: proportions minus earned       0.01 [-0.01, 0.04] above 0 in 4 of 8
+   nothing: rule minus earned             -0.04 [-0.06, -0.01] above 0 in 1 of 8
+   nothing: all minus earned               0.08 [0.04, 0.12] above 0 in 7 of 8
+   mixed: scratch minus earned             0.38 [0.29, 0.47] above 0 in 8 of 8
+   mixed: values minus earned              0.28 [0.20, 0.34] above 0 in 8 of 8
+   mixed: steps minus earned               0.08 [0.03, 0.13] above 0 in 7 of 8
+   mixed: proportions minus earned         0.07 [0.00, 0.13] above 0 in 6 of 8
+   mixed: rule minus earned                0.05 [0.02, 0.10] above 0 in 7 of 8
+   mixed: all minus earned                 0.02 [-0.02, 0.07] above 0 in 6 of 8
+   mixed: told minus earned               -0.06 [-0.12, -0.00] above 0 in 3 of 8
+   bent: scratch minus earned              0.28 [0.20, 0.37] above 0 in 8 of 8
+   bent: values minus earned               0.35 [0.24, 0.47] above 0 in 8 of 8
+   bent: steps minus earned               -0.02 [-0.04, -0.01] above 0 in 1 of 8
+   bent: proportions minus earned          0.05 [0.01, 0.10] above 0 in 5 of 8
+   bent: rule minus earned                 0.32 [0.22, 0.41] above 0 in 8 of 8
+   bent: all minus earned                  0.03 [0.02, 0.05] above 0 in 8 of 8
+
+Worst kind of world for each arm (first meeting, error above told)
+arm
+scratch        0.58
+values         0.57
+steps          0.38
+proportions    0.29
+rule           0.57
+all            0.13
+earned         0.08
+told           0.00

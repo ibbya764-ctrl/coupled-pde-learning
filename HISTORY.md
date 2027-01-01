@@ -78,3 +78,4 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [319-fading](experiments/319-fading/README.md) | E319 – What makes a lesson fade |
 | [320-revisit](experiments/320-revisit/README.md) | E320 – Going back in quiet time (pilot, parked) |
 | [321-blind-spot](experiments/321-blind-spot/README.md) | E321 – Can a medium find a fault in itself? |
+| [322-relations](experiments/322-relations/README.md) | E322 – Lessons as relations |
