@@ -60,10 +60,11 @@ Each of these is a job that a system organising itself would do on its own. A st
 | Say who is joined to whom (four neighbours each) | E324 | ours |
 | Say how touches settle and how neighbours even out | E324 | ours |
 | Choose what a place reads from around it | E326 | ours |
-| Choose the eleven signs that call a lesson back | E327 | to be handed back in E329 |
-| Provide a fixed number of slots for lessons | E328 | to be handed back in E329 |
-| Say when something is new enough for a new lesson | E326 | to be handed back in E329 |
-| Set how strongly habit carries over | E327 | to be handed back in E329 |
+| Choose the eleven signs that call a lesson back | E327 | handed back in E329 |
+| Provide a fixed number of slots for lessons | E328 | handed back in E329 |
+| Say when something is new enough for a new lesson | E326 | handed back in E329 |
+| Set how strongly habit carries over | E327 | in part. How far each way may shift is learned, how fast is ours |
+| Say that a place keeps a trace of how its law shaped its expectation | E329 | ours |
 | Say how two lessons combine | E217 | to be handed back in E330 |
 | Say where to look, and when to rest | E317 | ours since E321 |
 | Make the worlds, and decide what counts as an error | always | ours |

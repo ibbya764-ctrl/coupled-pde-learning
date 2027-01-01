@@ -35,3 +35,38 @@ Each place also keeps a *trace*: how its expectation would differ now, had its l
 7. Three ways stand out in at least 24 of 32 sheets. With eyes shut, more of the sheet's change is drift or turn than quick's, by more than 0.2. After thirty stretches with the new kind, a fourth way stands out in at least 20 of 32.
 
 One held-out run, with no changes to world.py, medium.py, run.py or watch.py.
+
+## Results, seeds 3501–3532
+
+`python run.py results16.csv 3501 3532 16` and the same with `8` took 748 and 720 s with other work running, and `python watch.py watch.csv 3501 3532` some minutes more. Tables in summary.txt (`python report.py results16.csv.gz results8.csv.gz watch.csv`). All predictions held. Two worlds rerun from committed code matched exactly.
+
+Error at moments 5 to 15 after an unannounced switch, 16 touches. Lower is better, and told is the floor.
+
+| | no past (quick) minus sheet | Share of the distance from quick to told that is closed | Same, 8 touches |
+|---|---:|---:|---:|
+| usual | 0.036 [0.033, 0.039] | 45% [42, 50] | 31% [26, 36] |
+| **three together, never met** | **0.029 [0.026, 0.033]**, 32 of 32 worlds | **34% [30, 38]** | 24% [20, 28] |
+| one backwards | 0.009 [0.000, 0.018] | 9% [0, 17] | −5% [−12, 2] |
+| faster than ever | 0.047 [0.043, 0.051] | 39% [35, 42] | 24% [19, 28] |
+| a new kind | −0.043 [−0.052, −0.034] | −49% [−61, −38] | −18% [−24, −12] |
+
+1. **Having lived helps with a mixture it has never met.** The plan asked for a quarter of the distance, and it closed a third. The gain is modest in size: errors of about 0.58 against 0.61, where told reaches 0.53.
+2. **It is what it knows that helps.** The same knowledge turned at random made things worse than no past at all (−55%).
+3. **Its past gets in the way of something truly new.** With a new kind of change it did worse than a sheet with no past in 30 of 32 worlds, for about fifteen moments. After that it was ahead. This is the cost of a habit, and nothing here releases it sooner.
+4. **Places working with their neighbours did as well as one estimate for the whole sheet**, within 0.006 on every test. That also means this is no better than an ordinary method.
+
+**Just watching.** Nobody scored these, and the count and the match are made from outside.
+- Three ways of changing stood out in all 32 sheets, and there were three. Turned so that each way rests as often as it can, they matched the real kinds better than a random turn does (0.89 against 0.78). Sheets without a working slow part gave laws that matched as well, so the kinds are there to be found in the quick laws. The slow part keeps them.
+- With nothing coming in, 93% of the change in the sheet's own stirrings was drift or turning, against 67% without a past. Its stirrings also ran all three kinds at once more often.
+- After thirty more stretches in which the new kind took part, a fourth way stood out in 28 of 32. The new kind became easier (0.080) and the old three together a little harder (0.021, worse in 26 of 32). Room for the new was paid for by the old.
+
+**Checks.** `robust.py`, run afterwards on twelve of the same worlds with one law for the sheet.
+- *It must have lived mixtures.* **A sheet that had only ever met one kind at a time did worse on all three together than a sheet with no past (−23%).** So it stretches what it has practised. It does not put together things it has only met apart.
+- Without the trace the gain fell to 9%. With a slower shift it fell to 10%.
+- With 4 touches it closed 12%, and with 32 touches 41%. Twice the life gave little more.
+
+**Jobs handed back.** The eleven signs, the slots for lessons and the threshold for a new one are gone. Nothing took their place, because the sheet no longer keeps lessons in a list. The strength of habit is handed back in part: how far each way may shift is learned, and how fast is still ours. New jobs taken on: the trace, and how fast a law may shift.
+
+**Limits.** The whole world changes in the same way everywhere, so one law for all is the right answer here, and sharing between places is supplied. The three kinds are smooth and simple, and a place reads exactly what is needed to express them. Estimating a state and its law together, and learning a prior over laws, are known methods. Not independently reviewed.
+
+`window/` holds a page for watching a sheet live (`node window/check.js` compares its sums with medium.py). It is for looking and is no evidence.

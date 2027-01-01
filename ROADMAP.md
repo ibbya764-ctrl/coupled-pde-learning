@@ -12,7 +12,9 @@
 4. **One whole life.** Stirring by itself, quiet time, limited room and time, and choosing where to look all come back, and A, B, C, A is repeated. *It works when* the whole does something the parts cannot.
 5. **Out of the toy world.** Real moving pictures and sound, next to ordinary methods. *It works when* it is useful for something, or we can say clearly why not.
 
-**Next.** E329, a world that moves. Then a page where the owner can watch the sheet. Then E330, eyes shut. Then stop and choose between several things moving at once and the same law somewhere else.
+**Done.** E329, a world that moves, met its condition: a past closed 34% of the distance on a mixture never met, where the plan asked for 25%. It slows the sheet when something truly new arrives, and it only works if life already held mixtures. The page for watching is in experiments/329-moving/window.
+
+**Next.** E330, eyes shut. Then stop and choose between several things moving at once and the same law somewhere else.
 
 Learning how long to trust a habit, a harder world and an independent review (proposals 2 to 4 below) stay open. The first two are taken up inside E329.
 

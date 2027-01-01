@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Window on the sheet</title>
+<meta name="claude:search" content="A live simulation of a sheet of 256 places that learns how a moving pattern of arrows changes. You see the world, a sheet that has lived and a sheet with no past side by side, change how the world moves, brush its arrows, shut the sheets' eyes and let them daydream. Three coloured wind-map panels with a line of how wrong each picture is. An interactive explainer.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#14171a);--ink:light-dark(#16191c,#eef1f2);--soft:light-dark(#59626a,#a9b3ba);--line:light-dark(#d3d9dd,#353c42);--field:light-dark(#eceff0,#22272b);--dart:light-dark(#16191c,#f6f8f8);--lived:light-dark(#c4105f,#ff6ba6);--none:light-dark(#737d85,#8c979f);--shade:light-dark(#e6eaec,#262c31)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Overpass,system-ui,sans-serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:24px max(16px,3vw) 56px}
+h1{font-size:clamp(30px,4vw,42px);line-height:1.05;font-weight:800;margin:0 0 6px}h2{font-size:20px;line-height:1.2;font-weight:800;margin:0 0 4px}p{margin:0 0 12px;max-width:68ch}.soft{color:var(--soft)}
+#three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:18px 0 16px}figure{margin:0}figcaption{font-weight:600;line-height:1.25;margin-bottom:6px;display:flex;justify-content:space-between;gap:8px;align-items:end}figcaption b{font-weight:800;font-variant-numeric:tabular-nums}
+.pane{display:block;width:100%;aspect-ratio:1;border-radius:6px;background:var(--field)}#world{cursor:grab;touch-action:none}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+button,select{font:600 16px/1 Overpass,system-ui,sans-serif;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer}button:hover{background:var(--shade)}button[aria-pressed=true]{background:var(--ink);color:var(--bg)}:focus-visible{outline:3px solid var(--lived);outline-offset:2px}
+#say{min-height:3em;margin:0 0 18px;font-size:17px}
+#low{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px 40px;border-top:1.5px solid var(--ink);padding-top:22px}
+.kind{display:grid;grid-template-columns:118px minmax(0,1fr);gap:4px 12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}.kind label{font-weight:600;line-height:1.2}.kind small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+input[type=range]{width:100%;height:32px;margin:0;accent-color:var(--ink);cursor:pointer}
+.read{position:relative;height:30px;margin:0 8px;background:linear-gradient(var(--line),var(--line)) center/100% 1px no-repeat,linear-gradient(var(--line),var(--line)) center/1px 100% no-repeat}.read i{position:absolute;top:50%;width:14px;height:14px;margin:-7px;border-radius:50%;box-shadow:0 0 0 2px var(--bg)}.read .l{background:var(--lived)}.read .n{background:var(--none)}
+.key{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:15px;margin:8px 0 0}.key i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-inline-end:6px}
+#plot{display:block;width:100%;height:250px}#plot text{font:14px Overpass,system-ui,sans-serif;fill:var(--soft)}#tip{min-height:1.5em;font-variant-numeric:tabular-nums;font-size:15px}
+#about{margin-top:30px;border-top:1.5px solid var(--ink);padding-top:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 40px}
+@media(max-width:820px){#low,#about{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){#three{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px}#three figure:first-child{grid-column:1/-1;max-width:330px;width:100%;margin:auto}figcaption{font-size:15px}button{padding:0 12px}.kind{grid-template-columns:96px minmax(0,1fr)}}
+</style></head><body><main>
+<h1>Window on the sheet</h1>
+<p>Each panel is the same 256 places. The colour and the arrow say which way the wind blows there. The sheets never see the world whole. They feel only the few places ringed in white, and fill in the rest.</p>
+<div id="three">
+<figure><figcaption><span>The world<br><span class="soft">drag to push it</span></span></figcaption><canvas id="world" class="pane" role="img" aria-label="The world, a field of arrows. Drag across it to push the arrows"></canvas></figure>
+<figure><figcaption><span>A sheet that has lived<br><span class="soft">what it expects</span></span><b id="el"></b></figcaption><canvas id="lived" class="pane" role="img" aria-label="What the sheet with a past expects"></canvas></figure>
+<figure><figcaption><span>A sheet with no past<br><span class="soft">what it expects</span></span><b id="en"></b></figcaption><canvas id="none" class="pane" role="img" aria-label="What the sheet without a past expects"></canvas></figure>
+</div>
+<div class="bar" role="group" aria-label="Eyes"><button id="open" aria-pressed="true">Eyes open</button><button id="shut" aria-pressed="false">Eyes shut</button><button id="dream" aria-pressed="false">Daydream</button><span style="flex:1"></span><button id="pause">Pause</button><button id="step">One moment</button><label class="soft" for="speed">Speed</label><select id="speed"><option value="600">Slow</option><option value="250" selected>Normal</option><option value="90">Fast</option></select><label class="soft" for="feel">Touches</label><select id="feel"><option>4</option><option>8</option><option selected>16</option><option>32</option></select></div>
+<p id="say" aria-live="polite"></p>
+<div id="low">
+<section><h2>How the world is changing</h2><p class="soft">Move a slider to change the world. The dots show what each sheet takes the change to be.</p>
+<div id="kinds"></div>
+<div class="key"><span><i style="background:var(--lived)"></i>has lived</span><span><i style="background:var(--none)"></i>no past</span></div>
+<div class="bar" style="margin-top:14px"><button id="usual">As in its life</button><button id="three_">All three at once</button><button id="back">Backwards</button><button id="new">A new kind</button><button id="self" aria-pressed="true">Change by itself</button></div></section>
+<section><h2>How wrong each picture is</h2><p class="soft">0 is perfect, and 1 is knowing nothing. An upright line marks a change in the world. Grey bands are moments with eyes shut.</p><svg id="plot" role="img" aria-label="Error of both sheets over the last 160 moments"></svg><div id="tip" class="soft"></div><div class="bar" style="margin-top:8px"><button id="again">Start over</button></div></section>
+</div>
+<div id="about">
+<section><h2>What to try</h2><p>Press <b>All three at once</b>. Neither sheet has met that mixture. See which one settles on it first.</p><p>Wait until the pink dots sit near the sliders, then press <b>Eyes shut</b>. The picture goes on moving with nothing coming in. It stays right for a while, then drifts away from the world and fades.</p><p>Press <b>A new kind</b>. Here a past gets in the way, and the sheet that has lived is often the slower one.</p><p>In <b>Daydream</b> nothing comes in, and random places stir. Watch whether the lived sheet's stirrings drift and turn the way its world did.</p></section>
+<section><h2>What you are looking at</h2><p>The sheet runs its law of change ahead, compares with what it feels, and adjusts. The first sheet has lived through 45 stretches of drifting and turning. It kept how those changes differed from each other, and nothing else. The second runs the same rule without that.</p><p>To run quickly here, all places share one law. In the study every place keeps its own. The dots are read off from outside, and the sheets never see them. What you see on any one run is luck as well as learning, so this page is for looking and proves nothing.</p></section>
+</div></main>
+<script src="state.js"></script><script src="engine.js"></script>
+<script>{
+const $=i=>document.getElementById(i),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const KIND=[['Drift sideways','places each moment'],['Drift up or down','places each moment'],['Turning','arrows turn where they are'],['Splitting','never met in its life']];
+const HUE=[[0,[244,114,48]],[90,[242,190,40]],[180,[40,150,200]],[270,[120,84,200]],[360,[244,114,48]]];
+let v,c,lived,none,mode,at,t,log,left,auto=true,run=true,last=0,was;
+$('kinds').innerHTML=KIND.map(([a,b],i)=>`<div class="kind"><label for="k${i}">${a}<small>${b}</small></label><div><input type="range" id="k${i}" min="-1" max="1" step="0.02"><div class="read"><i class="n" id="n${i}"></i><i class="l" id="l${i}"></i></div></div></div>`).join('');
+const mix=()=>{const o=[0,0,0,0],on=some(M).filter(x=>x<3).slice(0,1+(Math.random()<.5));for(const k of on)o[k]=.18+.42*Math.random();return o};
+function law(n,who){c=n;n.forEach((x,i)=>$('k'+i).value=x);log.length&&(log[log.length-1].turn=true);left=40+Math.random()*40|0;if(who)hold()}
+function hold(){auto=false;$('self').setAttribute('aria-pressed',false)}
+function begin(){v=pattern();lived=new Sheet(LIFE,true);none=new Sheet(LIFE,false);mode='open';at=[];t=0;log=[];law(mix());eyes('open');for(let i=0;i<30;i++)moment();keep();draw(1)}
+function eyes(m){if(mode==='dream'&&m!=='dream'){lived.wake();none.wake()}else if(mode==='shut'&&m==='open'&&shutFor()>10){lived.tr.fill(0);none.tr.fill(0)}mode=m;for(const k of['open','shut','dream'])$(k).setAttribute('aria-pressed',k===m);tell()}
+const shutFor=()=>{let n=0;while(n<log.length&&log[log.length-1-n].m!=='open')n++;return n};
+function tell(){const n=shutFor();$('say').textContent=mode==='open'?`Eyes open. Each sheet feels ${$('feel').value} of 256 places a moment, a little blurred.`:mode==='shut'?`Eyes shut for ${n} moment${n===1?'':'s'}. Nothing comes in. Each sheet runs the change it last believed in.`:'Daydreaming. The world goes on unseen. Random places stir, and the law wanders in the ways each sheet knows.'}
+function keep(){was=[v.slice(),lived.m.slice(),none.m.slice()]}
+function moment(){
+  if(auto&&--left<0)law(mix());
+  const u=move(v,c),p=pattern();for(let i=0;i<2*M;i++)v[i]=FRESH*u[i]+Math.sqrt(1-FRESH*FRESH)*p[i];let a,b;
+  if(mode==='open'){at=some(+$('feel').value);const z=new Float64Array(2*at.length);at.forEach((q,i)=>{z[2*i]=v[2*q]+NOISE*gauss();z[2*i+1]=v[2*q+1]+NOISE*gauss()});a=lived.live(v,at,z);b=none.live(v,at,z)}
+  else{at=[];if(mode==='shut'){a=lived.shut(v);b=none.shut(v)}else{lived.dream();none.dream();a=b=NaN}}
+  t++;log.push({t,a,b,m:mode});if(log.length>160)log.shift()}
+const css=n=>{const e=document.createElement('i');e.style.color=`var(${n})`;document.body.append(e);const r=getComputedStyle(e).color;e.remove();return r},rgb=s=>s.match(/[\d.]+/g).slice(0,3).map(Number);
+let ink={};const paint=()=>{ink={field:rgb(css('--field')),dart:css('--dart')}};paint();
+new MutationObserver(()=>{paint();draw(1)}).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme']});matchMedia('(prefers-color-scheme:dark)').addEventListener('change',()=>{paint();draw(1)});
+const small=document.createElement('canvas');small.width=small.height=18;const sx=small.getContext('2d'),img=sx.createImageData(18,18);
+function field(el,m,o,f,rings){
+  const s=Math.round(el.clientWidth*Math.min(2,devicePixelRatio||1));if(!s)return;if(el.width!==s)el.width=el.height=s;const g=el.getContext('2d'),q=s/N,val=i=>o[i]+(m[i]-o[i])*f;
+  for(let y=0;y<18;y++)for(let x=0;x<18;x++){const p=wrap(y-1)*N+wrap(x-1),a=val(2*p),b=val(2*p+1),k=Math.min(1,Math.hypot(a,b)/1.9);let d=(Math.atan2(-b,a)*180/Math.PI+360)%360,j=0;while(HUE[j+1][0]<d)j++;const e=(d-HUE[j][0])/90,i=4*(y*18+x);for(let h=0;h<3;h++)img.data[i+h]=ink.field[h]*(1-k)+k*(HUE[j][1][h]*(1-e)+HUE[j+1][1][h]*e);img.data[i+3]=255}
+  sx.putImageData(img,0,0);g.imageSmoothingEnabled=true;g.imageSmoothingQuality='high';g.drawImage(small,-q,-q,18*q,18*q);
+  g.beginPath();for(let p=0;p<M;p++){let a=val(2*p),b=val(2*p+1);const r=Math.hypot(a,b);if(r<.12)continue;const k=Math.min(1,r/1.7)*q*.44/r;a*=k;b*=k;const X=((p&15)+.5)*q,Y=((p>>4)+.5)*q;g.moveTo(X-a,Y-b);g.lineTo(X+a,Y+b);g.moveTo(X+a-.55*a-.38*b,Y+b-.55*b+.38*a);g.lineTo(X+a,Y+b);g.lineTo(X+a-.55*a+.38*b,Y+b-.55*b-.38*a)}
+  g.strokeStyle=ink.dart;g.lineWidth=Math.max(1,q*.075);g.lineJoin='round';g.stroke();
+  if(rings.length){g.beginPath();for(const p of rings){const X=((p&15)+.5)*q,Y=((p>>4)+.5)*q;g.moveTo(X+q*.56,Y);g.arc(X,Y,q*.56,0,7)}g.strokeStyle='#16191c';g.lineWidth=q*.24;g.stroke();g.strokeStyle='#fff';g.lineWidth=q*.13;g.stroke()}}
+function draw(f){field($('world'),v,was[0],f,at);field($('lived'),lived.m,was[1],f,at);field($('none'),none.m,was[2],f,at)}
+const say=x=>Number.isFinite(x)?x.toFixed(2):'',mean=k=>{const r=log.slice(-5).map(x=>x[k]).filter(Number.isFinite);return r.length?r.reduce((x,y)=>x+y,0)/r.length:NaN};
+function numbers(){
+  $('el').textContent=mode==='dream'?'':say(mean('a'));$('en').textContent=mode==='dream'?'':say(mean('b'));tell();const a=lived.reading(),b=none.reading(),put=x=>50+50*Math.max(-1,Math.min(1,x))+'%';
+  for(let i=0;i<4;i++){$('l'+i).style.left=put(a[i]);$('n'+i).style.left=put(b[i])}plot()}
+let hov=null;
+function plot(){const s=$('plot'),W=s.clientWidth,H=250,l=30,r=78,top=8,bot=24,X=i=>l+(W-l-r)*i/159,Y=e=>top+(H-top-bot)*(1-Math.min(e,1.3)/1.3),n=log.length,off=160-n;let h='';
+  log.forEach((x,i)=>{if(x.m!=='open')h+=`<rect x="${X(i+off-.5)}" y="${top}" width="${X(1)-X(0)+.5}" height="${H-top-bot}" fill="var(--shade)"/>`});
+  for(const e of[0,.5,1])h+=`<line x1="${l}" x2="${W-r}" y1="${Y(e)}" y2="${Y(e)}" stroke="var(--line)"/><text x="${l-6}" y="${Y(e)+5}" text-anchor="end">${e}</text>`;
+  log.forEach((x,i)=>{if(x.turn)h+=`<line x1="${X(i+off+.5)}" x2="${X(i+off+.5)}" y1="${top}" y2="${H-bot}" stroke="var(--ink)" stroke-dasharray="2 3"/>`});
+  const way=k=>{let d='',up=true;log.forEach((x,i)=>{if(Number.isFinite(x[k])){d+=(up?'M':'L')+X(i+off).toFixed(1)+' '+Y(x[k]).toFixed(1);up=false}else up=true});return d};
+  h+=`<path d="${way('b')}" fill="none" stroke="var(--none)" stroke-width="2" stroke-linejoin="round"/><path d="${way('a')}" fill="none" stroke="var(--lived)" stroke-width="2" stroke-linejoin="round"/>`;
+  const z=log[n-1];if(z&&Number.isFinite(z.a)){let p=Y(z.a),q=Y(z.b);if(Math.abs(p-q)<16){const m=(p+q)/2,u=p<=q?-8:8;p=m+u;q=m-u}h+=`<text x="${W-r+8}" y="${p+5}" style="fill:var(--ink);font-weight:600">has lived</text><text x="${W-r+8}" y="${q+5}">no past</text>`}
+  h+=`<text x="${l}" y="${H-4}">160 moments ago</text><text x="${W-r}" y="${H-4}" text-anchor="end">now</text>`;
+  if(hov!=null){const i=Math.round((hov-l)/(W-l-r)*159)-off,x=log[i];if(x){h+=`<line x1="${X(i+off)}" x2="${X(i+off)}" y1="${top}" y2="${H-bot}" stroke="var(--ink)"/>`;$('tip').textContent=`${n-1-i} moments ago: has lived ${say(x.a)||'dreaming'}, no past ${say(x.b)||'dreaming'}`}}else $('tip').textContent='';
+  s.innerHTML=h}
+$('plot').addEventListener('pointermove',e=>{hov=e.clientX-$('plot').getBoundingClientRect().left;plot()});$('plot').addEventListener('pointerleave',()=>{hov=null;plot()});
+function tick(){keep();moment();numbers()}
+function frame(now){const gap=+$('speed').value;if(run&&now-last>=gap){last=now;tick();draw(calm?1:0)}else if(run&&!calm)draw(Math.min(1,(now-last)/gap));requestAnimationFrame(frame)}
+for(const k of['open','shut','dream'])$(k).onclick=()=>eyes(k);
+$('pause').onclick=()=>{run=!run;$('pause').textContent=run?'Pause':'Go on';draw(1)};$('step').onclick=()=>{if(run)$('pause').click();tick();draw(1)};$('again').onclick=()=>{begin();numbers()};$('feel').onchange=tell;
+$('usual').onclick=()=>law(mix(),1);$('three_').onclick=()=>law([0,0,0].map(()=>.3+.3*Math.random()).concat(0),1);$('back').onclick=()=>{const o=[0,0,0,0];o[Math.random()*3|0]=-.3-.3*Math.random();law(o,1)};$('new').onclick=()=>law([0,0,0,.3+.3*Math.random()],1);
+$('self').onclick=()=>{auto=!auto;$('self').setAttribute('aria-pressed',auto)};
+KIND.forEach((_,i)=>{$('k'+i).oninput=()=>{c=[0,1,2,3].map(k=>+$('k'+k).value);hold()};$('k'+i).onchange=()=>{log.length&&(log[log.length-1].turn=true)}});
+let hand=null;const W_=$('world');W_.onpointerdown=e=>{hand=[e.clientX,e.clientY];W_.setPointerCapture(e.pointerId)};W_.onpointerup=W_.onpointercancel=()=>{hand=null};
+W_.onpointermove=e=>{if(!hand)return;const b=W_.getBoundingClientRect(),q=b.width/N,dx=(e.clientX-hand[0])/q,dy=(e.clientY-hand[1])/q,x=(e.clientX-b.left)/q-.5,y=(e.clientY-b.top)/q-.5;hand=[e.clientX,e.clientY];
+  for(let p=0;p<M;p++){const A=Math.abs((p&15)-x),B=Math.abs((p>>4)-y),r=Math.min(A,N-A)**2+Math.min(B,N-B)**2,g=Math.exp(-r/5)*.9;v[2*p]+=g*dx;v[2*p+1]+=g*dy;const a=Math.hypot(v[2*p],v[2*p+1]);if(a>3){v[2*p]*=3/a;v[2*p+1]*=3/a}}was[0]=v.slice();if(!run)draw(1)};
+const size=new ResizeObserver(()=>{draw(1);plot()});begin();numbers();size.observe($('three'));size.observe($('plot'));requestAnimationFrame(frame);
+}</script></body></html>
