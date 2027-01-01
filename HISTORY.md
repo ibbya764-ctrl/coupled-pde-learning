@@ -74,3 +74,5 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [315-seasons](experiments/315-seasons/README.md) | E315 – When comparing alternatives is worth it |
 | [316-language](experiments/316-language/README.md) | E316 – Agreeing on left and right |
 | [317-whole](experiments/317-whole/README.md) | E317 – Everything together in one life |
+| [318-room](experiments/318-room/README.md) | E318 – What should keep its space? (pilot, parked) |
+| [319-fading](experiments/319-fading/README.md) | E319 – What makes a lesson fade |
