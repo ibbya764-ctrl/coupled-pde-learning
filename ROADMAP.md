@@ -8,7 +8,7 @@
 
 1. **A world that moves.** The sheet works out for itself how many kinds of change there are. First the whole sheet changes alike, later several things move differently at once. *It works when* its past makes it clearly quicker with a mixture it has never met, with nobody announcing anything.
 2. **Eyes shut.** It runs changes forward with nothing coming in, together or one after another. *It works when* its picture, fixed before the world answers, beats that of a sheet without its past.
-3. **The same law somewhere else.** One level up, the sheet would see only how changes follow each other: there and back, swinging, twice as fast. At that level it should not matter whether they came from touch or sound. *It works when* a pattern lived in one sense makes it quicker in another, and it rarely sees patterns that are not there. Not yet tested in any form.
+3. **The same law somewhere else.** One level up, the sheet would see only how changes follow each other: there and back, swinging, twice as fast. At that level it should not matter whether they came from touch or sound. *It works when* a pattern lived in one sense makes it quicker in another, and it rarely sees patterns that are not there. Met in E333, with a language we supplied.
 4. **One whole life.** Stirring by itself, quiet time, limited room and time, and choosing where to look all come back, and A, B, C, A is repeated. *It works when* the whole does something the parts cannot.
 5. **Out of the toy world.** Real moving pictures and sound, next to ordinary methods. *It works when* it is useful for something, or we can say clearly why not.
 
@@ -20,7 +20,13 @@
 
 **Done.** E332, several things moving at once. This is the first world where the sheet of places beats one estimate for the whole sheet. It copes with two things without seeing that there are two. Finding the thing and its border is the largest gain still open.
 
-**Now.** E333, the same law somewhere else. The small check held, so it gets a full study. After it the owner and I look at the three results before one whole life.
+**Done.** E333, the same law somewhere else, met its condition. A pattern lived in wind helps in sound as much as one lived in sound, and it rarely sees patterns that are not there. But we gave it the common language.
+
+**Now.** The owner and I look at E331 to E333 together before one whole life. What is open, largest first:
+
+1. **Finding things.** In E332 knowing what moves as one would be worth about five times what the sheet gains now.
+2. **Finding the common language.** In E333 relations were ours. The sheet should come to them by itself.
+3. **One whole life**, with the parts that worked joined: two speeds, dreams, trust, two widths, a level above.
 
 Learning how long to trust a habit, a harder world and an independent review (proposals 2 to 4 below) stay open. The first two are taken up inside E329.
 

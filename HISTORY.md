@@ -89,3 +89,4 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [330-eyes-shut](experiments/330-eyes-shut/README.md) | E330 – Eyes shut: two changes imagined in order |
 | [331-letting-go](experiments/331-letting-go/README.md) | E331 – Letting go |
 | [332-things](experiments/332-things/README.md) | E332 – Several things moving at once |
+| [333-elsewhere](experiments/333-elsewhere/README.md) | E333 – The same law somewhere else |
