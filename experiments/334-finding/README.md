@@ -42,3 +42,50 @@ World, touches and lives are those of E332, 32 touches. All of this is known in 
 8. What is covered matters little: wiping it costs less than 0.012.
 
 One held-out run, with no changes to world.py, medium.py, trust.py, finding.py or run.py.
+
+## Results, seeds 4001–4032
+
+`python run.py results.csv 4001 4032` took 858 s. Tables in summary.txt. Two worlds rerun from committed code matched exactly.
+
+Error at moments 5 to 15 (16 to 45).
+
+| | apart | alike | new | none |
+|---|---:|---:|---:|---:|
+| sheet (E332) | 0.677 (0.666) | 0.590 (0.560) | 0.677 (0.656) | 0.493 (0.455) |
+| sheet and two laws | 0.675 (0.662) | 0.587 (0.557) | 0.672 (0.646) | 0.492 (0.455) |
+| sheet and shape stays | 0.663 (0.646) | 0.587 (0.558) | 0.663 (0.632) | 0.490 (0.455) |
+| **sheet and guesses** | **0.649 (0.629)** | **0.582 (0.556)** | **0.659 (0.633)** | **0.488 (0.455)** |
+| guesses alone | 0.658 (0.635) | 0.593 (0.572) | 0.671 (0.647) | 0.504 (0.478) |
+| border told | 0.533 (0.523) | 0.519 (0.506) | 0.569 (0.536) | 0.479 (0.471) |
+| told | 0.492 (0.490) | 0.473 (0.472) | 0.513 (0.503) | |
+
+| Prediction | Result |
+|---|---|
+| 1. Apart: beats the sheet of E332 by more than 0.02, later 0.03 | Held: 0.028 [0.022, 0.034] and 0.038 [0.032, 0.043], in 28 and 32 of 32 worlds |
+| 2. Beats sheet and shape stays by more than 0.004, later 0.01 | Held: 0.014 [0.007, 0.020] and 0.017 [0.011, 0.023]. But see below |
+| 3. More than 75 in 100 on the right side, 12 above chance | Held: 80 against 61 |
+| 4. Wiping the shape costs more than 0.005 | Held: 0.010 [0.002, 0.017] |
+| 5. No harm where there is no thing | Held: 0.005 better |
+| 6. Alike: 0.002 to 0.015 better | Held: 0.008 |
+| 7. Closes 10 to 35 in 100 of the distance to border told | Held: 19, and 26 later |
+| 8. Wiping what is covered costs less than 0.012 | Held: 0.004 |
+
+**Asked after the result** (robust.py, 16 of the same worlds). "Shape stays" was one guess and the main arm four, so prediction 2 could not say which of the two helped. Joined to the sheet, at 5 to 15 and later:
+
+| | Error | Right side |
+|---|---:|---:|
+| four guesses, travelling | 0.663, 0.636 | 0.79 |
+| four guesses, staying (best fading) | 0.672, 0.648 | 0.74 |
+| one guess, travelling | 0.675, 0.651 | 0.72 |
+| one guess, staying | 0.674, 0.649 | 0.72 |
+| four, travelling, the worst never replaced | 0.667, 0.640 | 0.78 |
+
+1. **The sheet finds the thing, roughly.** Nobody says there is one. 80 places in 100 end on the right side, where a shape from another world gives 61. In two thirds of the tests it is above 80, and in about one in twelve it has not found it.
+2. **It takes both: a shape that travels, and several guesses.** One travelling shape was no better than one that stays, because a wrong guess confirms itself. Replacing the worst guess added little, and may add nothing.
+3. Its last idea of the shape helps, but not much. Wiped, it finds the thing again within a few moments.
+4. Remembering what is covered hardly mattered.
+5. **Most of the gain is still open.** Places near the border are costly: with everything else told, a shape 90 in 100 right still gave 0.60, where the true border gives 0.53 (pilots).
+
+**Jobs handed back.** Where the border is, in part. New jobs taken on: that there are two pictures and one shape, that a shape travels with its picture, and the number of guesses. That is a lot of structure from us, so "a thing forms by itself" would be too much to say. It finds *which* thing, not *that* there can be things.
+
+**Limits.** One thing at a time. About eight times the work of the sheet. Not independently reviewed.

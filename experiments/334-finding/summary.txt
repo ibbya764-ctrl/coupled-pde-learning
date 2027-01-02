@@ -1,0 +1,315 @@
+32 worlds
+
+error, moments 5 to 15
+                           apart  alike    new   none
+guesses                    0.658  0.593  0.671  0.504
+one law                    0.716  0.589  0.703  0.496
+wide                       0.702  0.587  0.693  0.492
+narrow                     0.681  0.631  0.687  0.530
+two laws                   0.697  0.596  0.685  0.506
+one guess                  0.676  0.598  0.684  0.511
+shape stays                0.679  0.606  0.674  0.510
+border told                0.533  0.519  0.569  0.479
+shape forgotten            0.668  0.594  0.685  0.494
+hidden forgotten           0.663  0.594  0.673  0.508
+told                       0.492  0.473  0.513    NaN
+sheet (E332)               0.677  0.590  0.677  0.493
+sheet and guesses          0.649  0.582  0.659  0.488
+sheet and two laws         0.675  0.587  0.672  0.492
+sheet and shape stays      0.663  0.587  0.663  0.490
+sheet and shape forgotten  0.658  0.584  0.667  0.484
+
+error, moments 16 to 45
+                           apart  alike    new   none
+guesses                    0.635  0.572  0.647  0.478
+one law                    0.713  0.568  0.697  0.470
+wide                       0.699  0.565  0.685  0.464
+narrow                     0.664  0.573  0.655  0.465
+two laws                   0.683  0.567  0.660  0.474
+one guess                  0.658  0.575  0.665  0.479
+shape stays                0.660  0.579  0.641  0.481
+border told                0.523  0.506  0.536  0.471
+shape forgotten            0.640  0.572  0.653  0.476
+hidden forgotten           0.636  0.573  0.650  0.479
+told                       0.490  0.472  0.503    NaN
+sheet (E332)               0.666  0.560  0.656  0.455
+sheet and guesses          0.629  0.556  0.633  0.455
+sheet and two laws         0.662  0.557  0.646  0.455
+sheet and shape stays      0.646  0.558  0.632  0.455
+sheet and shape forgotten  0.632  0.557  0.637  0.455
+
+share of places on the right side
+                 apart  alike    new  none
+guesses          0.800  0.749  0.774   NaN
+one guess        0.751  0.707  0.723   NaN
+shape stays      0.715  0.606  0.780   NaN
+shape forgotten  0.784  0.664  0.744   NaN
+
+the same against a shape from another world
+                 apart  alike    new  none
+guesses          0.613  0.606  0.607   NaN
+one guess        0.603  0.595  0.593   NaN
+shape stays      0.602  0.591  0.600   NaN
+shape forgotten  0.604  0.595  0.597   NaN
+
+Just watching, share on the right side in the four quarters of life [0.752, 0.777, 0.772, 0.787] , in the first ten moments after a switch [0.735, 0.766, 0.761, 0.777]
+
+each minus "guesses", moments 5 to 15
+  apart
+     one law               0.057 [0.045, 0.070] above 0 in 30 of 32
+     wide                  0.044 [0.031, 0.056] above 0 in 27 of 32
+     narrow                0.023 [0.011, 0.034] above 0 in 25 of 32
+     two laws              0.039 [0.025, 0.051] above 0 in 28 of 32
+     one guess             0.017 [0.007, 0.028] above 0 in 27 of 32
+     shape stays           0.021 [0.008, 0.032] above 0 in 26 of 32
+     border told          -0.126 [-0.139, -0.113] above 0 in 0 of 32
+     shape forgotten       0.010 [0.002, 0.017] above 0 in 26 of 32
+     hidden forgotten      0.004 [0.002, 0.007] above 0 in 24 of 32
+     told                 -0.167 [-0.181, -0.153] above 0 in 0 of 32
+     sheet (E332)          0.019 [0.007, 0.030] above 0 in 24 of 32
+     sheet and guesses    -0.009 [-0.015, -0.003] above 0 in 13 of 32
+     sheet and two laws    0.017 [0.004, 0.028] above 0 in 23 of 32
+     sheet and shape stays  0.005 [-0.007, 0.015] above 0 in 20 of 32
+     sheet and shape forgotten -0.001 [-0.010, 0.008] above 0 in 18 of 32
+  alike
+     one law              -0.005 [-0.008, -0.001] above 0 in 10 of 32
+     wide                 -0.006 [-0.009, -0.002] above 0 in 8 of 32
+     narrow                0.038 [0.030, 0.046] above 0 in 31 of 32
+     two laws              0.003 [-0.001, 0.006] above 0 in 18 of 32
+     one guess             0.005 [0.002, 0.007] above 0 in 25 of 32
+     shape stays           0.013 [0.008, 0.019] above 0 in 28 of 32
+     border told          -0.074 [-0.082, -0.067] above 0 in 0 of 32
+     shape forgotten       0.001 [-0.001, 0.003] above 0 in 20 of 32
+     hidden forgotten      0.001 [-0.000, 0.002] above 0 in 17 of 32
+     told                 -0.120 [-0.129, -0.112] above 0 in 0 of 32
+     sheet (E332)         -0.003 [-0.006, 0.000] above 0 in 13 of 32
+     sheet and guesses    -0.011 [-0.013, -0.009] above 0 in 1 of 32
+     sheet and two laws   -0.006 [-0.009, -0.003] above 0 in 9 of 32
+     sheet and shape stays -0.006 [-0.009, -0.003] above 0 in 5 of 32
+     sheet and shape forgotten -0.009 [-0.012, -0.007] above 0 in 4 of 32
+  new
+     one law               0.032 [0.023, 0.042] above 0 in 26 of 32
+     wide                  0.021 [0.012, 0.031] above 0 in 23 of 32
+     narrow                0.016 [0.009, 0.024] above 0 in 22 of 32
+     two laws              0.013 [0.004, 0.023] above 0 in 22 of 32
+     one guess             0.013 [0.006, 0.021] above 0 in 24 of 32
+     shape stays           0.003 [-0.007, 0.012] above 0 in 17 of 32
+     border told          -0.102 [-0.113, -0.092] above 0 in 0 of 32
+     shape forgotten       0.013 [0.006, 0.021] above 0 in 26 of 32
+     hidden forgotten      0.001 [-0.000, 0.003] above 0 in 20 of 32
+     told                 -0.159 [-0.171, -0.147] above 0 in 0 of 32
+     sheet (E332)          0.006 [-0.002, 0.014] above 0 in 18 of 32
+     sheet and guesses    -0.012 [-0.016, -0.008] above 0 in 6 of 32
+     sheet and two laws    0.000 [-0.007, 0.008] above 0 in 17 of 32
+     sheet and shape stays -0.009 [-0.016, -0.001] above 0 in 12 of 32
+     sheet and shape forgotten -0.004 [-0.011, 0.003] above 0 in 13 of 32
+  none
+     one law              -0.008 [-0.012, -0.004] above 0 in 6 of 32
+     wide                 -0.012 [-0.016, -0.008] above 0 in 6 of 32
+     narrow                0.026 [0.019, 0.034] above 0 in 29 of 32
+     two laws              0.002 [-0.002, 0.007] above 0 in 15 of 32
+     one guess             0.007 [0.004, 0.010] above 0 in 23 of 32
+     shape stays           0.005 [0.001, 0.010] above 0 in 19 of 32
+     border told          -0.026 [-0.030, -0.021] above 0 in 1 of 32
+     shape forgotten      -0.010 [-0.013, -0.007] above 0 in 3 of 32
+     hidden forgotten      0.004 [0.002, 0.006] above 0 in 23 of 32
+     sheet (E332)         -0.011 [-0.015, -0.008] above 0 in 5 of 32
+     sheet and guesses    -0.017 [-0.019, -0.014] above 0 in 0 of 32
+     sheet and two laws   -0.012 [-0.016, -0.008] above 0 in 6 of 32
+     sheet and shape stays -0.014 [-0.018, -0.011] above 0 in 3 of 32
+     sheet and shape forgotten -0.020 [-0.023, -0.017] above 0 in 0 of 32
+
+each minus "sheet and guesses", moments 5 to 15
+  apart
+     guesses               0.009 [0.003, 0.015] above 0 in 19 of 32
+     one law               0.067 [0.058, 0.076] above 0 in 32 of 32
+     wide                  0.053 [0.045, 0.061] above 0 in 32 of 32
+     narrow                0.032 [0.026, 0.039] above 0 in 30 of 32
+     two laws              0.048 [0.039, 0.057] above 0 in 31 of 32
+     one guess             0.027 [0.017, 0.038] above 0 in 25 of 32
+     shape stays           0.030 [0.021, 0.039] above 0 in 30 of 32
+     border told          -0.116 [-0.126, -0.107] above 0 in 0 of 32
+     shape forgotten       0.019 [0.014, 0.024] above 0 in 30 of 32
+     hidden forgotten      0.014 [0.008, 0.020] above 0 in 24 of 32
+     told                 -0.157 [-0.168, -0.147] above 0 in 0 of 32
+     sheet (E332)          0.028 [0.022, 0.034] above 0 in 28 of 32
+     sheet and two laws    0.026 [0.019, 0.033] above 0 in 30 of 32
+     sheet and shape stays  0.014 [0.007, 0.020] above 0 in 28 of 32
+     sheet and shape forgotten  0.008 [0.005, 0.012] above 0 in 27 of 32
+  alike
+     guesses               0.011 [0.009, 0.013] above 0 in 31 of 32
+     one law               0.006 [0.004, 0.009] above 0 in 30 of 32
+     wide                  0.005 [0.003, 0.007] above 0 in 30 of 32
+     narrow                0.048 [0.042, 0.056] above 0 in 32 of 32
+     two laws              0.013 [0.010, 0.016] above 0 in 30 of 32
+     one guess             0.016 [0.013, 0.018] above 0 in 32 of 32
+     shape stays           0.023 [0.019, 0.029] above 0 in 32 of 32
+     border told          -0.063 [-0.070, -0.056] above 0 in 0 of 32
+     shape forgotten       0.012 [0.010, 0.014] above 0 in 31 of 32
+     hidden forgotten      0.012 [0.009, 0.014] above 0 in 32 of 32
+     told                 -0.109 [-0.117, -0.101] above 0 in 0 of 32
+     sheet (E332)          0.008 [0.006, 0.010] above 0 in 32 of 32
+     sheet and two laws    0.005 [0.003, 0.006] above 0 in 29 of 32
+     sheet and shape stays  0.005 [0.003, 0.006] above 0 in 28 of 32
+     sheet and shape forgotten  0.002 [0.001, 0.002] above 0 in 25 of 32
+  new
+     guesses               0.012 [0.008, 0.016] above 0 in 26 of 32
+     one law               0.044 [0.037, 0.051] above 0 in 32 of 32
+     wide                  0.033 [0.027, 0.040] above 0 in 32 of 32
+     narrow                0.028 [0.024, 0.032] above 0 in 32 of 32
+     two laws              0.026 [0.019, 0.032] above 0 in 30 of 32
+     one guess             0.025 [0.019, 0.032] above 0 in 31 of 32
+     shape stays           0.015 [0.007, 0.022] above 0 in 25 of 32
+     border told          -0.090 [-0.098, -0.082] above 0 in 0 of 32
+     shape forgotten       0.026 [0.021, 0.031] above 0 in 31 of 32
+     hidden forgotten      0.013 [0.009, 0.017] above 0 in 26 of 32
+     told                 -0.147 [-0.156, -0.137] above 0 in 0 of 32
+     sheet (E332)          0.018 [0.013, 0.022] above 0 in 30 of 32
+     sheet and two laws    0.012 [0.008, 0.017] above 0 in 27 of 32
+     sheet and shape stays  0.003 [-0.001, 0.008] above 0 in 21 of 32
+     sheet and shape forgotten  0.008 [0.005, 0.012] above 0 in 26 of 32
+  none
+     guesses               0.017 [0.014, 0.019] above 0 in 32 of 32
+     one law               0.008 [0.006, 0.011] above 0 in 30 of 32
+     wide                  0.005 [0.003, 0.007] above 0 in 28 of 32
+     narrow                0.043 [0.037, 0.049] above 0 in 32 of 32
+     two laws              0.019 [0.016, 0.022] above 0 in 32 of 32
+     one guess             0.023 [0.020, 0.027] above 0 in 32 of 32
+     shape stays           0.022 [0.018, 0.025] above 0 in 31 of 32
+     border told          -0.009 [-0.012, -0.006] above 0 in 7 of 32
+     shape forgotten       0.007 [0.004, 0.009] above 0 in 27 of 32
+     hidden forgotten      0.020 [0.017, 0.023] above 0 in 31 of 32
+     sheet (E332)          0.005 [0.004, 0.007] above 0 in 29 of 32
+     sheet and two laws    0.004 [0.003, 0.006] above 0 in 26 of 32
+     sheet and shape stays  0.002 [0.001, 0.004] above 0 in 23 of 32
+     sheet and shape forgotten -0.004 [-0.005, -0.003] above 0 in 4 of 32
+
+each minus "guesses", moments 16 to 45
+  apart
+     one law               0.078 [0.068, 0.087] above 0 in 32 of 32
+     wide                  0.064 [0.055, 0.073] above 0 in 32 of 32
+     narrow                0.029 [0.020, 0.038] above 0 in 27 of 32
+     two laws              0.048 [0.038, 0.058] above 0 in 31 of 32
+     one guess             0.023 [0.012, 0.034] above 0 in 22 of 32
+     shape stays           0.025 [0.014, 0.034] above 0 in 25 of 32
+     border told          -0.111 [-0.122, -0.101] above 0 in 0 of 32
+     shape forgotten       0.005 [-0.003, 0.012] above 0 in 21 of 32
+     hidden forgotten      0.001 [-0.000, 0.003] above 0 in 18 of 32
+     told                 -0.145 [-0.157, -0.134] above 0 in 0 of 32
+     sheet (E332)          0.031 [0.023, 0.040] above 0 in 27 of 32
+     sheet and guesses    -0.006 [-0.010, -0.003] above 0 in 10 of 32
+     sheet and two laws    0.027 [0.018, 0.036] above 0 in 25 of 32
+     sheet and shape stays  0.011 [0.001, 0.020] above 0 in 23 of 32
+     sheet and shape forgotten -0.003 [-0.010, 0.004] above 0 in 15 of 32
+  alike
+     one law              -0.004 [-0.006, -0.002] above 0 in 7 of 32
+     wide                 -0.007 [-0.009, -0.005] above 0 in 1 of 32
+     narrow                0.000 [-0.001, 0.002] above 0 in 16 of 32
+     two laws             -0.005 [-0.007, -0.003] above 0 in 8 of 32
+     one guess             0.003 [0.001, 0.005] above 0 in 27 of 32
+     shape stays           0.007 [0.004, 0.009] above 0 in 27 of 32
+     border told          -0.066 [-0.072, -0.060] above 0 in 0 of 32
+     shape forgotten      -0.001 [-0.002, 0.001] above 0 in 13 of 32
+     hidden forgotten      0.001 [0.000, 0.001] above 0 in 20 of 32
+     told                 -0.101 [-0.107, -0.094] above 0 in 0 of 32
+     sheet (E332)         -0.012 [-0.014, -0.011] above 0 in 0 of 32
+     sheet and guesses    -0.016 [-0.017, -0.014] above 0 in 0 of 32
+     sheet and two laws   -0.015 [-0.017, -0.013] above 0 in 0 of 32
+     sheet and shape stays -0.014 [-0.015, -0.012] above 0 in 0 of 32
+     sheet and shape forgotten -0.015 [-0.017, -0.014] above 0 in 0 of 32
+  new
+     one law               0.050 [0.040, 0.059] above 0 in 29 of 32
+     wide                  0.038 [0.029, 0.047] above 0 in 28 of 32
+     narrow                0.008 [-0.001, 0.016] above 0 in 23 of 32
+     two laws              0.012 [0.003, 0.021] above 0 in 22 of 32
+     one guess             0.018 [0.010, 0.027] above 0 in 26 of 32
+     shape stays          -0.006 [-0.015, 0.003] above 0 in 13 of 32
+     border told          -0.111 [-0.122, -0.100] above 0 in 0 of 32
+     shape forgotten       0.006 [-0.001, 0.012] above 0 in 21 of 32
+     hidden forgotten      0.003 [0.001, 0.004] above 0 in 22 of 32
+     told                 -0.144 [-0.156, -0.133] above 0 in 0 of 32
+     sheet (E332)          0.009 [0.000, 0.017] above 0 in 22 of 32
+     sheet and guesses    -0.014 [-0.018, -0.011] above 0 in 0 of 32
+     sheet and two laws   -0.001 [-0.010, 0.007] above 0 in 19 of 32
+     sheet and shape stays -0.015 [-0.024, -0.007] above 0 in 8 of 32
+     sheet and shape forgotten -0.010 [-0.018, -0.004] above 0 in 11 of 32
+  none
+     one law              -0.008 [-0.009, -0.006] above 0 in 0 of 32
+     wide                 -0.014 [-0.016, -0.013] above 0 in 0 of 32
+     narrow               -0.014 [-0.015, -0.012] above 0 in 0 of 32
+     two laws             -0.004 [-0.006, -0.002] above 0 in 8 of 32
+     one guess             0.001 [-0.001, 0.003] above 0 in 21 of 32
+     shape stays           0.003 [0.001, 0.005] above 0 in 22 of 32
+     border told          -0.007 [-0.008, -0.005] above 0 in 1 of 32
+     shape forgotten      -0.002 [-0.004, -0.000] above 0 in 8 of 32
+     hidden forgotten      0.000 [-0.000, 0.001] above 0 in 18 of 32
+     sheet (E332)         -0.023 [-0.025, -0.022] above 0 in 0 of 32
+     sheet and guesses    -0.023 [-0.024, -0.021] above 0 in 0 of 32
+     sheet and two laws   -0.023 [-0.025, -0.022] above 0 in 0 of 32
+     sheet and shape stays -0.023 [-0.024, -0.021] above 0 in 0 of 32
+     sheet and shape forgotten -0.023 [-0.024, -0.021] above 0 in 0 of 32
+
+each minus "sheet and guesses", moments 16 to 45
+  apart
+     guesses               0.006 [0.003, 0.010] above 0 in 22 of 32
+     one law               0.084 [0.077, 0.091] above 0 in 32 of 32
+     wide                  0.071 [0.064, 0.077] above 0 in 32 of 32
+     narrow                0.035 [0.030, 0.041] above 0 in 31 of 32
+     two laws              0.055 [0.048, 0.061] above 0 in 32 of 32
+     one guess             0.029 [0.019, 0.040] above 0 in 22 of 32
+     shape stays           0.031 [0.023, 0.038] above 0 in 29 of 32
+     border told          -0.105 [-0.114, -0.097] above 0 in 0 of 32
+     shape forgotten       0.011 [0.005, 0.017] above 0 in 21 of 32
+     hidden forgotten      0.008 [0.004, 0.012] above 0 in 22 of 32
+     told                 -0.139 [-0.148, -0.130] above 0 in 0 of 32
+     sheet (E332)          0.038 [0.032, 0.043] above 0 in 32 of 32
+     sheet and two laws    0.033 [0.027, 0.039] above 0 in 31 of 32
+     sheet and shape stays  0.017 [0.011, 0.023] above 0 in 25 of 32
+     sheet and shape forgotten  0.003 [-0.001, 0.008] above 0 in 21 of 32
+  alike
+     guesses               0.016 [0.014, 0.017] above 0 in 32 of 32
+     one law               0.012 [0.011, 0.013] above 0 in 32 of 32
+     wide                  0.009 [0.008, 0.009] above 0 in 32 of 32
+     narrow                0.016 [0.015, 0.018] above 0 in 32 of 32
+     two laws              0.010 [0.009, 0.012] above 0 in 32 of 32
+     one guess             0.019 [0.017, 0.020] above 0 in 32 of 32
+     shape stays           0.022 [0.020, 0.024] above 0 in 32 of 32
+     border told          -0.050 [-0.057, -0.044] above 0 in 0 of 32
+     shape forgotten       0.015 [0.014, 0.016] above 0 in 32 of 32
+     hidden forgotten      0.017 [0.015, 0.018] above 0 in 32 of 32
+     told                 -0.085 [-0.092, -0.078] above 0 in 0 of 32
+     sheet (E332)          0.003 [0.003, 0.004] above 0 in 32 of 32
+     sheet and two laws    0.001 [0.000, 0.001] above 0 in 21 of 32
+     sheet and shape stays  0.002 [0.001, 0.002] above 0 in 27 of 32
+     sheet and shape forgotten  0.001 [0.000, 0.001] above 0 in 21 of 32
+  new
+     guesses               0.014 [0.011, 0.018] above 0 in 32 of 32
+     one law               0.064 [0.057, 0.071] above 0 in 32 of 32
+     wide                  0.052 [0.046, 0.059] above 0 in 32 of 32
+     narrow                0.022 [0.017, 0.027] above 0 in 30 of 32
+     two laws              0.027 [0.021, 0.033] above 0 in 30 of 32
+     one guess             0.032 [0.025, 0.040] above 0 in 32 of 32
+     shape stays           0.008 [0.002, 0.015] above 0 in 23 of 32
+     border told          -0.096 [-0.105, -0.088] above 0 in 0 of 32
+     shape forgotten       0.020 [0.016, 0.024] above 0 in 31 of 32
+     hidden forgotten      0.017 [0.013, 0.021] above 0 in 31 of 32
+     told                 -0.130 [-0.138, -0.121] above 0 in 0 of 32
+     sheet (E332)          0.023 [0.018, 0.028] above 0 in 29 of 32
+     sheet and two laws    0.013 [0.008, 0.018] above 0 in 26 of 32
+     sheet and shape stays -0.001 [-0.006, 0.004] above 0 in 15 of 32
+     sheet and shape forgotten  0.004 [0.000, 0.007] above 0 in 23 of 32
+  none
+     guesses               0.023 [0.021, 0.024] above 0 in 32 of 32
+     one law               0.015 [0.015, 0.016] above 0 in 32 of 32
+     wide                  0.009 [0.008, 0.009] above 0 in 32 of 32
+     narrow                0.009 [0.008, 0.010] above 0 in 32 of 32
+     two laws              0.018 [0.017, 0.020] above 0 in 32 of 32
+     one guess             0.024 [0.022, 0.025] above 0 in 32 of 32
+     shape stays           0.026 [0.024, 0.028] above 0 in 32 of 32
+     border told           0.016 [0.016, 0.017] above 0 in 32 of 32
+     shape forgotten       0.020 [0.019, 0.022] above 0 in 32 of 32
+     hidden forgotten      0.023 [0.022, 0.025] above 0 in 32 of 32
+     sheet (E332)         -0.001 [-0.001, -0.000] above 0 in 9 of 32
+     sheet and two laws   -0.000 [-0.001, -0.000] above 0 in 8 of 32
+     sheet and shape stays  0.000 [-0.000, 0.001] above 0 in 21 of 32
+     sheet and shape forgotten  0.000 [-0.000, 0.000] above 0 in 19 of 32
