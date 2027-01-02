@@ -90,3 +90,4 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [331-letting-go](experiments/331-letting-go/README.md) | E331 – Letting go |
 | [332-things](experiments/332-things/README.md) | E332 – Several things moving at once |
 | [333-elsewhere](experiments/333-elsewhere/README.md) | E333 – The same law somewhere else |
+| [334-finding](experiments/334-finding/README.md) | E334 – Finding things |

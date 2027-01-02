@@ -1,0 +1,315 @@
+4 worlds
+
+error, moments 5 to 15
+                           apart  alike    new   none
+guesses                    0.683  0.599  0.673  0.511
+one law                    0.750  0.597  0.692  0.503
+wide                       0.733  0.595  0.681  0.501
+narrow                     0.710  0.640  0.671  0.537
+two laws                   0.737  0.606  0.685  0.520
+one guess                  0.701  0.605  0.672  0.517
+shape stays                0.693  0.611  0.666  0.515
+border told                0.533  0.508  0.576  0.486
+shape forgotten            0.697  0.604  0.676  0.506
+hidden forgotten           0.691  0.600  0.674  0.511
+told                       0.495  0.465  0.503    NaN
+sheet (E332)               0.708  0.597  0.664  0.502
+sheet and guesses          0.675  0.587  0.654  0.495
+sheet and two laws         0.707  0.594  0.663  0.502
+sheet and shape stays      0.685  0.593  0.653  0.496
+sheet and shape forgotten  0.680  0.591  0.656  0.493
+
+error, moments 16 to 45
+                           apart  alike    new   none
+guesses                    0.631  0.561  0.658  0.478
+one law                    0.724  0.558  0.716  0.473
+wide                       0.708  0.554  0.702  0.467
+narrow                     0.667  0.560  0.667  0.471
+two laws                   0.689  0.556  0.679  0.477
+one guess                  0.667  0.563  0.671  0.483
+shape stays                0.658  0.563  0.646  0.483
+border told                0.519  0.500  0.547  0.474
+shape forgotten            0.645  0.558  0.665  0.475
+hidden forgotten           0.638  0.561  0.664  0.478
+told                       0.487  0.467  0.512    NaN
+sheet (E332)               0.671  0.548  0.669  0.459
+sheet and guesses          0.627  0.545  0.645  0.459
+sheet and two laws         0.667  0.546  0.660  0.459
+sheet and shape stays      0.647  0.546  0.640  0.459
+sheet and shape forgotten  0.633  0.545  0.647  0.458
+
+share of places on the right side
+                 apart  alike    new  none
+guesses          0.822  0.743  0.779   NaN
+one guess        0.764  0.741  0.742   NaN
+shape stays      0.754  0.633  0.804   NaN
+shape forgotten  0.779  0.687  0.730   NaN
+
+the same against a shape from another world
+                 apart  alike    new  none
+guesses          0.598  0.612  0.600   NaN
+one guess        0.616  0.636  0.595   NaN
+shape stays      0.629  0.611  0.620   NaN
+shape forgotten  0.600  0.607  0.601   NaN
+
+Just watching, share on the right side in the four quarters of life [0.786, 0.765, 0.86, 0.801] , in the first ten moments after a switch [0.764, 0.758, 0.85, 0.797]
+
+each minus "guesses", moments 5 to 15
+  apart
+     one law               0.067 [0.030, 0.100] above 0 in 4 of 4
+     wide                  0.051 [0.011, 0.082] above 0 in 3 of 4
+     narrow                0.028 [-0.022, 0.062] above 0 in 3 of 4
+     two laws              0.054 [0.025, 0.090] above 0 in 4 of 4
+     one guess             0.018 [-0.002, 0.042] above 0 in 3 of 4
+     shape stays           0.010 [-0.019, 0.034] above 0 in 3 of 4
+     border told          -0.149 [-0.186, -0.116] above 0 in 0 of 4
+     shape forgotten       0.014 [0.001, 0.025] above 0 in 3 of 4
+     hidden forgotten      0.008 [-0.001, 0.019] above 0 in 3 of 4
+     told                 -0.188 [-0.225, -0.157] above 0 in 0 of 4
+     sheet (E332)          0.025 [-0.019, 0.056] above 0 in 3 of 4
+     sheet and guesses    -0.007 [-0.028, 0.007] above 0 in 2 of 4
+     sheet and two laws    0.025 [-0.017, 0.059] above 0 in 3 of 4
+     sheet and shape stays  0.002 [-0.033, 0.031] above 0 in 3 of 4
+     sheet and shape forgotten -0.003 [-0.029, 0.017] above 0 in 2 of 4
+  alike
+     one law              -0.002 [-0.013, 0.009] above 0 in 2 of 4
+     wide                 -0.005 [-0.017, 0.007] above 0 in 2 of 4
+     narrow                0.041 [0.027, 0.049] above 0 in 4 of 4
+     two laws              0.006 [-0.002, 0.015] above 0 in 3 of 4
+     one guess             0.006 [-0.004, 0.015] above 0 in 3 of 4
+     shape stays           0.012 [0.003, 0.020] above 0 in 4 of 4
+     border told          -0.092 [-0.117, -0.057] above 0 in 0 of 4
+     shape forgotten       0.004 [-0.002, 0.010] above 0 in 2 of 4
+     hidden forgotten      0.001 [-0.003, 0.005] above 0 in 2 of 4
+     told                 -0.135 [-0.161, -0.102] above 0 in 0 of 4
+     sheet (E332)         -0.003 [-0.015, 0.009] above 0 in 2 of 4
+     sheet and guesses    -0.013 [-0.021, -0.005] above 0 in 0 of 4
+     sheet and two laws   -0.006 [-0.016, 0.005] above 0 in 1 of 4
+     sheet and shape stays -0.007 [-0.017, 0.004] above 0 in 1 of 4
+     sheet and shape forgotten -0.008 [-0.018, 0.002] above 0 in 1 of 4
+  new
+     one law               0.019 [0.005, 0.033] above 0 in 4 of 4
+     wide                  0.007 [-0.006, 0.020] above 0 in 2 of 4
+     narrow               -0.002 [-0.010, 0.011] above 0 in 1 of 4
+     two laws              0.012 [-0.007, 0.035] above 0 in 3 of 4
+     one guess            -0.001 [-0.016, 0.009] above 0 in 3 of 4
+     shape stays          -0.007 [-0.025, 0.008] above 0 in 2 of 4
+     border told          -0.097 [-0.112, -0.079] above 0 in 0 of 4
+     shape forgotten       0.003 [-0.001, 0.007] above 0 in 3 of 4
+     hidden forgotten      0.001 [-0.002, 0.004] above 0 in 3 of 4
+     told                 -0.170 [-0.180, -0.161] above 0 in 0 of 4
+     sheet (E332)         -0.009 [-0.020, 0.003] above 0 in 1 of 4
+     sheet and guesses    -0.019 [-0.025, -0.011] above 0 in 0 of 4
+     sheet and two laws   -0.010 [-0.023, 0.008] above 0 in 1 of 4
+     sheet and shape stays -0.020 [-0.035, -0.004] above 0 in 1 of 4
+     sheet and shape forgotten -0.017 [-0.024, -0.007] above 0 in 0 of 4
+  none
+     one law              -0.007 [-0.016, 0.003] above 0 in 1 of 4
+     wide                 -0.010 [-0.019, 0.003] above 0 in 1 of 4
+     narrow                0.026 [0.015, 0.040] above 0 in 4 of 4
+     two laws              0.009 [-0.004, 0.021] above 0 in 2 of 4
+     one guess             0.006 [-0.005, 0.017] above 0 in 2 of 4
+     shape stays           0.004 [-0.003, 0.009] above 0 in 3 of 4
+     border told          -0.025 [-0.030, -0.019] above 0 in 0 of 4
+     shape forgotten      -0.004 [-0.011, 0.001] above 0 in 1 of 4
+     hidden forgotten     -0.000 [-0.006, 0.007] above 0 in 2 of 4
+     sheet (E332)         -0.009 [-0.017, 0.005] above 0 in 1 of 4
+     sheet and guesses    -0.015 [-0.020, -0.009] above 0 in 0 of 4
+     sheet and two laws   -0.008 [-0.018, 0.005] above 0 in 1 of 4
+     sheet and shape stays -0.014 [-0.020, -0.007] above 0 in 0 of 4
+     sheet and shape forgotten -0.017 [-0.020, -0.016] above 0 in 0 of 4
+
+each minus "sheet and guesses", moments 5 to 15
+  apart
+     guesses               0.007 [-0.007, 0.028] above 0 in 2 of 4
+     one law               0.075 [0.052, 0.097] above 0 in 4 of 4
+     wide                  0.058 [0.037, 0.079] above 0 in 4 of 4
+     narrow                0.035 [0.008, 0.055] above 0 in 3 of 4
+     two laws              0.062 [0.047, 0.083] above 0 in 4 of 4
+     one guess             0.026 [-0.007, 0.053] above 0 in 3 of 4
+     shape stays           0.018 [0.010, 0.027] above 0 in 4 of 4
+     border told          -0.142 [-0.160, -0.124] above 0 in 0 of 4
+     shape forgotten       0.022 [0.014, 0.030] above 0 in 4 of 4
+     hidden forgotten      0.016 [-0.000, 0.034] above 0 in 3 of 4
+     told                 -0.180 [-0.197, -0.164] above 0 in 0 of 4
+     sheet (E332)          0.033 [0.012, 0.053] above 0 in 3 of 4
+     sheet and two laws    0.032 [0.013, 0.050] above 0 in 4 of 4
+     sheet and shape stays  0.010 [-0.005, 0.024] above 0 in 3 of 4
+     sheet and shape forgotten  0.005 [-0.001, 0.010] above 0 in 3 of 4
+  alike
+     guesses               0.013 [0.005, 0.021] above 0 in 4 of 4
+     one law               0.011 [0.006, 0.014] above 0 in 4 of 4
+     wide                  0.008 [0.003, 0.013] above 0 in 4 of 4
+     narrow                0.054 [0.048, 0.061] above 0 in 4 of 4
+     two laws              0.019 [0.011, 0.027] above 0 in 4 of 4
+     one guess             0.019 [0.007, 0.033] above 0 in 4 of 4
+     shape stays           0.025 [0.013, 0.039] above 0 in 4 of 4
+     border told          -0.079 [-0.109, -0.040] above 0 in 0 of 4
+     shape forgotten       0.017 [0.012, 0.022] above 0 in 4 of 4
+     hidden forgotten      0.014 [0.006, 0.020] above 0 in 4 of 4
+     told                 -0.122 [-0.154, -0.085] above 0 in 0 of 4
+     sheet (E332)          0.010 [0.005, 0.016] above 0 in 4 of 4
+     sheet and two laws    0.007 [0.003, 0.013] above 0 in 4 of 4
+     sheet and shape stays  0.006 [0.003, 0.011] above 0 in 4 of 4
+     sheet and shape forgotten  0.005 [0.002, 0.008] above 0 in 4 of 4
+  new
+     guesses               0.019 [0.011, 0.025] above 0 in 4 of 4
+     one law               0.038 [0.028, 0.049] above 0 in 4 of 4
+     wide                  0.026 [0.018, 0.037] above 0 in 4 of 4
+     narrow                0.016 [0.011, 0.022] above 0 in 4 of 4
+     two laws              0.031 [0.018, 0.045] above 0 in 4 of 4
+     one guess             0.017 [0.004, 0.026] above 0 in 3 of 4
+     shape stays           0.011 [-0.001, 0.022] above 0 in 3 of 4
+     border told          -0.078 [-0.087, -0.068] above 0 in 0 of 4
+     shape forgotten       0.022 [0.017, 0.029] above 0 in 4 of 4
+     hidden forgotten      0.020 [0.012, 0.025] above 0 in 4 of 4
+     told                 -0.151 [-0.155, -0.147] above 0 in 0 of 4
+     sheet (E332)          0.010 [0.003, 0.016] above 0 in 3 of 4
+     sheet and two laws    0.009 [0.002, 0.018] above 0 in 4 of 4
+     sheet and shape stays -0.001 [-0.010, 0.007] above 0 in 2 of 4
+     sheet and shape forgotten  0.002 [-0.001, 0.004] above 0 in 3 of 4
+  none
+     guesses               0.015 [0.009, 0.020] above 0 in 4 of 4
+     one law               0.008 [0.004, 0.012] above 0 in 4 of 4
+     wide                  0.005 [0.001, 0.012] above 0 in 4 of 4
+     narrow                0.041 [0.032, 0.050] above 0 in 4 of 4
+     two laws              0.024 [0.015, 0.033] above 0 in 4 of 4
+     one guess             0.021 [0.013, 0.033] above 0 in 4 of 4
+     shape stays           0.019 [0.013, 0.025] above 0 in 4 of 4
+     border told          -0.010 [-0.016, -0.002] above 0 in 1 of 4
+     shape forgotten       0.011 [-0.003, 0.021] above 0 in 3 of 4
+     hidden forgotten      0.015 [0.010, 0.024] above 0 in 4 of 4
+     sheet (E332)          0.007 [0.001, 0.014] above 0 in 4 of 4
+     sheet and two laws    0.007 [0.001, 0.014] above 0 in 3 of 4
+     sheet and shape stays  0.001 [-0.000, 0.002] above 0 in 3 of 4
+     sheet and shape forgotten -0.002 [-0.007, 0.001] above 0 in 2 of 4
+
+each minus "guesses", moments 16 to 45
+  apart
+     one law               0.092 [0.062, 0.128] above 0 in 4 of 4
+     wide                  0.077 [0.046, 0.110] above 0 in 4 of 4
+     narrow                0.036 [0.004, 0.061] above 0 in 3 of 4
+     two laws              0.058 [0.028, 0.078] above 0 in 4 of 4
+     one guess             0.036 [-0.002, 0.074] above 0 in 2 of 4
+     shape stays           0.026 [-0.005, 0.047] above 0 in 3 of 4
+     border told          -0.112 [-0.131, -0.098] above 0 in 0 of 4
+     shape forgotten       0.014 [0.003, 0.034] above 0 in 4 of 4
+     hidden forgotten      0.007 [-0.002, 0.016] above 0 in 2 of 4
+     told                 -0.144 [-0.157, -0.132] above 0 in 0 of 4
+     sheet (E332)          0.040 [0.008, 0.066] above 0 in 3 of 4
+     sheet and guesses    -0.004 [-0.014, 0.004] above 0 in 2 of 4
+     sheet and two laws    0.035 [0.006, 0.056] above 0 in 3 of 4
+     sheet and shape stays  0.016 [-0.014, 0.035] above 0 in 3 of 4
+     sheet and shape forgotten  0.001 [-0.004, 0.006] above 0 in 2 of 4
+  alike
+     one law              -0.003 [-0.006, 0.001] above 0 in 1 of 4
+     wide                 -0.007 [-0.011, -0.003] above 0 in 0 of 4
+     narrow               -0.001 [-0.005, 0.003] above 0 in 2 of 4
+     two laws             -0.005 [-0.007, -0.002] above 0 in 0 of 4
+     one guess             0.003 [0.000, 0.005] above 0 in 3 of 4
+     shape stays           0.002 [0.000, 0.005] above 0 in 3 of 4
+     border told          -0.061 [-0.074, -0.048] above 0 in 0 of 4
+     shape forgotten      -0.003 [-0.005, -0.001] above 0 in 0 of 4
+     hidden forgotten      0.000 [-0.000, 0.001] above 0 in 2 of 4
+     told                 -0.093 [-0.107, -0.080] above 0 in 0 of 4
+     sheet (E332)         -0.012 [-0.016, -0.010] above 0 in 0 of 4
+     sheet and guesses    -0.016 [-0.019, -0.014] above 0 in 0 of 4
+     sheet and two laws   -0.015 [-0.019, -0.012] above 0 in 0 of 4
+     sheet and shape stays -0.014 [-0.017, -0.012] above 0 in 0 of 4
+     sheet and shape forgotten -0.016 [-0.020, -0.012] above 0 in 0 of 4
+  new
+     one law               0.058 [0.029, 0.088] above 0 in 4 of 4
+     wide                  0.044 [0.017, 0.074] above 0 in 4 of 4
+     narrow                0.009 [-0.012, 0.031] above 0 in 2 of 4
+     two laws              0.020 [0.006, 0.036] above 0 in 4 of 4
+     one guess             0.013 [0.000, 0.023] above 0 in 3 of 4
+     shape stays          -0.013 [-0.021, -0.007] above 0 in 0 of 4
+     border told          -0.112 [-0.119, -0.106] above 0 in 0 of 4
+     shape forgotten       0.007 [-0.005, 0.018] above 0 in 2 of 4
+     hidden forgotten      0.006 [-0.003, 0.017] above 0 in 2 of 4
+     told                 -0.146 [-0.164, -0.133] above 0 in 0 of 4
+     sheet (E332)          0.011 [-0.011, 0.034] above 0 in 2 of 4
+     sheet and guesses    -0.014 [-0.019, -0.008] above 0 in 0 of 4
+     sheet and two laws    0.002 [-0.014, 0.018] above 0 in 2 of 4
+     sheet and shape stays -0.019 [-0.029, -0.008] above 0 in 0 of 4
+     sheet and shape forgotten -0.011 [-0.019, -0.002] above 0 in 1 of 4
+  none
+     one law              -0.005 [-0.008, -0.002] above 0 in 0 of 4
+     wide                 -0.011 [-0.015, -0.008] above 0 in 0 of 4
+     narrow               -0.007 [-0.010, -0.005] above 0 in 0 of 4
+     two laws             -0.001 [-0.006, 0.004] above 0 in 1 of 4
+     one guess             0.005 [-0.001, 0.014] above 0 in 3 of 4
+     shape stays           0.005 [0.001, 0.010] above 0 in 4 of 4
+     border told          -0.004 [-0.007, -0.001] above 0 in 0 of 4
+     shape forgotten      -0.003 [-0.006, -0.001] above 0 in 0 of 4
+     hidden forgotten      0.000 [-0.003, 0.004] above 0 in 2 of 4
+     sheet (E332)         -0.019 [-0.022, -0.016] above 0 in 0 of 4
+     sheet and guesses    -0.019 [-0.022, -0.017] above 0 in 0 of 4
+     sheet and two laws   -0.019 [-0.022, -0.017] above 0 in 0 of 4
+     sheet and shape stays -0.019 [-0.022, -0.016] above 0 in 0 of 4
+     sheet and shape forgotten -0.020 [-0.023, -0.017] above 0 in 0 of 4
+
+each minus "sheet and guesses", moments 16 to 45
+  apart
+     guesses               0.004 [-0.004, 0.014] above 0 in 2 of 4
+     one law               0.096 [0.076, 0.124] above 0 in 4 of 4
+     wide                  0.081 [0.060, 0.107] above 0 in 4 of 4
+     narrow                0.040 [0.018, 0.058] above 0 in 4 of 4
+     two laws              0.062 [0.041, 0.079] above 0 in 4 of 4
+     one guess             0.040 [-0.001, 0.080] above 0 in 3 of 4
+     shape stays           0.030 [0.007, 0.046] above 0 in 3 of 4
+     border told          -0.108 [-0.119, -0.097] above 0 in 0 of 4
+     shape forgotten       0.018 [-0.000, 0.049] above 0 in 3 of 4
+     hidden forgotten      0.011 [-0.003, 0.025] above 0 in 3 of 4
+     told                 -0.140 [-0.149, -0.133] above 0 in 0 of 4
+     sheet (E332)          0.044 [0.022, 0.062] above 0 in 4 of 4
+     sheet and two laws    0.039 [0.019, 0.053] above 0 in 4 of 4
+     sheet and shape stays  0.020 [-0.001, 0.032] above 0 in 3 of 4
+     sheet and shape forgotten  0.005 [0.002, 0.010] above 0 in 4 of 4
+  alike
+     guesses               0.016 [0.014, 0.019] above 0 in 4 of 4
+     one law               0.013 [0.010, 0.015] above 0 in 4 of 4
+     wide                  0.008 [0.006, 0.011] above 0 in 4 of 4
+     narrow                0.015 [0.012, 0.017] above 0 in 4 of 4
+     two laws              0.011 [0.008, 0.012] above 0 in 4 of 4
+     one guess             0.018 [0.015, 0.021] above 0 in 4 of 4
+     shape stays           0.018 [0.014, 0.023] above 0 in 4 of 4
+     border told          -0.045 [-0.056, -0.034] above 0 in 0 of 4
+     shape forgotten       0.012 [0.011, 0.014] above 0 in 4 of 4
+     hidden forgotten      0.016 [0.014, 0.019] above 0 in 4 of 4
+     told                 -0.078 [-0.090, -0.066] above 0 in 0 of 4
+     sheet (E332)          0.003 [0.002, 0.005] above 0 in 4 of 4
+     sheet and two laws    0.000 [-0.002, 0.002] above 0 in 2 of 4
+     sheet and shape stays  0.001 [-0.000, 0.002] above 0 in 3 of 4
+     sheet and shape forgotten -0.000 [-0.001, 0.001] above 0 in 2 of 4
+  new
+     guesses               0.014 [0.008, 0.019] above 0 in 4 of 4
+     one law               0.072 [0.048, 0.096] above 0 in 4 of 4
+     wide                  0.058 [0.037, 0.082] above 0 in 4 of 4
+     narrow                0.023 [0.007, 0.040] above 0 in 4 of 4
+     two laws              0.034 [0.022, 0.047] above 0 in 4 of 4
+     one guess             0.027 [0.008, 0.039] above 0 in 4 of 4
+     shape stays           0.001 [-0.005, 0.008] above 0 in 2 of 4
+     border told          -0.098 [-0.100, -0.096] above 0 in 0 of 4
+     shape forgotten       0.021 [0.008, 0.034] above 0 in 4 of 4
+     hidden forgotten      0.020 [0.011, 0.028] above 0 in 4 of 4
+     told                 -0.132 [-0.143, -0.124] above 0 in 0 of 4
+     sheet (E332)          0.024 [0.008, 0.042] above 0 in 4 of 4
+     sheet and two laws    0.016 [0.005, 0.027] above 0 in 4 of 4
+     sheet and shape stays -0.005 [-0.011, 0.000] above 0 in 1 of 4
+     sheet and shape forgotten  0.003 [-0.003, 0.009] above 0 in 2 of 4
+  none
+     guesses               0.019 [0.017, 0.022] above 0 in 4 of 4
+     one law               0.014 [0.014, 0.014] above 0 in 4 of 4
+     wide                  0.008 [0.007, 0.009] above 0 in 4 of 4
+     narrow                0.012 [0.011, 0.012] above 0 in 4 of 4
+     two laws              0.018 [0.015, 0.021] above 0 in 4 of 4
+     one guess             0.024 [0.018, 0.032] above 0 in 4 of 4
+     shape stays           0.024 [0.022, 0.027] above 0 in 4 of 4
+     border told           0.015 [0.014, 0.016] above 0 in 4 of 4
+     shape forgotten       0.016 [0.014, 0.017] above 0 in 4 of 4
+     hidden forgotten      0.019 [0.015, 0.025] above 0 in 4 of 4
+     sheet (E332)         -0.000 [-0.001, 0.000] above 0 in 2 of 4
+     sheet and two laws   -0.000 [-0.000, 0.000] above 0 in 2 of 4
+     sheet and shape stays  0.000 [-0.000, 0.001] above 0 in 2 of 4
+     sheet and shape forgotten -0.001 [-0.001, -0.000] above 0 in 1 of 4

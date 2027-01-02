@@ -22,11 +22,14 @@
 
 **Done.** E333, the same law somewhere else, met its condition. A pattern lived in wind helps in sound as much as one lived in sound, and it rarely sees patterns that are not there. But we gave it the common language.
 
-**Now.** The owner and I look at E331 to E333 together before one whole life. What is open, largest first:
+**Done.** E334, finding things. The sheet roughly finds a moving thing, 80 places in 100. It needs a shape that travels and several guesses, and it gets a fifth to a quarter of what knowing the border would give.
 
-1. **Finding things.** In E332 knowing what moves as one would be worth about five times what the sheet gains now.
-2. **Finding the common language.** In E333 relations were ours. The sheet should come to them by itself.
-3. **One whole life**, with the parts that worked joined: two speeds, dreams, trust, two widths, a level above.
+**Next, as proposed to the owner.**
+
+1. **Finding the common language.** In E333 the relations were ours. The sheet should come to them by itself.
+2. **One whole life**, with the parts that worked joined: two speeds, dreams, trust, two widths, things, a level above.
+
+Open beside these: a sharper border, and that things can exist at all without our saying so.
 
 Learning how long to trust a habit, a harder world and an independent review (proposals 2 to 4 below) stay open. The first two are taken up inside E329.
 
