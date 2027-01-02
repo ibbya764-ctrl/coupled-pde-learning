@@ -1,0 +1,144 @@
+
+===== 16 touches, 32 worlds =====
+
+error, moments 5 to 15
+                    usual  three   back   fast    new
+habit               0.569  0.578  0.614  0.601  0.641
+fresh               0.605  0.610  0.626  0.642  0.610
+bad                 0.639  0.651  0.733  0.726  0.667
+told                0.530  0.526  0.524  0.525  0.527
+trust               0.572  0.580  0.608  0.604  0.607
+half and half       0.577  0.584  0.606  0.610  0.606
+trust, bad habit    0.597  0.607  0.625  0.641  0.609
+trust, one for all  0.571  0.580  0.607  0.604  0.607
+
+error, moments 31 to 45
+                    usual  three   back   fast    new
+habit               0.558  0.564  0.557  0.556  0.561
+fresh               0.595  0.596  0.594  0.592  0.598
+bad                 0.559  0.562  0.566  0.566  0.563
+told                0.529  0.523  0.528  0.525  0.527
+trust               0.559  0.566  0.559  0.558  0.563
+half and half       0.566  0.570  0.565  0.564  0.569
+trust, bad habit    0.562  0.565  0.566  0.565  0.566
+trust, one for all  0.559  0.565  0.558  0.557  0.562
+
+habit minus trust, moments 5 to 15
+   usual  -0.002 [-0.003, -0.002] above 0 in 5 of 32
+   three  -0.002 [-0.003, -0.001] above 0 in 5 of 32
+   back    0.007 [0.002, 0.013] above 0 in 19 of 32
+   fast   -0.004 [-0.005, -0.002] above 0 in 6 of 32
+   new     0.034 [0.028, 0.039] above 0 in 32 of 32
+
+fresh minus trust, moments 5 to 15
+   usual   0.034 [0.031, 0.037] above 0 in 32 of 32
+   three   0.030 [0.027, 0.033] above 0 in 32 of 32
+   back    0.018 [0.014, 0.023] above 0 in 31 of 32
+   fast    0.038 [0.034, 0.042] above 0 in 32 of 32
+   new     0.003 [0.001, 0.004] above 0 in 26 of 32
+
+bad minus trust, moments 5 to 15
+   usual   0.068 [0.058, 0.078] above 0 in 32 of 32
+   three   0.071 [0.060, 0.082] above 0 in 32 of 32
+   back    0.126 [0.108, 0.145] above 0 in 32 of 32
+   fast    0.122 [0.109, 0.134] above 0 in 32 of 32
+   new     0.059 [0.047, 0.071] above 0 in 31 of 32
+
+half and half minus trust, moments 5 to 15
+   usual   0.005 [0.003, 0.006] above 0 in 28 of 32
+   three   0.004 [0.002, 0.005] above 0 in 28 of 32
+   back   -0.001 [-0.003, 0.001] above 0 in 8 of 32
+   fast    0.005 [0.004, 0.007] above 0 in 28 of 32
+   new    -0.001 [-0.003, 0.000] above 0 in 12 of 32
+
+trust, bad habit minus trust, moments 5 to 15
+   usual   0.026 [0.022, 0.030] above 0 in 32 of 32
+   three   0.027 [0.024, 0.030] above 0 in 32 of 32
+   back    0.018 [0.014, 0.022] above 0 in 32 of 32
+   fast    0.036 [0.033, 0.040] above 0 in 32 of 32
+   new     0.002 [-0.000, 0.003] above 0 in 24 of 32
+
+trust, one for all minus trust, moments 5 to 15
+   usual  -0.001 [-0.001, -0.000] above 0 in 7 of 32
+   three  -0.000 [-0.001, -0.000] above 0 in 5 of 32
+   back   -0.000 [-0.001, -0.000] above 0 in 9 of 32
+   fast   -0.000 [-0.001, -0.000] above 0 in 9 of 32
+   new    -0.000 [-0.001, 0.000] above 0 in 8 of 32
+
+share of trust in the habit, moments 5 to 15
+test              usual  three  back  fast   new
+arm                                             
+trust              0.78   0.77  0.46  0.75  0.27
+trust, bad habit   0.31   0.22  0.09  0.16  0.15
+
+===== 8 touches, 32 worlds =====
+
+error, moments 5 to 15
+                    usual  three   back   fast    new
+habit               0.710  0.719  0.795  0.777  0.785
+fresh               0.744  0.758  0.791  0.827  0.764
+bad                 0.766  0.779  0.857  0.863  0.809
+told                0.623  0.612  0.615  0.620  0.618
+trust               0.712  0.722  0.777  0.781  0.757
+half and half       0.713  0.726  0.778  0.788  0.758
+trust, bad habit    0.736  0.754  0.794  0.826  0.763
+trust, one for all  0.711  0.722  0.777  0.781  0.757
+
+error, moments 31 to 45
+                    usual  three   back   fast    new
+habit               0.676  0.679  0.677  0.682  0.686
+fresh               0.716  0.715  0.712  0.725  0.719
+bad                 0.692  0.685  0.721  0.721  0.703
+told                0.616  0.618  0.612  0.619  0.614
+trust               0.678  0.681  0.678  0.684  0.686
+half and half       0.682  0.683  0.679  0.687  0.685
+trust, bad habit    0.689  0.687  0.693  0.705  0.695
+trust, one for all  0.678  0.681  0.677  0.683  0.685
+
+habit minus trust, moments 5 to 15
+   usual  -0.002 [-0.005, 0.001] above 0 in 13 of 32
+   three  -0.003 [-0.006, -0.001] above 0 in 7 of 32
+   back    0.018 [0.010, 0.026] above 0 in 24 of 32
+   fast   -0.004 [-0.006, -0.002] above 0 in 7 of 32
+   new     0.027 [0.020, 0.035] above 0 in 30 of 32
+
+fresh minus trust, moments 5 to 15
+   usual   0.032 [0.028, 0.036] above 0 in 32 of 32
+   three   0.036 [0.029, 0.043] above 0 in 32 of 32
+   back    0.014 [0.008, 0.020] above 0 in 22 of 32
+   fast    0.046 [0.039, 0.053] above 0 in 32 of 32
+   new     0.007 [0.003, 0.011] above 0 in 22 of 32
+
+bad minus trust, moments 5 to 15
+   usual   0.054 [0.042, 0.068] above 0 in 32 of 32
+   three   0.057 [0.046, 0.068] above 0 in 32 of 32
+   back    0.080 [0.068, 0.091] above 0 in 32 of 32
+   fast    0.082 [0.070, 0.094] above 0 in 32 of 32
+   new     0.051 [0.037, 0.068] above 0 in 31 of 32
+
+half and half minus trust, moments 5 to 15
+   usual   0.001 [0.000, 0.003] above 0 in 16 of 32
+   three   0.004 [0.002, 0.006] above 0 in 24 of 32
+   back    0.001 [-0.001, 0.003] above 0 in 13 of 32
+   fast    0.007 [0.005, 0.009] above 0 in 30 of 32
+   new     0.000 [-0.002, 0.003] above 0 in 14 of 32
+
+trust, bad habit minus trust, moments 5 to 15
+   usual   0.024 [0.021, 0.027] above 0 in 32 of 32
+   three   0.031 [0.025, 0.038] above 0 in 31 of 32
+   back    0.017 [0.012, 0.021] above 0 in 31 of 32
+   fast    0.044 [0.038, 0.051] above 0 in 32 of 32
+   new     0.005 [0.001, 0.010] above 0 in 20 of 32
+
+trust, one for all minus trust, moments 5 to 15
+   usual  -0.001 [-0.001, -0.000] above 0 in 9 of 32
+   three  -0.001 [-0.001, -0.000] above 0 in 8 of 32
+   back   -0.001 [-0.001, -0.000] above 0 in 8 of 32
+   fast   -0.000 [-0.001, 0.000] above 0 in 11 of 32
+   new    -0.000 [-0.001, -0.000] above 0 in 9 of 32
+
+share of trust in the habit, moments 5 to 15
+test              usual  three  back  fast   new
+arm                                             
+trust              0.64   0.65  0.47  0.63  0.40
+trust, bad habit   0.42   0.43  0.29  0.37  0.34

@@ -65,6 +65,7 @@ Each of these is a job that a system organising itself would do on its own. A st
 | Say when something is new enough for a new lesson | E326 | handed back in E329 |
 | Set how strongly habit carries over | E327 | in part. How far each way may shift is learned, how fast is ours |
 | Say that a place keeps a trace of how its law shaped its expectation | E329 | ours |
+| Say when a habit has stopped serving | E329 | handed back in E331 |
 | Say how two lessons combine | E217 | handed back in E330, for changes that follow each other |
 | Say how long a course it remembers, how fast it relives it, and when it shuts its eyes | E330 | ours |
 | Say where to look, and when to rest | E317 | ours since E321 |
