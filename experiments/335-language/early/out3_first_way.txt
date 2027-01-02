@@ -1,0 +1,89 @@
+4 worlds
+
+words: share of stretches whose word belongs to that kind, kinds (of six) with a word of their own
+       pure  own
+way             
+Sound  0.79  5.5
+Wind   0.79  4.5
+
+links: share that join the same kind (chance 0.17), and worlds where it is under 0.3
+arm                      
+shared moments   0.504  0
+nothing shared   0.352  2
+unrelated lives  0.218  3
+links shuffled   0.182  3
+misfit: nothing shared 2.401 , unrelated lives 2.443 , lower for lives in the same world in 1 of 4
+
+===== wind to sound =====
+                         early   late
+arm                                  
+no order                 0.597  0.581
+lived here               0.595  0.579
+shared moments           0.596  0.580
+shared moments + trust   0.596  0.580
+nothing shared           0.596  0.581
+nothing shared + trust   0.596  0.581
+unrelated lives          0.599  0.582
+unrelated lives + trust  0.598  0.581
+links shuffled           0.600  0.582
+links shuffled + trust   0.598  0.581
+listening                0.608  0.610
+no order minus each, steps 2 to 4
+   lived here                  0.002 [-0.001, 0.005] above 0 in 2 of 4
+   shared moments              0.001 [-0.001, 0.004] above 0 in 2 of 4
+   shared moments + trust      0.001 [-0.001, 0.004] above 0 in 2 of 4
+   nothing shared              0.001 [-0.001, 0.003] above 0 in 3 of 4
+   nothing shared + trust      0.001 [-0.001, 0.002] above 0 in 3 of 4
+   unrelated lives            -0.002 [-0.005, 0.001] above 0 in 1 of 4
+   unrelated lives + trust    -0.000 [-0.001, 0.000] above 0 in 1 of 4
+   links shuffled             -0.003 [-0.004, -0.001] above 0 in 1 of 4
+   links shuffled + trust     -0.000 [-0.001, -0.000] above 0 in 0 of 4
+   listening                  -0.011 [-0.016, -0.007] above 0 in 0 of 4
+no order minus each, steps 5 to 10
+   lived here                  0.002 [0.001, 0.004] above 0 in 4 of 4
+   shared moments              0.001 [0.001, 0.002] above 0 in 4 of 4
+   shared moments + trust      0.001 [0.001, 0.002] above 0 in 4 of 4
+   nothing shared              0.000 [-0.000, 0.001] above 0 in 3 of 4
+   nothing shared + trust      0.000 [-0.000, 0.001] above 0 in 3 of 4
+   unrelated lives            -0.001 [-0.001, 0.000] above 0 in 1 of 4
+   unrelated lives + trust    -0.000 [-0.000, 0.000] above 0 in 2 of 4
+   links shuffled             -0.001 [-0.002, -0.000] above 0 in 0 of 4
+   links shuffled + trust     -0.000 [-0.000, 0.000] above 0 in 1 of 4
+   listening                  -0.029 [-0.037, -0.020] above 0 in 0 of 4
+
+===== sound to wind =====
+                         early   late
+arm                                  
+no order                 0.654  0.634
+lived here               0.651  0.633
+shared moments           0.651  0.633
+shared moments + trust   0.652  0.633
+nothing shared           0.652  0.635
+nothing shared + trust   0.653  0.634
+unrelated lives          0.654  0.635
+unrelated lives + trust  0.654  0.635
+links shuffled           0.654  0.634
+links shuffled + trust   0.653  0.634
+listening                0.667  0.666
+no order minus each, steps 2 to 4
+   lived here                  0.003 [0.002, 0.004] above 0 in 4 of 4
+   shared moments              0.002 [0.000, 0.004] above 0 in 3 of 4
+   shared moments + trust      0.002 [0.000, 0.004] above 0 in 3 of 4
+   nothing shared              0.001 [-0.001, 0.003] above 0 in 3 of 4
+   nothing shared + trust      0.001 [-0.000, 0.003] above 0 in 2 of 4
+   unrelated lives            -0.001 [-0.002, 0.001] above 0 in 1 of 4
+   unrelated lives + trust    -0.000 [-0.001, 0.001] above 0 in 1 of 4
+   links shuffled             -0.000 [-0.003, 0.002] above 0 in 2 of 4
+   links shuffled + trust      0.000 [-0.000, 0.001] above 0 in 3 of 4
+   listening                  -0.013 [-0.017, -0.009] above 0 in 0 of 4
+no order minus each, steps 5 to 10
+   lived here                  0.002 [0.001, 0.003] above 0 in 4 of 4
+   shared moments              0.001 [0.000, 0.003] above 0 in 3 of 4
+   shared moments + trust      0.001 [0.000, 0.003] above 0 in 3 of 4
+   nothing shared             -0.000 [-0.001, 0.000] above 0 in 2 of 4
+   nothing shared + trust      0.000 [-0.000, 0.001] above 0 in 1 of 4
+   unrelated lives            -0.001 [-0.001, -0.000] above 0 in 0 of 4
+   unrelated lives + trust    -0.000 [-0.000, -0.000] above 0 in 1 of 4
+   links shuffled             -0.000 [-0.001, 0.002] above 0 in 1 of 4
+   links shuffled + trust      0.000 [-0.000, 0.001] above 0 in 1 of 4
+   listening                  -0.032 [-0.036, -0.027] above 0 in 0 of 4
