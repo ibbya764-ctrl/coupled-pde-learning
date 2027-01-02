@@ -24,12 +24,11 @@
 
 **Done.** E334, finding things. The sheet roughly finds a moving thing, 80 places in 100. It needs a shape that travels and several guesses, and it gets a fifth to a quarter of what knowing the border would give.
 
-**Next, as proposed to the owner.**
+**Done.** E335, a common language. Each sense grows its own words. Shared moments link them well, and what follows what links them partly, with no shared moment at all.
 
-1. **Finding the common language.** In E333 the relations were ours. The sheet should come to them by itself.
-2. **One whole life**, with the parts that worked joined: two speeds, dreams, trust, two widths, things, a level above.
+**Next, as proposed to the owner.** One whole life, with the parts that worked joined: two speeds, dreams, trust, two widths, things, words and links.
 
-Open beside these: a sharper border, and that things can exist at all without our saying so.
+Open beside this: a sharper border, that things can exist without our saying so, and knowing when two words have been matched wrongly.
 
 Learning how long to trust a habit, a harder world and an independent review (proposals 2 to 4 below) stay open. The first two are taken up inside E329.
 

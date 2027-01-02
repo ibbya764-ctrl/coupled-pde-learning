@@ -42,3 +42,40 @@
 **What is supplied.** That there are words of four changes, when a happening and a step begin, that links can form, and that what follows what is worth comparing.
 
 One held-out run, with no changes to the .py files used by run.py.
+
+## Results, seeds 4101–4132
+
+`python run.py results.csv 4101 4132` took 1381 s. Tables in summary.txt. Two worlds rerun from committed code matched exactly.
+
+How much the right kind is expected before it begins.
+
+| | wind to sound | sound to wind |
+|---|---:|---:|
+| no order | 0.167 | 0.167 |
+| lived here | 0.467 | 0.490 |
+| **shared moments** | **0.358** | **0.363** |
+| **nothing shared** | **0.240** | **0.236** |
+| unrelated lives | 0.164 | 0.171 |
+| links shuffled | 0.173 | 0.168 |
+
+| Prediction | Result |
+|---|---|
+| 1. Shared moments: more than 0.12 over no order | Held: 0.190 [0.167, 0.213] and 0.196 [0.169, 0.223], in 32 of 32 worlds both ways |
+| 2. Nothing shared: more than 0.05, and more than unrelated lives | Held: 0.072 [0.050, 0.096] and 0.069 [0.046, 0.094], in 27 of 32 both ways. Over unrelated lives 0.075 and 0.065 |
+| 3. Shared moments give at least 0.45 of a lesson lived here | Held: 0.64 and 0.61 |
+| 4. Next change: more than 0.02, and more than 0.005 | Held: 0.047 and 0.030, then 0.016 and 0.006. The last is not clear of zero [−0.001, 0.014] |
+| 5. Without shared moments wrong in 2 to 12 worlds | Held: 9 |
+| 6. Misfit lower for lives in the same world in at least 24 | Held: 27 |
+| 7. Wrong links with trust do no harm | Held: 0.002 at most |
+| 8. The picture gains less than 0.008 | Held: 0.003, even for a lesson lived here |
+
+1. **Two senses that share nothing but time come to a common language through 60 shared moments.** 58 in 100 of the links join the same kind, where chance gives 17, and a lesson crosses at about six tenths of its worth.
+2. **They can also find each other without one shared moment**, from what tends to follow what. It is much weaker: 39 in 100 of the links, and a quarter to a fifth of a lesson's worth.
+3. Without shared moments it is mostly all or little. In 23 worlds the match was found and gave 0.09. In 9 it was not, and gave next to nothing.
+4. **It does not know which of the two happened.** The misfit tells whether two lives belong to one world, but not whether the match is right (correlation −0.03).
+5. Trust removed the small harm of wrong links, and cost about 0.01 where the links were right.
+6. **The picture of the world hardly changed.** The lesson is about what comes next, and the senses see for themselves within a step or two.
+
+**Jobs handed back.** The language of relations (E333): each sense grows its own. New jobs taken on: room for twelve words, words of four changes, that links form, and that the order of happenings is what is compared.
+
+**Limits.** Words are about 83 in 100 pure, and five of six kinds have one of their own. Matching by what follows what is known in statistics as matching of networks. It needs the two lives to be in a world with the same order. "Unrelated lives" reused the second sense's own happenings in another order, and was not lived anew. Not independently reviewed.
