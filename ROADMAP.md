@@ -24,7 +24,7 @@
 
 **Done.** E334, finding things. The sheet roughly finds a moving thing, 80 places in 100. It needs a shape that travels and several guesses, and it gets a fifth to a quarter of what knowing the border would give.
 
-**Now.** In the order the owner agreed to:
+**Next, as proposed to the owner.**
 
 1. **Finding the common language.** In E333 the relations were ours. The sheet should come to them by itself.
 2. **One whole life**, with the parts that worked joined: two speeds, dreams, trust, two widths, things, a level above.
