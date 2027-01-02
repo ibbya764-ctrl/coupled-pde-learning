@@ -18,11 +18,9 @@
 
 **Done.** E331, letting go. With a fresh look beside the habit, the past no longer gets in the way of something new.
 
-**Now.** The owner chose to take all three of these.
+**Done.** E332, several things moving at once. This is the first world where the sheet of places beats one estimate for the whole sheet. It copes with two things without seeing that there are two. Finding the thing and its border is the largest gain still open.
 
-1. **Several things moving at once.** Different places change in different ways, and things cross borders. One law for the whole sheet can no longer be right, so this is where a sheet of places could do something an ordinary single estimate cannot. In E329 and E330 it did not. It also asks whether places that change together come to act as one.
-2. **The same law somewhere else.** The boldest idea and the least tested. It needs its own small check first.
-3. **Letting go.** In E329 its past got in the way of a truly new kind of change for about fifteen moments. This can be taken up inside either of the others.
+**Now.** E333, the same law somewhere else. The small check held, so it gets a full study. After it the owner and I look at the three results before one whole life.
 
 Learning how long to trust a habit, a harder world and an independent review (proposals 2 to 4 below) stay open. The first two are taken up inside E329.
 
