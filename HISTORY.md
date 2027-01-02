@@ -87,3 +87,4 @@ Numbers come from recovered notes. 000 indicates unnumbered studies. Coverage is
 | [328-awake](experiments/328-awake/README.md) | E328 – Lessons held by the medium, and different lessons awake in different places |
 | [329-moving](experiments/329-moving/README.md) | E329 – A world that moves |
 | [330-eyes-shut](experiments/330-eyes-shut/README.md) | E330 – Eyes shut: two changes imagined in order |
+| [331-letting-go](experiments/331-letting-go/README.md) | E331 – Letting go |

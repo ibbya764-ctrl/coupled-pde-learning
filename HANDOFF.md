@@ -1,18 +1,18 @@
 # Current handoff
 
-**Branches, stacked in this order, all draft.** claude/e301-inner-life, e305-practice, e306-serve, e308-elsewhere (pilot only), e312-its-own-time, e313-own-choice, e314-connections, e315-seasons, e316-language, e317-whole, e319-fading (with the E318 pilot), e320-revisit (pilot), e321-blind-spot, e322-relations, e323-paths, e324-links, e325-openness, e326-method, e327-propagation, e328-awake, e329-moving, e330-eyes-shut (with these records).
+**Branches, stacked in this order, all draft.** claude/e301-inner-life, e305-practice, e306-serve, e308-elsewhere (pilot only), e312-its-own-time, e313-own-choice, e314-connections, e315-seasons, e316-language, e317-whole, e319-fading (with the E318 pilot), e320-revisit (pilot), e321-blind-spot, e322-relations, e323-paths, e324-links, e325-openness, e326-method, e327-propagation, e328-awake, e329-moving, e330-eyes-shut, e331-letting-go (with these records).
 
 **Direction agreed with the owner.** Lessons that are part of the medium, learning how it learns, depth as slowness, and lessons passed as relations (ideas 7 to 10 in VISION.md).
 
-**Last completed study.** E330. Run `python run.py out.csv 3601 3632`, then `python report.py out.csv` in experiments/330-eyes-shut. E314 to E320 and E324 to E330 need numba.
+**Last completed study.** E331. See experiments/331-letting-go/README.md for the commands. E314 to E320 and E324 to E331 need numba.
 
-**Checked.** Parts of E314 to E317, E319 and E321 to E330 were rerun from committed code and matched exactly.
+**Checked.** Parts of E314 to E317, E319 and E321 to E331 were rerun from committed code and matched exactly.
 
 **Open objections.** The joining test failed in E317 and again in E326, where a conflict blends the lesson away and a stored copy is not found in time. It passed by a small margin in E327, where lessons are kept apart and called back by how touches spread, and again in E328, where the places hold the lessons. E321 to E328 are separate small models, and nothing in them acts or chooses. In E324 and E325 most of the gain from inner activity comes from stronger links. Learning rules, fields, wave types and ways of telling are supplied. Nobody has independently checked E301–328.
 
 **Next concrete test.** None chosen. The owner is to pick from the top of ROADMAP.md. My proposal is several things moving at once.
 
-**Seeds.** Held-out used: 1501–1524, 1701–1716, 1801–1816, 2001–2024, 2101–2124, 2201–2232, 2301–2324, 2401–2424, 2501–2524, 2601–2632, 2701–2748, 2801–2832, 2901–2924, 3001–3024, 3101–3132, 3201–3232, 3301–3332, 3401–3432, 3501–3532, 3601–3632. Calibration: 1601–1664.
+**Seeds.** Held-out used: 1501–1524, 1701–1716, 1801–1816, 2001–2024, 2101–2124, 2201–2232, 2301–2324, 2401–2424, 2501–2524, 2601–2632, 2701–2748, 2801–2832, 2901–2924, 3001–3024, 3101–3132, 3201–3232, 3301–3332, 3401–3432, 3501–3532, 3601–3632, 3701–3732. Calibration: 1601–1664.
 
 ## For an outside reviewer of E301–328
 

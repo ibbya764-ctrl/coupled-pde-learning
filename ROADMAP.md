@@ -16,7 +16,9 @@
 
 **Done.** E330, eyes shut. The sheet relives the course its law took, on a new picture, and gets two changes in the right order with no rule for combining them. Its past helped less than predicted, and long dreams fail.
 
-**To choose now, with the owner.** In the order I would take them.
+**Done.** E331, letting go. With a fresh look beside the habit, the past no longer gets in the way of something new.
+
+**Now.** The owner chose to take all three of these.
 
 1. **Several things moving at once.** Different places change in different ways, and things cross borders. One law for the whole sheet can no longer be right, so this is where a sheet of places could do something an ordinary single estimate cannot. In E329 and E330 it did not. It also asks whether places that change together come to act as one.
 2. **The same law somewhere else.** The boldest idea and the least tested. It needs its own small check first.
