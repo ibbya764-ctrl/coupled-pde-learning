@@ -69,6 +69,7 @@ Each of these is a job that a system organising itself would do on its own. A st
 | Say when a habit has stopped serving | E329 | handed back in E331 |
 | Say how two lessons combine | E217 | handed back in E330, for changes that follow each other |
 | Say how long a course it remembers, how fast it relives it, and when it shuts its eyes | E330 | ours |
+| Say that there is a level above, its language of relations, and when a step begins | E333 | ours |
 | Say where to look, and when to rest | E317 | ours since E321 |
 | Make the worlds, and decide what counts as an error | always | ours |
 

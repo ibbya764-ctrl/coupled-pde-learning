@@ -1,0 +1,4 @@
+Wind error 0.598 ms 0.92 ways [0.269  0.1117 0.0996 0.0151 0.0137]
+  error while swinging 0.771  reading sd it claims 0.58  true relation [ 1.62 -1.  ] read [ 1.35 -0.75]  law read against true law, 0/1/2 steps late [np.float64(0.97), np.float64(0.78), np.float64(0.35)]
+Sound error 0.557 ms 0.68 ways [0.2489 0.0914 0.027  0.0153 0.0127]
+  error while swinging 0.553  reading sd it claims 0.56  true relation [ 1.62 -1.  ] read [ 1.35 -0.75]  law read against true law, 0/1/2 steps late [np.float64(0.91), np.float64(0.79), np.float64(0.51)]
